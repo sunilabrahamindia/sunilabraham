@@ -28,7 +28,7 @@ The EPUB and paperback PDF are two different editions of the same book. They may
 
 ### EPUB
 
-The EPUB is a reflowable electronic publication. Its layout must adapt to the reader's device, screen dimensions and reading preferences.
+The EPUB (the standard name is written in uppercase) is a reflowable electronic publication. Its layout must adapt to the reader's device, screen dimensions and reading preferences.
 
 - Do not use fixed page dimensions, fixed page numbers, running heads or print folios.
 - Do not insert artificial blank pages to imitate the paperback. In particular, the blank verso used after the half-title in the print PDF must not be forced into the EPUB.
@@ -55,26 +55,30 @@ A print layout decision must not automatically be copied into the EPUB styleshee
 
 ## Proposed EPUB book sequence
 
-The EPUB should have a clear and conventional book structure, adapted for electronic reading. The working sequence is:
+The print-production source in `ebook/edrl-ii/print/build.py` was examined before setting out this sequence. It contains more than the nine essays: the half-title, full title page, publication information, author portrait, a Cittar Gnanakkovai quotation, Foreword, Editor's Note and acknowledgement, About the Author, contents and essays. The EPUB should retain the relevant editorial material while adapting its presentation to a reflowable publication. It must not reproduce print-only blank pages, fixed page breaks, folios or cover components.
 
-1. Front cover image, embedded as the EPUB cover.
-2. Half-title page, showing the book title only.
-3. Full title page, showing the title, author and publisher/imprint.
-4. Publication information, including confirmed bibliographic details and the EPUB ISBN.
-5. Foreword by Y. T. Vinayaraj.
-6. Editor's Note, once its wording has been approved for this edition.
-7. Book-level contents, with working internal navigation.
-8. The nine essays in the approved reading order.
-9. Subject index, using clickable internal links rather than printed page numbers.
-10. Any other end matter only where its inclusion and wording have been confirmed.
+The proposed EPUB reading order is:
 
-There will be no dedication page and no separate back-cover page in the EPUB. Do not add empty or placeholder sections to the exported reading edition. The optional About the Author material should be considered separately and included only after its wording and purpose have been confirmed.
+1. **Front cover:** supplied as the EPUB cover image and displayed by the reading application; it is not a separate back-cover page.
+2. **Half-title:** the book title only.
+3. **Full title page:** title, author and The Sunil Abraham Project imprint.
+4. **Publication information:** author, editor, publisher, website, language, publication date, EPUB ISBN and the approved rights/copyright wording. The current preview notice must remain until the final wording is approved.
+5. **Author photograph and opening quotation:** retain the author photograph and the Cittar Gnanakkovai quotation present in the print-production source, but present them without forcing print page dimensions or artificial blank pages.
+6. **Foreword:** the text by Dr. Y. T. Vinayaraj, using the shared `foreword.md` source.
+7. **Editor's Note and acknowledgement:** use the approved text from the print-production source. The acknowledgement is part of this material and should not be lost or treated as a separate, unapproved essay.
+8. **About the Author:** include the biographical text and author photograph as appropriate to the reflowable format.
+9. **Contents:** a navigable book-level contents section linking to the front matter and all nine essays. The EPUB navigation document must also be generated and tested.
+10. **Nine essays:** in the chronological publication order already recorded in `manifest.yml`.
+11. **Subject index:** an EPUB-specific index with links to relevant passages, not paperback page numbers.
+12. **Colophon:** a short closing production/publication note, using confirmed information already recorded for the book. It should provide a considered ending after the index and final essay, rather than allowing the EPUB to stop abruptly. It is not a back cover.
 
-The final sequence must be checked against the actual generated EPUB, including the reading order and the navigation panel provided by EPUB reading applications.
+The author photograph, quotation and biographical material are present in the print builder and therefore must be accounted for in the EPUB design; they must not be silently omitted merely because the current EPUB front matter does not yet contain them. Their exact presentation can be adapted for reflow.
+
+There is no dedication page. There is no separate EPUB back-cover page. Do not reproduce the print builder's blank verso or its fixed page sequencing. The sequence above is the proposed content order; the final generated EPUB must be checked to confirm its actual reading order and navigation.
 
 ## Front cover, title pages and publication information
 
-The front cover should be embedded as the EPUB cover and remain legible when displayed as a small thumbnail in a reading application. The EPUB does not need a second, separate back-cover design.
+The front cover should be embedded as the EPUB cover and remain legible when displayed as a small thumbnail in a reading application. It is not followed by a separate back-cover page.
 
 The half-title should remain restrained and show the title alone. The full title page should present the book title, author and The Sunil Abraham Project imprint in a clear hierarchy. The publication-information section should contain only confirmed details.
 
@@ -82,25 +86,51 @@ The current publication record identifies the title as *Essays on Dalits, Religi
 
 The current front matter is an editorial preview. Final copyright and rights wording, and any outstanding publication credits, must be confirmed before a distribution edition is prepared.
 
+The print builder also contains the author photograph and the quotation from Cittar Gnanakkovai, as well as the About the Author text. These are substantive book materials, not back-cover matter. The EPUB sequence should account for them, adapting their layout to the reader's screen rather than reproducing the print pages.
+
 ## Foreword, Editor's Note and shared material
 
-The foreword is stored in the shared source file `ebook/edrl-ii/foreword.md`. The EPUB and print builders can use this shared text while applying their own presentation rules. The wording must not be duplicated unnecessarily or altered merely to achieve a different layout.
+The foreword is stored in the shared source file `ebook/edrl-ii/foreword.md`. The EPUB and print builders can use this shared text while applying their own presentation rules. The wording, poem and references must be preserved.
 
-The Editor's Note exists as draft material in the print production source, while the EPUB front matter currently contains placeholder wording. The approved text must be transferred into the EPUB front matter as text, not copied with print-specific Typst markup or layout instructions. It must not be treated as approved until the editorial decision has been made.
+The print builder contains the Editor's Note and its acknowledgement section, while the EPUB front matter currently contains only placeholder wording. The approved text must be transferred into the EPUB front matter as text, not copied with print-specific Typst markup or layout instructions. The acknowledgement belongs with the Editor's Note as currently structured in the print source.
 
-The print builder also contains About the Author material. Its presence in the print source does not mean it is already part of the EPUB. Its inclusion in the EPUB remains a separate decision.
+The print builder also contains an About the Author section and a separate author photograph. Both must be accounted for in the EPUB sequence. Their layout may be adapted, but the biographical content and photograph should not be omitted simply because they are not yet in the current EPUB front matter.
 
 ## Subject index for the EPUB
 
-The EPUB subject index will reuse the approved editorial selection from the paperback index. Subject headings, subentries and cross-references should not be selected afresh if the paperback index has already been reviewed and approved.
+The subject index is an important part of the EPUB. It must be an EPUB-specific, navigable index, not a reproduction of the paperback index with page numbers left in place. The index should be based on the editorially selected subjects, main entries, subentries and cross-references developed for the book. It is not a word-frequency list and must not be generated by treating every occurrence of a word as an index reference.
 
-The EPUB cannot use the paperback's fixed page references. Instead, the index should link to relevant passages in the EPUB manuscript.
+### How the index will be prepared
 
-The intended technical approach is to add stable internal anchor destinations at the relevant passages and clickable links from the index entries to those destinations. The passage text should remain visually unchanged: the anchor is a navigation target, not a visible hyperlink applied to the words in the essay. The clickable links belong in the index.
+The procedure should separate editorial selection from technical link generation.
 
-The build process must distinguish exact text matching from editorial relevance. A matching word may occur in an incidental context, and an automated match does not by itself establish that the passage belongs in the index. The matching process and any exclusions or manually selected locations must therefore be reviewed before the index is considered complete.
+1. **Prepare the index entries:** establish the preferred subject headings, subentries, alternative terms and "See" / "See also" cross-references. Each entry must represent a subject that is meaningfully discussed in the essays.
+2. **Identify the relevant passages:** for each entry and subentry, identify the passage or passages that genuinely discuss that subject. A passing mention is not automatically index-worthy.
+3. **Record matching information:** maintain the preferred display term separately from the text or phrases used to locate relevant passages. Record known spelling variants and alternate forms where they are genuinely relevant.
+4. **Search the source text:** the build process searches the selected essay sources for the specified phrases. Exact matching can be the initial method, with explicitly recorded variants where required. The build must report terms or phrases that cannot be found.
+5. **Review each occurrence:** automated matching only locates candidates. The surrounding passage must be checked to establish that it is relevant to the index entry. Repeated or ambiguous matches must be reviewed individually; the script must not assume that every match is valid.
+6. **Create stable destinations:** for each approved occurrence, the builder inserts a stable internal anchor into the generated EPUB XHTML at the relevant passage. The anchor must not add visible words, alter the author's wording or make the essay text look like a hyperlink.
+7. **Generate the linked index:** the index entries link to those internal destinations. Where an entry has several relevant passages, it may link to each approved location. "See" and "See also" references remain navigational links to the appropriate index entries.
+8. **Validate the links:** check that every index link resolves to an existing destination, that no destination is orphaned, and that the links open at the intended passage in an EPUB reader.
 
-Every index link must be tested in the generated EPUB. The index should use linked locations, not fixed page numbers.
+### How locations will remain correct after edits
+
+The index must not store page numbers, fixed character offsets or manually calculated positions. Those would become unreliable whenever an essay changes or the EPUB is rebuilt.
+
+Instead, the builder should locate the approved text in the current source during each build and recreate the anchor at that location. When the essay is edited, the next build searches the updated text and places the link at the new position automatically. If a phrase has changed, disappeared or become ambiguous, the build should report the problem for editorial attention rather than silently dropping the reference or linking to an unrelated occurrence.
+
+For repeated phrases, the index data must identify the intended occurrence using sufficient surrounding context or another unambiguous locator. Variants should be listed explicitly; the builder must not guess that a similar word or phrase is equivalent.
+
+### Editorial and technical responsibilities
+
+- Editorial judgement determines which subjects and passages belong in the index.
+- The index data records the approved entries and the phrases/locations to be found.
+- The Python builder performs repeatable searching, anchor insertion and link generation.
+- The generated EPUB is checked to confirm that the links point to the intended passages and that the essay wording remains visually unchanged.
+
+The current `ebook/edrl-ii/build.py` does not yet implement this subject-index procedure. It currently assembles the front matter and nine essays, checks source extraction and footnote counts, and creates the EPUB 3 package; it does not search for index terms, insert passage anchors or generate a subject index. These are therefore implementation tasks, not completed features.
+
+The paperback's Cindex page references must not be copied into the EPUB. The EPUB index uses internal links, and those links must be regenerated from the current essay text on every build.
 
 ## EPUB production directory and build-script organisation
 
@@ -146,14 +176,14 @@ The generated EPUB must be inspected as an actual reading file. The build log an
 
 ## Staged work plan
 
-The second-stage work will proceed in recorded steps. Each step should identify the files examined, the issue or decision, the approved action, and the verification performed.
+The second-stage work will proceed in recorded steps. The immediate priority is to complete the production inventory and agree the actual reading sequence and index data before reorganising the builder. Each step should identify the files examined, the issue or decision, the approved action, and the verification performed.
 
 1. **Production inventory:** Confirm the current directory structure, file responsibilities, workflow triggers and dependencies between EPUB and print.
-2. **EPUB design specification:** Confirm the book sequence, cover treatment, title pages, publication information, navigation and end matter.
+2. **EPUB design specification:** Confirm the sequence against the print source, including the author photograph, opening quotation, Foreword, Editor's Note and acknowledgement, About the Author, contents, subject index and closing colophon; adapt presentation for reflow.
 3. **Format separation:** Establish the precise distinction between reflowable EPUB behaviour and fixed-layout print PDF behaviour.
 4. **Builder reorganisation:** Move the EPUB-specific builder into the proposed `epub/` directory, update paths and workflow references, and preserve the independent print builder.
 5. **Front-matter and content review:** Resolve the Editor's Note, optional biographical material and any remaining content decisions.
-6. **Subject index implementation:** Reuse the approved paperback index, add EPUB anchor destinations and clickable index links, and review their relevance.
+6. **Subject index implementation:** Prepare and review the EPUB index entries and passage locators; implement source searching, stable anchor insertion, linked index generation, failure reporting and link validation.
 7. **Build and technical validation:** Generate a fresh EPUB, run automated checks and EPUBCheck, and record the results.
 8. **Reader testing:** Inspect the actual EPUB in reading applications, test reflow and navigation, and record defects.
 9. **Final review:** Resolve outstanding issues and determine whether the EPUB is an editorial preview or an approved distribution edition.
