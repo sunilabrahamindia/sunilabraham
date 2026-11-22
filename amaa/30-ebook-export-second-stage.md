@@ -7,15 +7,14 @@ description: "Second-stage planning and audit record for the EPUB edition of Ess
 created: 2026-11-22
 ---
 
-# E-book Export: Second Stage
 
-This document continues the work recorded in [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/). It records the next stage of planning and production for the EPUB edition of *Essays on Dalits, Religion and Liberation II* (EDRL II).
+**E-book Export: Second Stage** records the continuation of the work documented in [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/), covering the next stage of planning and production for the EPUB edition of *Essays on Dalits, Religion and Liberation II* (EDRL II).
 
 The purpose of this stage is to establish the EPUB's structure, reading experience, technical organisation and quality-control process before making further changes to the production files. It is a working record. A proposal recorded here is not evidence that the corresponding source change, build or verification has already taken place.
 
 The existing paperback production process remains separately documented in [Print Book Production](/amaa/30-print-book-production/). The EPUB must be designed and tested as an electronic publication, not treated as a screen version of the print PDF.
 
-## 1. Relationship with the first-stage export
+## Relationship with the first-stage export
 
 The first-stage document records the original export plan, the selected nine essays, the existing production files, metadata, front matter, foreword, workflow and the subject-index requirement. This second-stage record continues from that work rather than replacing it.
 
@@ -23,7 +22,7 @@ The original essay Markdown files remain the source of truth. The EPUB productio
 
 The editorial-source audits for the essays remain relevant to the text used in the EPUB. Any new correction to an essay must follow the documented editorial process and must not be introduced silently by the EPUB builder.
 
-## 2. EPUB and print PDF: separate reading experiences
+## EPUB and print PDF: separate reading experiences
 
 The EPUB and paperback PDF are two different editions of the same book. They may share approved wording, editorial decisions, bibliographic information and source material, but their presentation and production rules must remain distinct.
 
@@ -54,7 +53,7 @@ The print PDF is a fixed-layout production file. Its design must meet the requir
 
 A print layout decision must not automatically be copied into the EPUB stylesheet or builder. Equally, an EPUB interaction or reflow rule must not be imposed on the fixed-layout print PDF.
 
-## 3. Proposed EPUB book sequence
+## Proposed EPUB book sequence
 
 The EPUB should have a clear and conventional book structure, adapted for electronic reading. The working sequence is:
 
@@ -73,7 +72,7 @@ There will be no dedication page and no separate back-cover page in the EPUB. Do
 
 The final sequence must be checked against the actual generated EPUB, including the reading order and the navigation panel provided by EPUB reading applications.
 
-## 4. Front cover, title pages and publication information
+## Front cover, title pages and publication information
 
 The front cover should be embedded as the EPUB cover and remain legible when displayed as a small thumbnail in a reading application. The EPUB does not need a second, separate back-cover design.
 
@@ -83,7 +82,7 @@ The current publication record identifies the title as *Essays on Dalits, Religi
 
 The current front matter is an editorial preview. Final copyright and rights wording, and any outstanding publication credits, must be confirmed before a distribution edition is prepared.
 
-## 5. Foreword, Editor's Note and shared material
+## Foreword, Editor's Note and shared material
 
 The foreword is stored in the shared source file `ebook/edrl-ii/foreword.md`. The EPUB and print builders can use this shared text while applying their own presentation rules. The wording must not be duplicated unnecessarily or altered merely to achieve a different layout.
 
@@ -91,7 +90,7 @@ The Editor's Note exists as draft material in the print production source, while
 
 The print builder also contains About the Author material. Its presence in the print source does not mean it is already part of the EPUB. Its inclusion in the EPUB remains a separate decision.
 
-## 6. Subject index for the EPUB
+## Subject index for the EPUB
 
 The EPUB subject index will reuse the approved editorial selection from the paperback index. Subject headings, subentries and cross-references should not be selected afresh if the paperback index has already been reviewed and approved.
 
@@ -103,7 +102,7 @@ The build process must distinguish exact text matching from editorial relevance.
 
 Every index link must be tested in the generated EPUB. The index should use linked locations, not fixed page numbers.
 
-## 7. EPUB production directory and build-script organisation
+## EPUB production directory and build-script organisation
 
 The current EDRL II production directory contains EPUB-related files directly under `ebook/edrl-ii/`, while the paperback production files are organised in the separate `ebook/edrl-ii/print/` directory.
 
@@ -126,7 +125,7 @@ Before moving or renaming the script:
 
 No file move, rename or build-script change is recorded as completed by this document.
 
-## 8. EPUB quality assurance
+## EPUB quality assurance
 
 A successful automated build is only a technical milestone. It does not establish that the EPUB is complete, accessible or ready for distribution.
 
@@ -145,7 +144,7 @@ The review must include:
 
 The generated EPUB must be inspected as an actual reading file. The build log and automated checks alone are not sufficient evidence.
 
-## 9. Staged work plan
+## Staged work plan
 
 The second-stage work will proceed in recorded steps. Each step should identify the files examined, the issue or decision, the approved action, and the verification performed.
 
@@ -161,7 +160,7 @@ The second-stage work will proceed in recorded steps. Each step should identify 
 
 A step must not be marked complete merely because a file was edited or a workflow succeeded. Completion requires the relevant output to be checked.
 
-## 10. Working principles
+## Working principles
 
 - Preserve the author's wording and meaning. Do not introduce unapproved editorial changes through the export process.
 - Keep original essay Markdown files as the source of truth.
@@ -173,7 +172,7 @@ A step must not be marked complete merely because a file was edited or a workflo
 - Record proposals, changes, test results and unresolved questions distinctly.
 - Do not describe the EPUB as publication-ready until the content, technical validation and reader testing have been completed.
 
-## 11. Current status and resumption point
+## Current status and resumption point
 
 This document establishes the second-stage plan. The current repository files have not been reorganised or modified as part of creating this record.
 
