@@ -17,7 +17,7 @@ The list focuses primarily on specialised tools, useful directories and websites
 
 Sections and entries within each section are arranged alphabetically.
 
-<div class="useful-websites-summary" aria-label="Directory summary"><strong>28 categories</strong><span aria-hidden="true"> · </span><strong>125 resources</strong></div>
+<div class="useful-websites-summary" aria-label="Directory summary"><strong>28 categories</strong><span aria-hidden="true"> · </span><strong>126 resources</strong></div>
 
 <nav class="useful-websites-index" aria-label="Useful websites section index">
   <p class="useful-websites-index-title">Browse by topic</p>
@@ -217,7 +217,9 @@ Platforms, directories and tools that support structured learning, independent s
 8. [Semantic Scholar](https://www.semanticscholar.org/), a free, AI-powered academic search engine for discovering scholarly papers across many research fields. It provides citation links, related-paper recommendations, and available full-text links; paper summaries, alerts and library features are available for supported papers and accounts. Useful for finding and tracing research relevant to internet governance, digital rights and technology policy.
 
 ## Science Education and Simulations {#science-education-simulations}
-1. [JavaLab](https://javalab.org/en/), offers free, interactive, browser-based science simulations covering physics, chemistry, astronomy, Earth science, biology and mathematics. The simulations run on desktop and mobile devices without requiring membership, making the site useful for visualising scientific concepts and exploring virtual experiments. Check individual simulations for their assumptions and limitations before using them for formal teaching or research.
+
+1. [DOF Simulator](https://dofsimulator.net/en/), is an interactive photography simulator that calculates depth of field and visually demonstrates background blur and lens bokeh for different camera, lens and distance combinations. It supports camera sensor selection, focal length, aperture, subject distance, hyperfocal distance, circle of confusion and diffraction calculations. Users can experiment with different bokeh shapes, save configurations and share settings through generated links. It is useful for understanding photographic optics and the relationship between camera settings and image appearance.
+2. [JavaLab](https://javalab.org/en/), offers free, interactive, browser-based science simulations covering physics, chemistry, astronomy, Earth science, biology and mathematics. The simulations run on desktop and mobile devices without requiring membership, making the site useful for visualising scientific concepts and exploring virtual experiments. Check individual simulations for their assumptions and limitations before using them for formal teaching or research.
 
 ## Self-Hosting and Open-Source Software {#self-hosting}
 1. [Awesome Selfhosted](https://awesome-selfhosted.net/), a curated directory of free software and web applications that can be hosted on your own servers. Useful for discovering self-hosted alternatives for collaboration, documentation, automation, privacy and digital preservation.
