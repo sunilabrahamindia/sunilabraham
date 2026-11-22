@@ -63,10 +63,10 @@ The proposed EPUB reading order is:
 2. **Half-title:** the book title only.
 3. **Full title page:** title, author and The Sunil Abraham Project imprint.
 4. **Publication information:** author, editor, publisher, website, language, publication date, EPUB ISBN and the approved rights/copyright wording. The current preview notice must remain until the final wording is approved.
-5. **Author photograph and opening quotation:** retain the author photograph and the Cittar Gnanakkovai quotation present in the print-production source, but present them without forcing print page dimensions or artificial blank pages.
+5. **Author photograph and opening quotation:** retain the author portrait and the Cittar Gnanakkovai quotation present in the print-production source, adapting their presentation without forcing print page dimensions or artificial blank pages.
 6. **Foreword:** the text by Dr. Y. T. Vinayaraj, using the shared `foreword.md` source.
 7. **Editor's Note and acknowledgement:** use the approved text from the print-production source. The acknowledgement is part of this material and should not be lost or treated as a separate, unapproved essay.
-8. **About the Author:** include the biographical text and author photograph as appropriate to the reflowable format.
+8. **About the Author:** include the biographical text from the print-production source. The author portrait is already included earlier in the proposed sequence.
 9. **Contents:** a navigable book-level contents section linking to the front matter and all nine essays. The EPUB navigation document must also be generated and tested.
 10. **Nine essays:** in the chronological publication order already recorded in `manifest.yml`.
 11. **Subject index:** an EPUB-specific index with links to relevant passages, not paperback page numbers.
@@ -131,6 +131,14 @@ For repeated phrases, the index data must identify the intended occurrence using
 The current `ebook/edrl-ii/build.py` does not yet implement this subject-index procedure. It currently assembles the front matter and nine essays, checks source extraction and footnote counts, and creates the EPUB 3 package; it does not search for index terms, insert passage anchors or generate a subject index. These are therefore implementation tasks, not completed features.
 
 The paperback's Cindex page references must not be copied into the EPUB. The EPUB index uses internal links, and those links must be regenerated from the current essay text on every build.
+
+## Colophon
+
+The EPUB should end with a brief colophon after the subject index. The term is **colophon**. It is a closing publication and production note, not a back cover and not a second title or copyright page.
+
+The print-production source already records publication and production information, including the publisher, edition and publication date, editor, cover and typesetting credits, print coordination, source attribution, ISBN and production tools. The EPUB colophon should draw only on details that are confirmed and appropriate to the electronic edition. It may identify the e-book edition and ISBN and give concise publication, editorial and production credits. It should not reproduce print-only information such as the printer, printed price or paperback ISBN.
+
+The wording has not yet been finalised. Do not invent credits or repeat the entire publication-information page. The purpose is to provide a short, deliberate closing to the EPUB after the final index entry. No separate back-cover page is required.
 
 ## EPUB production directory and build-script organisation
 
@@ -206,7 +214,7 @@ A step must not be marked complete merely because a file was edited or a workflo
 
 This document establishes the second-stage plan. The current repository files have not been reorganised or modified as part of creating this record.
 
-The immediate next task is the production inventory: inspect the current EPUB and print directories, identify shared and format-specific files, and map all dependencies before moving `build.py`. The EPUB/print distinction and the proposed `epub/` directory should be confirmed against that inventory before implementation.
+The print builder and current EPUB builder have now been examined for this stage. The next tasks are to confirm the final reading sequence and colophon wording, prepare the editorial index data and implement its link-generation procedure, and then map the builder dependencies before moving `build.py` into the dedicated `epub/` directory.
 
 ## See also
 
