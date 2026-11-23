@@ -245,7 +245,7 @@ foreword_notes_html = (
     )
     + '\n</ol>\n</section>'
 )
-foreword_text += foreword_notes_html
+# Endnotes are inserted later as a standalone XHTML block, not escaped as prose.
 # Convert the Foreword independently to HTML before inserting it. This
 # guarantees real paragraph elements in the EPUB instead of loose text nodes
 # inside Pandoc section wrappers (which ReadEra was dropping).
@@ -276,7 +276,10 @@ poem_close = foreword_for_html.find(":::", poem_start + len(poem_open)) if poem_
 if poem_start >= 0 and poem_close >= 0:
     poem_body = foreword_for_html[poem_start + len(poem_open):poem_close]
     poem_lines = [line.strip().rstrip("  ") for line in poem_body.splitlines() if line.strip()]
-    poem_html = '<div class="poem"><p>' + '<br />'.join(foreword_inline_html(line) for line in poem_lines) + '</p></div>'
+    poem_html = '<div class="poem">' + ''.join(
+        '<span class="poem-line">' + foreword_inline_html(line) + '</span>'
+        for line in poem_lines
+    ) + '</div>'
     poem_end = poem_close + len(":::")
     foreword_for_html = foreword_for_html[:poem_start] + "FOREWORD_POEM_BLOCK" + foreword_for_html[poem_end:]
 else:
