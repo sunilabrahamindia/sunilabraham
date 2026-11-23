@@ -2,6 +2,7 @@
 """Build and validate the independent EDRL II EPUB 3 edition."""
 from pathlib import Path
 import re
+import html
 import shutil
 import subprocess
 import sys
@@ -250,43 +251,48 @@ foreword_text += foreword_notes_html
 pandoc_for_front_matter = shutil.which("pandoc")
 if not pandoc_for_front_matter:
     raise SystemExit("Pandoc is required to prepare the Foreword XHTML.")
-# Protect complete block-level constructs, then convert each prose paragraph
-# independently. This prevents Pandoc from flattening paragraph boundaries
-# around raw XHTML footnote anchors in this mixed Markdown/HTML source.
-foreword_blocks_to_restore = {
+# Build robust XHTML paragraphs directly. The source contains ordinary Markdown
+# prose plus a poem, inline footnote anchors and two HTML endnote/signature blocks.
+# Converting each mixed block through Pandoc was flattening paragraph boundaries.
+def foreword_inline_html(value):
+    protected = {}
+    def protect_sup(match):
+        token = f"FOREWORD_SUP_{len(protected)}"
+        protected[token] = match.group(0)
+        return token
+    value = re.sub(r"<sup\b[^>]*>.*?</sup>", protect_sup, value, flags=re.S | re.I)
+    value = html.escape(" ".join(value.split()))
+    value = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", value)
+    value = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", value)
+    for token, markup in protected.items():
+        value = value.replace(token, markup)
+    return value
+
+foreword_for_html = foreword_text
+poem_match = re.search(r"(?ms)^:::\s*\{\.poem\}\s*(.*?)^:::\s*$", foreword_for_html)
+if poem_match:
+    poem_lines = [line.strip().rstrip("  ") for line in poem_match.group(1).splitlines() if line.strip()]
+    poem_html = '<div class="poem"><p>' + '<br />'.join(foreword_inline_html(line) for line in poem_lines) + '</p></div>'
+    foreword_for_html = foreword_for_html[:poem_match.start()] + "FOREWORD_POEM_BLOCK" + foreword_for_html[poem_match.end():]
+else:
+    raise SystemExit("Foreword poem block is missing.")
+foreword_for_html = foreword_for_html.replace(signature_html, "FOREWORD_SIGNATURE_BLOCK")
+foreword_for_html += "\n\nFOREWORD_ENDNOTES_BLOCK"
+foreword_blocks = {
+    "FOREWORD_POEM_BLOCK": poem_html,
     "FOREWORD_SIGNATURE_BLOCK": signature_html,
     "FOREWORD_ENDNOTES_BLOCK": foreword_notes_html,
 }
-foreword_for_conversion = foreword_text
-poem_match = re.search(r"(?ms)^:::\s*\{\.poem\}.*?^:::\s*$", foreword_for_conversion)
-if poem_match:
-    poem_html_result = subprocess.run(
-        [pandoc_for_front_matter, "--from=markdown+fenced_divs+raw_html+smart",
-         "--to=html5", "--wrap=none"],
-        input=poem_match.group(0), text=True, capture_output=True, check=True,
-    )
-    foreword_blocks_to_restore["FOREWORD_POEM_BLOCK"] = poem_html_result.stdout.strip()
-    foreword_for_conversion = foreword_for_conversion[:poem_match.start()] + "FOREWORD_POEM_BLOCK" + foreword_for_conversion[poem_match.end():]
-for token, block_html in foreword_blocks_to_restore.items():
-    if token in ("FOREWORD_SIGNATURE_BLOCK", "FOREWORD_ENDNOTES_BLOCK"):
-        foreword_for_conversion = foreword_for_conversion.replace(block_html, token)
-prose_fragments = []
-for block in re.split(r"\n[ \t]*\n", foreword_for_conversion):
+foreword_fragments = []
+for block in re.split(r"\n[ \t]*\n", foreword_for_html):
     block = block.strip()
     if not block:
         continue
-    if block in foreword_blocks_to_restore:
-        prose_fragments.append(block)
-        continue
-    converted = subprocess.run(
-        [pandoc_for_front_matter, "--from=markdown+fenced_divs+raw_html+smart",
-         "--to=html5", "--wrap=none"],
-        input=block, text=True, capture_output=True, check=True,
-    )
-    prose_fragments.append(converted.stdout.strip())
-foreword_html = '<div class="foreword-content">' + chr(10) + chr(10).join(prose_fragments) + chr(10) + '</div>'
-for token, block_html in foreword_blocks_to_restore.items():
-    foreword_html = foreword_html.replace(token, block_html)
+    if block in foreword_blocks:
+        foreword_fragments.append(foreword_blocks[block])
+    else:
+        foreword_fragments.append("<p>" + foreword_inline_html(block) + "</p>")
+foreword_html = '<div class="foreword-content">' + chr(10) + chr(10).join(foreword_fragments) + chr(10) + '</div>'
 front_matter = front_matter.replace(foreword_marker, foreword_html)
 
 # Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
