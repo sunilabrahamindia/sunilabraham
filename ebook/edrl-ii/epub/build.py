@@ -284,6 +284,20 @@ def rebuild_epub_navigation(epub_path):
     def local_name(tag):
         return tag.rsplit("}", 1)[-1]
 
+    def navigation_heading_text(element):
+        """Return heading text without linked superscript footnote numbers."""
+        if local_name(element.tag) == "sup" and any(
+            local_name(child.tag) == "a"
+            and "footnote-ref" in child.attrib.get("class", "").split()
+            for child in element.iter()
+        ):
+            return ""
+        pieces = [element.text or ""]
+        for child in element:
+            pieces.append(navigation_heading_text(child))
+            pieces.append(child.tail or "")
+        return "".join(pieces)
+
     with zipfile.ZipFile(epub_path, "r") as source_zip:
         names = set(source_zip.namelist())
         container = ET.fromstring(source_zip.read("META-INF/container.xml"))
@@ -435,7 +449,7 @@ def rebuild_epub_navigation(epub_path):
                     if not heading_id:
                         parent = parent_map.get(element)
                         heading_id = parent.attrib.get("id") if parent is not None else None
-                    title = " ".join("".join(element.itertext()).split())
+                    title = " ".join(navigation_heading_text(element).split())
                     if title and title.casefold() != "contents" and heading_id:
                         # Keep the actual title-page text unchanged, but give
                         # each front-matter page its proper, distinct TOC label.
@@ -746,7 +760,7 @@ def rebuild_epub_navigation(epub_path):
 
 
 subprocess.run([
-    pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html-smart",
+    pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+footnotes-smart",
     "--to=epub3", "--output", str(epub), "--metadata-file", str(meta), "--epub-title-page=false",
     "--resource-path=" + str(OUT), "--split-level=1", "--css=" + str(css), "--epub-cover-image=" + str(COVER_PATH),
 ], check=True)
@@ -871,6 +885,40 @@ def repair_legacy_ncx(epub_path):
         shutil.move(str(temp_path), str(epub_path))
 
 repair_legacy_ncx(epub)
+
+# Verify that both Foreword footnotes survived Pandoc conversion and EPUB
+# post-processing before allowing the preview artifact to be published.
+with zipfile.ZipFile(epub) as foreword_check:
+    foreword_documents = [
+        name for name in foreword_check.namelist()
+        if name.endswith((".xhtml", ".html"))
+    ]
+    foreword_note_count = 0
+    for name in foreword_documents:
+        root = ET.fromstring(foreword_check.read(name))
+        foreword_section = next(
+            (node for node in root.iter() if node.attrib.get("id") == "foreword"),
+            None,
+        )
+        if foreword_section is None:
+            continue
+        footnotes_section = next(
+            (node for node in foreword_section.iter()
+             if node.tag.rsplit("}", 1)[-1] == "section"
+             and "footnotes" in node.attrib.get("class", "").split()),
+            None,
+        )
+        if footnotes_section is not None:
+            foreword_note_count = sum(
+                1 for node in footnotes_section.iter()
+                if node.tag.rsplit("}", 1)[-1] == "li"
+            )
+        break
+    if foreword_note_count != 2:
+        raise SystemExit(
+            f"Foreword footnote check failed: expected 2 rendered notes, found {foreword_note_count}."
+        )
+    print("Foreword footnote check passed: 2 rendered notes.")
 
 with zipfile.ZipFile(epub) as archive:
     bad_member = archive.testzip()
