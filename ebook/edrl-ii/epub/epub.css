@@ -62,7 +62,8 @@ a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; borde
 }
 .epigraph blockquote,
 .epigraph blockquote p { text-align: center; }
-.epigraph-attribution { margin-top: 0.9em !important; text-align: right; }
+/* The poet/title credit is inside the epigraph blockquote; override verse centring. */
+.epigraph blockquote p.epigraph-attribution { margin-top: 0.9em !important; text-align: right !important; }
 .signature { margin-top: 1em !important; text-align: right; }
 section.footnotes > h2,
 section.footnotes > h3 { margin: 1.5em 0 0.7em; font-size: 1.25em; }
