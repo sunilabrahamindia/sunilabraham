@@ -361,6 +361,25 @@ def rebuild_epub_navigation(epub_path):
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " signature").strip())
                 if "Cittar Gnanakkovai" in paragraph_text or "Pambatti Cittar, verse 123" in paragraph_text:
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " epigraph-attribution").strip())
+            # Pandoc inserts a metadata title block before the authored
+            # half-title. Keep the title in OPF metadata, but remove that
+            # extra in-body heading so the front matter has only its three
+            # intentional entries: cover, half-title and full title.
+            parent_map = {child: parent for parent in root.iter() for child in parent}
+            for heading in list(root.iter()):
+                if local_name(heading.tag) != "h1":
+                    continue
+                heading_text = " ".join("".join(heading.itertext()).split())
+                if heading_text != "Essays on Dalits, Religion and Liberation II":
+                    continue
+                section = parent_map.get(heading)
+                if section is None or "unnumbered" not in section.attrib.get("class", "").split():
+                    continue
+                section_parent = parent_map.get(section)
+                if section_parent is not None:
+                    section_parent.remove(section)
+                    break
+
             documents[path] = root
             if posixpath.basename(path) == "cover.xhtml":
                 cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
