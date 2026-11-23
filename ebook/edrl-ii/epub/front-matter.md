@@ -1,3 +1,5 @@
+# Essays on Dalits, Religion and Liberation II {#half-title .half-title}
+
 # Essays on Dalits, Religion and Liberation II {#title-page .book-title}
 
 ::: {.title-page}
