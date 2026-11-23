@@ -1,163 +1,47 @@
-/* EDRL II EPUB 3: reflowable, reader-friendly and accessible typography.
-   Avoid fixed dimensions and colour overrides; respect reader themes. */
+/* EDRL II EPUB 3: compact, accessible reflowable typography. */
 html { hanging-punctuation: first last; }
-body {
-  font-family: serif;
-  font-size: 1em;
-  line-height: 1.4;
-  widows: 2;
-  orphans: 2;
-  text-align: left;
-  hyphens: auto;
-}
-p { margin: 0; text-indent: 1.1em; }
-h1, h2, h3, h4, h5, h6,
-blockquote p, li p, p:first-child,
-.title-page p, .author-portrait p, .epigraph p {
-  text-indent: 0;
-}
-h1, h2 {
-  break-before: page;
-  page-break-before: always;
-  break-after: avoid;
-  page-break-after: avoid;
-  line-height: 1.2;
-}
-h1 { margin: 1.2em 0 0.65em; text-align: left; }
-h2 { margin: 1.1em 0 0.5em; }
-h3, h4, h5, h6 {
-  margin: 1em 0 0.4em;
-  break-after: avoid;
-  line-height: 1.25;
-}
-p + p { margin-top: 0.4em; }
-a { color: inherit; text-decoration: underline; text-underline-offset: 0.12em; }
+body { font-family: serif; font-size: 1em; line-height: 1.28; widows: 2; orphans: 2; text-align: left; hyphens: auto; }
+p { margin: 0.18em 0; text-indent: 1em; line-height: 1.28; }
+h1, h2, h3, h4, h5, h6, blockquote p, li p, p:first-child, .title-page p, .author-portrait p, .epigraph p { text-indent: 0; }
+h1, h2 { break-before: page; page-break-before: always; break-after: avoid; page-break-after: avoid; line-height: 1.15; }
+h1 { margin: 0.8em 0 0.45em; text-align: left; }
+h2 { margin: 0.65em 0 0.35em; }
+h3, h4, h5, h6 { margin: 0.65em 0 0.3em; break-after: avoid; line-height: 1.18; }
+a { color: inherit; text-decoration: underline; }
 sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
 sup a { text-decoration: none; }
-blockquote { margin: 0.9em 1.5em; }
-blockquote p { margin: 0 0 0.35em; }
+blockquote { margin: 0.55em 1em; }
+blockquote p { margin: 0 0 0.15em; }
 blockquote p:last-child { margin-bottom: 0; }
 img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; max-width: 100%; font-size: 0.95em; }
 th, td { padding: 0.3em 0.45em; vertical-align: top; }
-hr { border: 0; border-top: 1px solid currentColor; margin: 1.5em 0; }
-
-/* Cover: no visible title or label on the cover page. */
-#cover-heading { margin: 0; padding: 0; }
-
-/* Distinct, centred title page. */
-h1.book-title, h2.book-title {
-  margin: 2.2em auto 0.7em;
-  max-width: 19em;
-  font-size: 2em;
-  font-weight: 600;
-  line-height: 1.18;
-  text-align: center;
-}
-.title-page {
-  margin: 0 auto 2em;
-  text-align: center;
-}
-.title-page p,
-.title-page .author-name,
-.title-page .publisher-name,
-.title-page .publication-date {
-  text-align: center !important;
-  text-indent: 0;
-}
-.title-page .author-name { margin-top: 1.25em; font-size: 1.15em; }
-.title-page .publisher-name { margin-top: 1.8em; }
-.title-page .publication-date { margin-top: 0.5em; font-size: 0.95em; }
-
-/* Publication information. */
-.publication-details {
-  margin: 1.2em 0 1.8em;
-  padding: 0.8em 1em;
-  border: 1px solid currentColor;
-}
-.publication-details p { margin: 0.3em 0; text-indent: 0; }
-.publication-details strong { display: inline-block; min-width: 8.5em; }
-
-/* Portrait and epigraph are intentionally isolated. */
-.author-portrait {
-  margin: 1em auto;
-  text-align: center;
-  break-before: page;
-  page-break-before: always;
-  break-after: page;
-  page-break-after: always;
-}
-.author-portrait figure { margin: 0 auto; }
-.author-portrait img {
-  display: block;
-  width: auto;
-  max-width: min(65%, 16em);
-  max-height: 22em;
-  margin: 0 auto;
-}
-.author-portrait figcaption { margin-top: 0.45em; font-size: 0.88em; text-align: center; }
-.epigraph {
-  max-width: 34em;
-  margin: 0 auto;
-  padding-top: 12vh;
-  text-align: center;
-  break-before: page;
-  page-break-before: always;
-}
-.epigraph blockquote,
-.epigraph blockquote p { text-align: center; }
-.epigraph p { line-height: 1.25; margin: 0; }
-.epigraph blockquote p.epigraph-attribution {
-  margin-top: 0.8em !important;
-  text-align: right !important;
-}
-
-/* Poetry: compact leading, modest stanza separation. */
-.poem {
-  margin: 1em 0;
-  text-align: center;
-  break-inside: avoid;
-  page-break-inside: avoid;
-}
-.poem p {
-  margin: 0;
-  text-indent: 0;
-  line-height: 1.22;
-  text-align: center;
-}
-.poem p + p { margin-top: 0.45em; }
-
-/* Signatures and navigation. */
-.signature { margin-top: 1em !important; text-align: right; }
-a.back-to-contents {
-  display: block;
-  margin: 1.6em 0 0;
-  padding-top: 0.55em;
-  border-top: 1px solid currentColor;
-  text-align: right;
-  font-size: 0.9em;
-}
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-/* Major front-matter sections begin on fresh pages. */
-#foreword, #editors-note, #about-the-author, #contents {
-  break-before: page;
-  page-break-before: always;
-}
-.editor-signature, .editor-signature p { text-align: right; }
-section.footnotes > h2, section.footnotes > h3 {
-  margin: 1.2em 0 0.6em;
-  font-size: 1.2em;
-  break-before: avoid;
-  page-break-before: auto;
-}
+hr { border: 0; border-top: 1px solid currentColor; margin: 1em 0; }
+h1.book-title, h2.book-title { margin: 1.5em auto 0.5em; max-width: 19em; font-size: 1.8em; font-weight: 600; line-height: 1.15; text-align: center; }
+.title-page { margin: 0 auto 1.2em; text-align: center; }
+.title-page p, .title-page .author-name, .title-page .publisher-name, .title-page .publication-date { text-align: center !important; text-indent: 0; margin: 0.35em 0; }
+.title-page .author-name { margin-top: 0.9em; font-size: 1.1em; }
+.title-page .publisher-name { margin-top: 1.1em; }
+.title-page .publication-date { margin-top: 0.3em; font-size: 0.95em; }
+.publication-details { margin: 0.55em 0 0.8em; padding: 0; border: 0; }
+.publication-details p { margin: 0.12em 0; padding: 0; text-indent: 0; line-height: 1.16; text-align: left !important; text-align-last: left; hyphens: none; }
+.publication-details strong { display: inline; min-width: 0; }
+#publication-information > p { margin: 0.35em 0; text-indent: 0; line-height: 1.2; text-align: left !important; text-align-last: left; }
+h2.reader-page-break { break-before: page; page-break-before: always; margin: 0; padding: 0; font-size: 0.01em; line-height: 0.01; color: transparent; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.author-portrait { margin: 0 auto; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+.author-portrait figure { margin: 0 auto; break-inside: avoid; page-break-inside: avoid; }
+.author-portrait img { display: block; width: auto; max-width: 58%; max-height: 62vh; margin: 0 auto; object-fit: contain; }
+.author-portrait figcaption { margin: 0.25em auto 0; font-size: 0.88em; line-height: 1.15; text-align: center; }
+.epigraph { max-width: 34em; margin: 0 auto; padding-top: 5vh; text-align: center; }
+.epigraph blockquote, .epigraph blockquote p { text-align: center; }
+.epigraph p { line-height: 1.12; margin: 0; }
+.epigraph blockquote p.epigraph-attribution { margin-top: 0.45em !important; text-align: center !important; }
+.poem { margin: 0.45em 0; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+.poem p { margin: 0; text-indent: 0; line-height: 1.08; text-align: center; }
+.poem p + p { margin-top: 0.08em; }
+#foreword, #editors-note, #about-the-author, #contents { break-before: page; page-break-before: always; }
+.signature { margin: 0.5em 0 0 !important; text-align: right; }
+.signature p { margin: 0.08em 0 !important; padding: 0 !important; line-height: 1.12 !important; text-indent: 0 !important; text-align: right !important; }
+a.back-to-contents { display: block; margin: 1em 0 0; padding-top: 0.35em; border-top: 1px solid currentColor; text-align: right; font-size: 0.9em; }
+section.footnotes > h2, section.footnotes > h3 { margin: 0.8em 0 0.4em; font-size: 1.15em; break-before: avoid; page-break-before: auto; }
