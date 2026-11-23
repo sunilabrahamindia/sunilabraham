@@ -83,6 +83,12 @@ def tidy_markdown(text):
     # XHTML requires explicit closing syntax for HTML void elements.
     text = re.sub(r"<br\s*/?>", "<br />", text, flags=re.I)
     text = re.sub(r"<hr\s*/?>", "<hr />", text, flags=re.I)
+    # Convert source paragraphs inside raw note lists into safe inline
+    # breaks before converting the list wrappers to Markdown. Leaving <p>
+    # elements inside a Markdown-generated paragraph creates invalid nested
+    # XHTML paragraphs in EPUB readers.
+    text = re.sub(r"</p>\s*<p\b[^>]*>", "<br /><br />", text, flags=re.I)
+    text = re.sub(r"</?p\b[^>]*>", "", text, flags=re.I)
     # Convert raw HTML lists to Markdown so malformed source list wrappers
     # cannot produce invalid XHTML when Pandoc splits the book into chapters.
     text = re.sub(r"</?(?:ol|ul)\b[^>]*>", "", text, flags=re.I)
@@ -154,6 +160,22 @@ def clean_source(path):
         flags=re.I,
     ))
     body = tidy_markdown("\n".join(main))
+    # Some source essays cite the same note more than once. Each backlink
+    # target must still have a unique XHTML ID; retain the first ref-N ID and
+    # suffix subsequent occurrences while keeping every href pointed at note-N.
+    reference_ids = {}
+    def make_reference_id(match):
+        prefix, identifier, suffix = match.groups()
+        reference_ids[identifier] = reference_ids.get(identifier, 0) + 1
+        if reference_ids[identifier] == 1:
+            return match.group(0)
+        return prefix + identifier + "-" + str(reference_ids[identifier]) + suffix
+    body = re.sub(
+        r'(<sup\\b[^>]*\\bid=["\\'])(ref-[^"\\']+)(["\\'])',
+        make_reference_id,
+        body,
+        flags=re.I,
+    )
     output_poem_count = body.count("::: {.poem}")
     if output_poem_count != source_poem_count:
         raise SystemExit(
