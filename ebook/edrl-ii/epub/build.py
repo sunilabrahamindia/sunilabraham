@@ -894,6 +894,13 @@ with zipfile.ZipFile(epub) as foreword_check:
         if name.endswith((".xhtml", ".html"))
     ]
     foreword_note_count = 0
+    def _ancestors(root_node, target):
+        parents = {child: parent for parent in root_node.iter() for child in parent}
+        current = target
+        while current in parents:
+            current = parents[current]
+            yield current
+
     for name in foreword_documents:
         root = ET.fromstring(foreword_check.read(name))
         foreword_section = next(
@@ -902,17 +909,18 @@ with zipfile.ZipFile(epub) as foreword_check:
         )
         if foreword_section is None:
             continue
-        footnotes_section = next(
-            (node for node in foreword_section.iter()
-             if node.tag.rsplit("}", 1)[-1] == "section"
-             and "footnotes" in node.attrib.get("class", "").split()),
-            None,
-        )
-        if footnotes_section is not None:
-            foreword_note_count = sum(
-                1 for node in footnotes_section.iter()
-                if node.tag.rsplit("}", 1)[-1] == "li"
+        # Pandoc may place the chapter's endnote section as a sibling of
+        # the identified heading section, rather than inside it. Search the
+        # complete XHTML document containing the Foreword, not just that section.
+        foreword_note_count = sum(
+            1 for node in root.iter()
+            if node.tag.rsplit("}", 1)[-1] == "li"
+            and any(
+                ancestor.tag.rsplit("}", 1)[-1] == "section"
+                and "footnotes" in ancestor.attrib.get("class", "").split()
+                for ancestor in _ancestors(root, node)
             )
+        )
         break
     if foreword_note_count != 2:
         raise SystemExit(
