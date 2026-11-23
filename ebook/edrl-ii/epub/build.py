@@ -64,8 +64,20 @@ def tidy_markdown(text):
     text = re.sub(r"^\s*\{%.*?%\}\s*$", "", text, flags=re.M)
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     text = re.sub(r"<style\b[^>]*>.*?</style\s*>", "", text, flags=re.I | re.S)
+    # Preserve explicitly marked poems as Pandoc fenced divs before stripping
+    # the source's presentation-only HTML wrappers. This retains poem semantics
+    # through conversion to EPUB XHTML, where epub.css can centre the verses.
+    poem_pattern = re.compile(
+        r'<div\b(?=[^>]*\bclass=["\']poem["\'])(?=[^>]*\bmarkdown=["\']1["\'])[^>]*>(.*?)</div\s*>',
+        flags=re.I | re.S,
+    )
+    text, poem_count = poem_pattern.subn(
+        lambda match: "\\n::: {.poem}\\n" + match.group(1).strip() + "\\n:::\\n",
+        text,
+    )
     text = re.sub(r'<div\s+class=["\']full-text["\']\s+markdown=["\']1["\']\s*>', "", text, flags=re.I)
-    # Strip presentation-only div wrappers; source HTML contains unbalanced wrappers.
+    # Strip other presentation-only div wrappers; poem wrappers have already
+    # been converted to Pandoc fenced divs and are therefore preserved.
     text = re.sub(r"<div\b[^>]*>|</div\s*>", "", text, flags=re.I)
     # XHTML requires explicit closing syntax for HTML void elements.
     text = re.sub(r"<br\s*/?>", "<br />", text, flags=re.I)
@@ -135,8 +147,19 @@ def clean_source(path):
         main, _publication_section = remove_section(main, r"^#{1,6}\s+Publication\b")
         main, notes_section = remove_section(main, r"^#{1,6}\s+Notes\b")
 
-    body = tidy_markdown("\n".join(main))
-    notes = tidy_markdown("\n".join(notes_section))
+    source_poem_count = len(re.findall(
+        r'<div\\b(?=[^>]*\\bclass=["\\']poem["\\'])(?=[^>]*\\bmarkdown=["\\']1["\\'])[^>]*>',
+        "\\n".join(main),
+        flags=re.I,
+    ))
+    body = tidy_markdown("\\n".join(main))
+    output_poem_count = body.count("::: {.poem}")
+    if output_poem_count != source_poem_count:
+        raise SystemExit(
+            f"Poem preservation check failed for {path.name}: "
+            f"source {source_poem_count}, manuscript {output_poem_count}."
+        )
+    notes = tidy_markdown("\\n".join(notes_section))
     if notes:
         body += "\n\n" + notes
     return body
