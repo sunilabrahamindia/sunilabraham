@@ -292,7 +292,17 @@ def rebuild_epub_navigation(epub_path):
         id_locations = {}
         headings = []
         for path in spine_paths:
-            root = ET.fromstring(source_zip.read(path))
+            raw_xhtml = source_zip.read(path)
+            try:
+                root = ET.fromstring(raw_xhtml)
+            except ET.ParseError as exc:
+                bad_lines = raw_xhtml.decode("utf-8", errors="replace").splitlines()
+                bad_line, bad_column = exc.position
+                excerpt = bad_lines[bad_line - 1] if 0 < bad_line <= len(bad_lines) else ""
+                raise SystemExit(
+                    f"Malformed EPUB XHTML in {path} at line {bad_line}, column {bad_column}: "
+                    f"{exc}. Source: {excerpt[:240]}"
+                )
             documents[path] = root
             for element in root.iter():
                 element_id = element.attrib.get("id")
