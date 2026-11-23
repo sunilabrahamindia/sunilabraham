@@ -177,7 +177,6 @@ except Exception as exc:
 author_material = """::: {.author-portrait}
 ![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
 :::
-
 ::: {.epigraph}
 > So dance snake, dance!  
 > We'll set fire to divisions of caste,  
@@ -239,6 +238,8 @@ for item in items:
     checks.append((item["title"], len(body), ref_count, note_count, out_ref_count, out_note_count))
 
 manuscript = "\n".join(parts).rstrip() + "\n"
+# Match the print build: use straight quotation marks and apostrophes throughout.
+manuscript = manuscript.translate(str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"'}))
 manuscript_path = OUT / "manuscript.md"
 manuscript_path.write_text(manuscript, encoding="utf-8")
 print(f"Manuscript created: {manuscript_path} ({len(manuscript):,} characters; {len(items)} essays).")
@@ -357,8 +358,7 @@ def rebuild_epub_navigation(epub_path):
                     notes_heading.text = "Notes"
                     footnotes.insert(0, notes_heading)
             # Add EPUB footnote semantics to the essay's source-authored links.
-            for link in root.iter():
-                if local_name(link.tag) != "a":
+            for link in root.iter():                if local_name(link.tag) != "a":
                     continue
                 href = link.attrib.get("href", "")
                 if href.startswith("#note-"):
@@ -442,7 +442,7 @@ def rebuild_epub_navigation(epub_path):
                             "title-page": "Full Title Page",
                             "cover-heading": "Front Cover",
                         }.get(heading_id, title)
-                        front_matter_ids = {"cover-heading", "half-title", "title-page", "publication-information", "foreword", "editors-note", "acknowledgement", "about-the-author"}
+                        front_matter_ids = {"cover-heading", "half-title", "title-page", "publication-information", "foreword", "editors-note", "about-the-author"}
                         nav_level = 1 if heading_id in front_matter_ids else int(tag[1])
                         headings.append((nav_level, toc_title, path, heading_id))
 
@@ -537,8 +537,7 @@ def rebuild_epub_navigation(epub_path):
             relative = posixpath.relpath(first_essay[2], posixpath.dirname(nav_path) or ".")
             ET.SubElement(li, qname(xhtml_ns, "a"), {
                 qname(epub_ns, "type"): "bodymatter",
-                "href": relative + "#" + first_essay[3],
-            }).text = "Start of content"
+                "href": relative + "#" + first_essay[3],            }).text = "Start of content"
 
         # Rebuild the visible Contents page, including H1, H2 and H3 entries.
         contents_path = None
@@ -717,8 +716,7 @@ def rebuild_epub_navigation(epub_path):
             item.attrib["id"]: posixpath.normpath(posixpath.join(check_dir, unquote(item.attrib["href"])))
             for item in check_opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
             if item.attrib.get("id") and item.attrib.get("href")
-        }
-        check_nav = next(
+        }        check_nav = next(
             (path for item_id, path in check_manifest.items()
              if "nav" in next((item.attrib.get("properties", "").split()
                               for item in check_opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
@@ -744,7 +742,7 @@ def rebuild_epub_navigation(epub_path):
 
 
 subprocess.run([
-    pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+smart",
+    pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html-smart",
     "--to=epub3", "--output", str(epub), "--metadata-file", str(meta), "--epub-title-page=false",
     "--resource-path=" + str(OUT), "--split-level=1", "--css=" + str(css), "--epub-cover-image=" + str(COVER_PATH),
 ], check=True)
