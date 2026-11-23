@@ -52,3 +52,13 @@ sup a { text-decoration: none; }
 /* Keep the two intentional title leaves distinct without imposing recto/verso rules. */
 section.half-title { break-after: page; page-break-after: always; }
 section.book-title { break-after: page; page-break-after: always; }
+
+
+/* Start major front-matter sections at a fresh reader page.
+   Acknowledgement deliberately follows the Editor's Note without a break. */
+section#foreword,
+section#editors-note,
+section#contents {
+  break-before: page;
+  page-break-before: always;
+}
