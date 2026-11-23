@@ -331,8 +331,8 @@ def rebuild_epub_navigation(epub_path):
             documents[path] = root
             if posixpath.basename(path) == "cover.xhtml":
                 cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
-                if cover_body is not None and not any(element.attrib.get("id") == "cover" for element in root.iter()):
-                    cover_heading = ET.Element(qname(xhtml_ns, "h1"), {"id": "cover", "class": "visually-hidden"})
+                if cover_body is not None and not any(local_name(element.tag) == "h1" and element.attrib.get("id") == "cover-heading" for element in root.iter()):
+                    cover_heading = ET.Element(qname(xhtml_ns, "h1"), {"id": "cover-heading", "class": "visually-hidden"})
                     cover_heading.text = "Cover"
                     cover_body.insert(0, cover_heading)
             parent_map = {child: parent for parent in root.iter() for child in parent}
@@ -592,6 +592,62 @@ subprocess.run([
 ], check=True)
 
 rebuild_epub_navigation(epub)
+
+# Correct legacy NCX Notes destinations using each essay's own chapter file.
+def repair_legacy_ncx(epub_path):
+    ncx_namespace = "http://www.daisy.org/z3986/2005/ncx/"
+    opf_namespace = "http://www.idpf.org/2007/opf"
+    with zipfile.ZipFile(epub_path, "r") as source_zip:
+        container = ET.fromstring(source_zip.read("META-INF/container.xml"))
+        container_namespace = "urn:oasis:names:tc:opendocument:xmlns:container"
+        rootfile = container.find(f".//{{{container_namespace}}}rootfile")
+        opf_path = rootfile.attrib["full-path"]
+        opf_dir = posixpath.dirname(opf_path)
+        opf = ET.fromstring(source_zip.read(opf_path))
+        ncx_item = next((item for item in opf.findall(f".//{{{opf_namespace}}}manifest/{{{opf_namespace}}}item")
+                         if item.attrib.get("media-type") == "application/x-dtbncx+xml"), None)
+        if not ncx_item:
+            return
+        ncx_path = posixpath.normpath(posixpath.join(opf_dir, unquote(ncx_item.attrib["href"])))
+        ncx_root = ET.fromstring(source_zip.read(ncx_path))
+        parent_map = {child: parent for parent in ncx_root.iter() for child in parent}
+        updated = False
+        for nav_point in ncx_root.iter(f"{{{ncx_namespace}}}navPoint"):
+            label = nav_point.find(f"{{{ncx_namespace}}}navLabel/{{{ncx_namespace}}}text")
+            if label is None or (label.text or "").strip().casefold() != "notes":
+                continue
+            parent = parent_map.get(nav_point)
+            while parent is not None and parent.tag != f"{{{ncx_namespace}}}navPoint":
+                parent = parent_map.get(parent)
+            if parent is None:
+                continue
+            parent_content = parent.find(f"{{{ncx_namespace}}}content")
+            if parent_content is None:
+                continue
+            parent_file = parent_content.attrib.get("src", "").split("#", 1)[0]
+            chapter_path = posixpath.normpath(posixpath.join(posixpath.dirname(ncx_path), unquote(parent_file)))
+            if chapter_path not in source_zip.namelist():
+                continue
+            chapter = ET.fromstring(source_zip.read(chapter_path))
+            note_ids = [element.attrib["id"] for element in chapter.iter()
+                        if element.attrib.get("id", "").startswith("notes")]
+            if not note_ids:
+                continue
+            note_id = "notes" if "notes" in note_ids else note_ids[0]
+            note_content = nav_point.find(f"{{{ncx_namespace}}}content")
+            if note_content is not None:
+                note_content.set("src", parent_file + "#" + note_id)
+                updated = True
+        if updated:
+            replacement = ET.tostring(ncx_root, encoding="utf-8", xml_declaration=True)
+            temp_path = epub_path.with_suffix(".ncx.tmp")
+            with zipfile.ZipFile(temp_path, "w") as target_zip:
+                for info in source_zip.infolist():
+                    target_zip.writestr(info, replacement if info.filename == ncx_path else source_zip.read(info.filename))
+    if updated:
+        shutil.move(str(temp_path), str(epub_path))
+
+repair_legacy_ncx(epub)
 
 with zipfile.ZipFile(epub) as archive:
     bad_member = archive.testzip()
