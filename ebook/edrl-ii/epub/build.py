@@ -251,11 +251,11 @@ expected_signature = [
 if [foreword_lines[i].strip() for i in signature_indices[-4:]] != expected_signature:
     raise SystemExit("Foreword signature formatting check failed: source signature differs from expected text.")
 signature_html = (
-    '<div class="signature" style="display:block; text-align:right; margin-top:0.55em;">'
-    '<p class="signature-name" style="display:block; text-align:right; text-indent:0; margin:0.08em 0; line-height:1.12;"><strong>Dr. Y. T. Vinayaraj</strong></p>'
-    '<p class="signature-role" style="display:block; text-align:right; text-indent:0; margin:0.08em 0; line-height:1.12;">Director</p>'
-    '<p class="signature-institution" style="display:block; text-align:right; text-indent:0; margin:0.08em 0; line-height:1.12;">Christian Institute for the Study of Religion and Society</p>'
-    '<p class="signature-date" style="display:block; text-align:right; text-indent:0; margin:0.08em 0; line-height:1.12;">9 November 2026</p>'
+    '<div class="signature">'
+    '<p class="signature-name"><strong>Dr. Y. T. Vinayaraj</strong></p>'
+    '<p class="signature-role">Director</p>'
+    '<p class="signature-institution">Christian Institute for the Study of Religion and Society</p>'
+    '<p class="signature-date">9 November 2026</p>'
     '</div>'
 )
 foreword_text = "\n".join(foreword_lines[:signature_indices[-4]] + [signature_html])
@@ -270,13 +270,13 @@ foreword_text = re.sub(
 def foreword_note_html(note_id, note_text):
     note_text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", note_text)
     return (
-        f'<li id="note-{note_id}" style="display:list-item; text-align:left; margin:0.25em 0; line-height:1.22;">{note_text} '
+        f'<li id="note-{note_id}">{note_text} '
         f'<a href="#ref-{note_id}" aria-label="Back to note reference">↩</a></li>'
     )
 foreword_notes_html = (
-    '\n\n<section class="endnotes" style="display:block; text-align:left;">\n'
-    '<h3 id="notes" style="text-align:left; text-indent:0;">Notes</h3>\n'
-    '<ol style="display:block; text-align:left; margin:0.3em 0; padding-left:1.5em;">\n'
+    '\n\n<section class="endnotes">\n'
+    '<h3 id="notes">Notes</h3>\n'
+    '<ol>\n'
     + "\n".join(
         foreword_note_html(note_id, foreword_definitions[note_id])
         for note_id in sorted(foreword_definitions, key=int)
