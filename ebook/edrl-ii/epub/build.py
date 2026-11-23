@@ -328,6 +328,39 @@ def rebuild_epub_navigation(epub_path):
                     f"Malformed EPUB XHTML in {path} at line {bad_line}, column {bad_column}: "
                     f"{exc}. Source: {excerpt[:240]}"
                 )
+            # Repair semantic EPUB structures before navigation is collected.
+            parent_map = {child: parent for parent in root.iter() for child in parent}
+            for footnotes in (element for element in root.iter()
+                              if local_name(element.tag) == "section"
+                              and "footnotes" in element.attrib.get("class", "").split()):
+                if not any(local_name(child.tag) in ("h1", "h2", "h3") for child in footnotes):
+                    notes_heading = ET.Element(qname(xhtml_ns, "h2"), {"id": "notes"})
+                    notes_heading.text = "Notes"
+                    footnotes.insert(0, notes_heading)
+            # Pandoc emits linked footnote markers without a <sup> wrapper.
+            for link in list(root.iter()):
+                if local_name(link.tag) != "a" or "footnote-ref" not in link.attrib.get("class", "").split():
+                    continue
+                parent = parent_map.get(link)
+                if parent is None or local_name(parent.tag) == "sup":
+                    continue
+                superscript = ET.Element(qname(xhtml_ns, "sup"))
+                superscript.append(link)
+                link_tail = link.tail
+                link.tail = None
+                superscript.tail = link_tail
+                index = list(parent).index(link)
+                parent.remove(link)
+                parent.insert(index, superscript)
+            # Align the foreword sign-off and epigraph attribution to the right.
+            for paragraph in root.iter():
+                if local_name(paragraph.tag) != "p":
+                    continue
+                paragraph_text = " ".join("".join(paragraph.itertext()).split())
+                if "Y.T. Vinayaraj" in paragraph_text:
+                    paragraph.set("class", (paragraph.attrib.get("class", "") + " signature").strip())
+                if "Cittar Gnanakkovai" in paragraph_text or "Pambatti Cittar, verse 123" in paragraph_text:
+                    paragraph.set("class", (paragraph.attrib.get("class", "") + " epigraph-attribution").strip())
             documents[path] = root
             if posixpath.basename(path) == "cover.xhtml":
                 cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
@@ -489,22 +522,28 @@ def rebuild_epub_navigation(epub_path):
             else:
                 section.append(new_visible_list)
             break
-            old_list = next((element for element in section if local_name(element.tag) == "ol"), None)
-            new_visible_list = make_contents_list(path)
-            section.set("role", "doc-toc")
-            if old_list is not None:
-                index = list(section).index(old_list)
-                section.remove(old_list)
-                section.insert(index, new_visible_list)
-            else:
-                index = list(section).index(contents_heading) + 1
-                section.insert(index, new_visible_list)
-            break
 
         if not contents_path:
             raise SystemExit("EPUB navigation check failed: visible Contents section was not found.")
 
-        updated = {nav_path: ET.tostring(nav_root, encoding="utf-8", xml_declaration=True)}
+        # Declare a reflowable, non-spread publication to avoid print-style
+        # recto/verso blank pages in reading systems that honour rendition metadata.
+        prefix_value = opf.attrib.get("prefix", "").strip()
+        rendition_prefix = "rendition: http://www.idpf.org/vocab/rendition/#"
+        if "rendition:" not in prefix_value:
+            opf.set("prefix", (prefix_value + " " + rendition_prefix).strip())
+        metadata_node = opf.find(f"{{{opf_ns}}}metadata")
+        if metadata_node is not None:
+            for prop, value in (("rendition:layout", "reflowable"), ("rendition:spread", "none")):
+                for existing in list(metadata_node):
+                    if existing.attrib.get("property") == prop:
+                        metadata_node.remove(existing)
+                ET.SubElement(metadata_node, qname(opf_ns, "meta"), {"property": prop}).text = value
+
+        updated = {
+            nav_path: ET.tostring(nav_root, encoding="utf-8", xml_declaration=True),
+            opf_path: ET.tostring(opf, encoding="utf-8", xml_declaration=True),
+        }
 
         # Rebuild the legacy NCX from the verified EPUB 3 navigation tree.
         # This prevents stale Pandoc note links from pointing into another essay.
