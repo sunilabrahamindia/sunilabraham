@@ -1,47 +1,86 @@
-/* EDRL II: accessible, reflowable EPUB 3 typography.
-   No fixed page geometry, forced page breaks, or reader colour overrides. */
+/* EDRL II EPUB 3: reflowable, reader-friendly and accessible typography.
+   Avoid fixed dimensions and colour overrides; respect reader themes. */
 html { hanging-punctuation: first last; }
-body { font-family: serif; line-height: 1.55; widows: 2; orphans: 2; text-align: left; hyphens: manual; }
-p { margin: 0; text-indent: 1.15em; }
-h1,h2,h3,h4,h5,h6,blockquote p,li p,p:first-child,.title-page p,.author-portrait p,.epigraph p { text-indent: 0; }
-h1 { margin: 1.8em 0 0.9em; break-after: avoid; line-height: 1.2; text-align: left; }
-h2,h3,h4,h5,h6 { margin: 1.45em 0 0.55em; break-after: avoid; line-height: 1.25; }
-p + p { margin-top: 0.65em; }
+body {
+  font-family: serif;
+  font-size: 1em;
+  line-height: 1.4;
+  widows: 2;
+  orphans: 2;
+  text-align: left;
+  hyphens: auto;
+}
+p { margin: 0; text-indent: 1.1em; }
+h1, h2, h3, h4, h5, h6,
+blockquote p, li p, p:first-child,
+.title-page p, .author-portrait p, .epigraph p {
+  text-indent: 0;
+}
+h1, h2 {
+  break-before: page;
+  page-break-before: always;
+  break-after: avoid;
+  page-break-after: avoid;
+  line-height: 1.2;
+}
+h1 { margin: 1.2em 0 0.65em; text-align: left; }
+h2 { margin: 1.1em 0 0.5em; }
+h3, h4, h5, h6 {
+  margin: 1em 0 0.4em;
+  break-after: avoid;
+  line-height: 1.25;
+}
+p + p { margin-top: 0.4em; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 0.12em; }
+sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
 sup a { text-decoration: none; }
-blockquote { margin: 1em 2em; }
-blockquote p { margin: 0 0 0.55em; }
+blockquote { margin: 0.9em 1.5em; }
+blockquote p { margin: 0 0 0.35em; }
 blockquote p:last-child { margin-bottom: 0; }
-.poem { margin: 1.35em 0; text-align: center; break-inside: avoid; }
-.poem p { margin: 0; text-indent: 0; line-height: 1.55; text-align: center; }
-.poem p + p { margin-top: 1.1em; }
 img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; max-width: 100%; font-size: 0.95em; }
-th,td { padding: 0.3em 0.45em; vertical-align: top; }
-hr { border: 0; border-top: 1px solid currentColor; margin: 1.8em 0; }
-h1.book-title, h2.book-title { margin: 2.2em auto 0.5em; max-width: 19em; font-size: 2em; font-weight: 600; line-height: 1.18; text-align: center; }
-.title-page { margin: 0 auto 2em; text-align: center; }
-.title-page .author-name { margin-top: 1.5em; font-size: 1.2em; text-align: center; }
-.title-page .publisher-name { margin-top: 3em; text-align: center; }
-.title-page .publication-date { margin-top: 0.6em; font-size: 0.9em; text-align: center; }
-.author-portrait { margin: 1.5em auto; text-align: center; break-inside: avoid; }
-.author-portrait img { display: block; width: 70%; max-width: 18em; height: auto; margin: 0 auto; }
-.epigraph { max-width: 34em; margin: 2em auto; text-align: center; }
-.epigraph blockquote { margin: 0; }
-.epigraph p { text-indent: 0; line-height: 1.5; }
-a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; border-top: 1px solid currentColor; text-align: right; font-size: 0.9em; }
+th, td { padding: 0.3em 0.45em; vertical-align: top; }
+hr { border: 0; border-top: 1px solid currentColor; margin: 1.5em 0; }
 
-/* Front-matter hierarchy and accessible cover navigation. */
-.half-title { margin: 3em 0 1.5em; font-size: 1.65em; font-weight: 600; line-height: 1.25; text-align: center; }
-.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+/* Cover: no visible title or label on the cover page. */
+#cover-heading { margin: 0; padding: 0; }
 
-/* Reflowable front matter: no print-style recto/verso positioning. */
-.publication-details { margin: 1.2em 0 1.8em; padding: 1em 1.15em; border: 1px solid currentColor; }
-.publication-details p { margin: 0.35em 0; text-indent: 0; }
+/* Distinct, centred title page. */
+h1.book-title, h2.book-title {
+  margin: 2.2em auto 0.7em;
+  max-width: 19em;
+  font-size: 2em;
+  font-weight: 600;
+  line-height: 1.18;
+  text-align: center;
+}
+.title-page {
+  margin: 0 auto 2em;
+  text-align: center;
+}
+.title-page p,
+.title-page .author-name,
+.title-page .publisher-name,
+.title-page .publication-date {
+  text-align: center !important;
+  text-indent: 0;
+}
+.title-page .author-name { margin-top: 1.25em; font-size: 1.15em; }
+.title-page .publisher-name { margin-top: 1.8em; }
+.title-page .publication-date { margin-top: 0.5em; font-size: 0.95em; }
+
+/* Publication information. */
+.publication-details {
+  margin: 1.2em 0 1.8em;
+  padding: 0.8em 1em;
+  border: 1px solid currentColor;
+}
+.publication-details p { margin: 0.3em 0; text-indent: 0; }
 .publication-details strong { display: inline-block; min-width: 8.5em; }
-/* Give the archival portrait and literary epigraph their own reader pages. */
+
+/* Portrait and epigraph are intentionally isolated. */
 .author-portrait {
-  margin: 1.8em auto 1em;
+  margin: 1em auto;
   text-align: center;
   break-before: page;
   page-break-before: always;
@@ -49,44 +88,76 @@ a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; borde
   page-break-after: always;
 }
 .author-portrait figure { margin: 0 auto; }
-.author-portrait img { width: auto; max-width: min(65%, 16em); max-height: 22em; }
-.author-portrait figcaption { margin-top: 0.45em; font-size: 0.88em; }
-
+.author-portrait img {
+  display: block;
+  width: auto;
+  max-width: min(65%, 16em);
+  max-height: 22em;
+  margin: 0 auto;
+}
+.author-portrait figcaption { margin-top: 0.45em; font-size: 0.88em; text-align: center; }
 .epigraph {
   max-width: 34em;
-  margin: 1.4em auto 2em;
-  padding-top: 16vh;
+  margin: 0 auto;
+  padding-top: 12vh;
   text-align: center;
   break-before: page;
   page-break-before: always;
 }
 .epigraph blockquote,
 .epigraph blockquote p { text-align: center; }
-/* The poet/title credit is inside the epigraph blockquote; override verse centring. */
-.epigraph blockquote p.epigraph-attribution { margin-top: 0.9em !important; text-align: right !important; }
+.epigraph p { line-height: 1.25; margin: 0; }
+.epigraph blockquote p.epigraph-attribution {
+  margin-top: 0.8em !important;
+  text-align: right !important;
+}
+
+/* Poetry: compact leading, modest stanza separation. */
+.poem {
+  margin: 1em 0;
+  text-align: center;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.poem p {
+  margin: 0;
+  text-indent: 0;
+  line-height: 1.22;
+  text-align: center;
+}
+.poem p + p { margin-top: 0.45em; }
+
+/* Signatures and navigation. */
 .signature { margin-top: 1em !important; text-align: right; }
-section.footnotes > h2,
-section.footnotes > h3 { margin: 1.5em 0 0.7em; font-size: 1.25em; }
-sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
-sup a { text-decoration: none; }
+a.back-to-contents {
+  display: block;
+  margin: 1.6em 0 0;
+  padding-top: 0.55em;
+  border-top: 1px solid currentColor;
+  text-align: right;
+  font-size: 0.9em;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
-/* Keep the two intentional title leaves distinct without imposing recto/verso rules. */
-section.half-title { break-after: page; page-break-after: always; }
-section.book-title { break-after: page; page-break-after: always; }
-
-
-/* Start major front-matter sections at a fresh reader page.
-   Acknowledgement deliberately follows the Editor's Note without a break. */
-#foreword,
-#editors-note,
-#about-the-author,
-#contents {
+/* Major front-matter sections begin on fresh pages. */
+#foreword, #editors-note, #about-the-author, #contents {
   break-before: page;
   page-break-before: always;
 }
-
-/* Keep the Editor's Note sign-off aligned like the print edition. */
-.editor-signature,
-.editor-signature p {
-  text-align: right;
+.editor-signature, .editor-signature p { text-align: right; }
+section.footnotes > h2, section.footnotes > h3 {
+  margin: 1.2em 0 0.6em;
+  font-size: 1.2em;
+  break-before: avoid;
+  page-break-before: auto;
 }
