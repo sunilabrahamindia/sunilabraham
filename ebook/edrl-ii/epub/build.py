@@ -148,7 +148,7 @@ def clean_source(path):
         main, notes_section = remove_section(main, r"^#{1,6}\s+Notes\b")
 
     source_poem_count = len(re.findall(
-        r'<div\b(?=[^>]*\bclass=["\']poem["\\'])(?=[^>]*\bmarkdown=["\']1["\\'])[^>]*>',
+        r"""<div\b(?=[^>]*\bclass=["']poem["'])(?=[^>]*\bmarkdown=["']1["'])[^>]*>""",
         "\n".join(main),
         flags=re.I,
     ))
