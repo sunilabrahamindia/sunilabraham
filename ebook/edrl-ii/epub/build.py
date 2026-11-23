@@ -387,7 +387,7 @@ def rebuild_epub_navigation(epub_path):
                 if local_name(paragraph.tag) != "p":
                     continue
                 paragraph_text = " ".join("".join(paragraph.itertext()).split())
-                normalised_signature = re.sub(r"\\s+", "", paragraph_text).casefold()
+                normalised_signature = re.sub(r"\s+", "", paragraph_text).casefold()
                 if "y.t.vinayaraj" in normalised_signature:
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " signature").strip())
                 if "Cittar Gnanakkovai" in paragraph_text or "Pambatti Cittar, verse 123" in paragraph_text:
