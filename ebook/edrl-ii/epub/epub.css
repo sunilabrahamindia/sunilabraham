@@ -91,10 +91,8 @@ hr {
 .half-title {
   page-break-before: always;
   break-before: page;
-  page-break-after: always;
-  break-after: page;
   text-align: center;
-  padding-top: 26vh;
+  padding-top: 5em;
 }
 .half-title h1 {
   page-break-before: auto;
@@ -114,7 +112,7 @@ hr {
   page-break-after: always;
   break-after: page;
   text-align: center;
-  padding-top: 17vh;
+  padding-top: 3.5em;
 }
 .title-page h1 {
   page-break-before: auto;
@@ -134,7 +132,7 @@ hr {
   text-align: center;
 }
 .title-page-imprint {
-  margin-top: 9em;
+  margin-top: 4em;
   font-size: 0.82em;
   letter-spacing: 0.1em;
   line-height: 1.5;
