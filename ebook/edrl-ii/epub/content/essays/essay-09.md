@@ -306,28 +306,3 @@ The challenging task is to translate these political ideas to blend with the cul
 
 {% include navbox-amaa.html %}
 
-
-<style>
-.full-text {
-  margin: 1.5rem 0;
-  padding: 1.25rem;
-  border: 1px solid var(--border-color, #d0d7de);
-  border-left: 4px solid #1f5fbf;
-  border-radius: 0.5rem;
-  background: transparent;
-}
-
-.full-text p {
-  text-align: justify;
-}
-  .poem {
-  margin: 1em 0 1em 1.5em;
-  line-height: 1.7;
-}
-
-.article-content blockquote {
-  margin-left: 1.5em;
-  font-style: italic;
-}
-</style>
-
