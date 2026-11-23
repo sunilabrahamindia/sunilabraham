@@ -32,8 +32,7 @@ The EPUB build is controlled by several different kinds of files. They do not al
 The active book-local text sources are in [`ebook/edrl-ii/epub/content/`](https://github.com/sunilabrahamindia/sunilabraham/tree/main/ebook/edrl-ii/epub/content):
 
 - [`foreword.md`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/content/foreword.md) - text of the Foreword. The builder processes its footnotes and signature and inserts the resulting content at the Foreword marker in `front-matter.md`.
-- [`editor-note.md`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/content/editor-note.md) - text of the Editor's Note, inserted at its marker in the front matter.
-- [`acknowledgement.md`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/content/acknowledgement.md) - acknowledgement text, including the editor's sign-off, inserted at its marker in the front matter.
+- [`editor-note.md`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/content/editor-note.md) - contains the Editor's Note followed by the separate Acknowledgement section, including the editor's sign-off. Both are inserted together at the Editor's Note marker in the front matter.
 - [`about-the-author.md`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/content/about-the-author.md) - author biography, inserted at its marker in the front matter.
 - [`essays/essay-01.md` to `essays/essay-09.md`](https://github.com/sunilabrahamindia/sunilabraham/tree/main/ebook/edrl-ii/epub/content/essays) - the nine independent EPUB content copies selected by `manifest.yml`. The builder cleans and converts these copies for the EPUB; the original AMAA website articles are not directly used as the build inputs.
 
