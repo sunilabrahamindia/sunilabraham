@@ -319,15 +319,22 @@ def rebuild_epub_navigation(epub_path):
                     f"{exc}. Source: {excerpt[:240]}"
                 )
             documents[path] = root
+            parent_map = {child: parent for parent in root.iter() for child in parent}
             for element in root.iter():
                 element_id = element.attrib.get("id")
                 if element_id:
                     id_locations.setdefault(element_id, []).append(path)
                 tag = local_name(element.tag)
-                if tag in ("h1", "h2", "h3") and element_id:
+                if tag in ("h1", "h2", "h3"):
+                    # Pandoc places heading identifiers on the surrounding
+                    # section element, not always on the heading element.
+                    heading_id = element_id
+                    if not heading_id:
+                        parent = parent_map.get(element)
+                        heading_id = parent.attrib.get("id") if parent is not None else None
                     title = " ".join("".join(element.itertext()).split())
-                    if title and title.casefold() != "contents":
-                        headings.append((int(tag[1]), title, path, element_id))
+                    if title and title.casefold() != "contents" and heading_id:
+                        headings.append((int(tag[1]), title, path, heading_id))
 
         if not headings:
             raise SystemExit("EPUB navigation check failed: no identified book headings were found.")
