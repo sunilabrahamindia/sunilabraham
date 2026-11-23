@@ -56,9 +56,15 @@ section.book-title { break-after: page; page-break-after: always; }
 
 /* Start major front-matter sections at a fresh reader page.
    Acknowledgement deliberately follows the Editor's Note without a break. */
-section#foreword,
-section#editors-note,
-section#contents {
+#foreword,
+#editors-note,
+#contents {
   break-before: page;
   page-break-before: always;
+}
+
+/* Keep the Editor's Note sign-off aligned like the print edition. */
+.editor-signature,
+.editor-signature p {
+  text-align: right;
 }
