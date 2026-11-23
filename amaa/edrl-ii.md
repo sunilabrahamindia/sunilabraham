@@ -10,7 +10,7 @@ created: 2026-11-23
 
 ***Essays on Dalits, Religion and Liberation II*** (2026) is an upcoming posthumous collection of nine essays by Indian theologian and scholar [A. M. Abraham Ayrookuzhiel](/amaa/). The volume brings together writings that were not included in the earlier collection, *Essays on Dalits, Religion and Liberation* (2006). Originally published in journals and other publications between 1977 and 1990, the essays explore questions of religion, popular religious consciousness, caste, Dalit identity, theology and liberation.
 
-The book is scheduled to be published by The Sunil Abraham Project on Sunday, 29 November 2026, marking the thirtieth death anniversary of Ayrookuzhiel. It includes a foreword by [Dr. Y. T. Vinayaraj](/articles/vinayaraj/), Director of the Christian Institute for the Study of Religion and Society (CISRS), and an Editor's Note by Tito Dutta.
+The book is scheduled to be published by [The Sunil Abraham Project](/articles/sunil-abraham-project/) on Sunday, 29 November 2026, marking the thirtieth death anniversary of Ayrookuzhiel. It includes a foreword by [Dr. Y. T. Vinayaraj](/vinayaraj/), Director of the [Christian Institute for the Study of Religion and Society (CISRS)](/articles/cisrs/), and an Editor's Note by Tito Dutta.
 
 ## Contents
 
@@ -48,7 +48,7 @@ The volume is a continuation of *Essays on Dalits, Religion and Liberation*, pub
 
 The present collection brings together nine essays that were not included in the 2006 volume. Most first appeared in *Religion and Society*, the journal of CISRS. Another was published in the *Indian Journal of Theology*, while "Dalit Theology: A Movement of Counter-Culture" appeared in *Towards a Dalit Theology* in 1988.
 
-The book is scheduled for publication on Sunday, 29 November 2026, the thirtieth death anniversary of A. M. A. Ayrookuzhiel, who died on 29 November 1996. The foreword is written by Dr. Y. T. Vinayaraj, Director of CISRS. The volume also includes an Editor's Note by Tito Dutta.
+The book is scheduled for publication on Sunday, 29 November 2026, the thirtieth death anniversary of A. M. A. Ayrookuzhiel, who died on 29 November 1996. The foreword is written by [Dr. Y. T. Vinayaraj](/vinayaraj/), Director of the [Christian Institute for the Study of Religion and Society (CISRS)](/articles/cisrs/). The volume also includes an Editor's Note by Tito Dutta.
 
 ## Production and Typesetting
 
@@ -64,7 +64,7 @@ The paperback is designed in A5 format. The production workflow maintains the bo
 | Author | A. M. Abraham Ayrookuzhiel |
 | Foreword | Dr. Y. T. Vinayaraj |
 | Editor | Tito Dutta |
-| Publisher | The Sunil Abraham Project |
+| Publisher | [The Sunil Abraham Project](/articles/sunil-abraham-project/) |
 | Language | English |
 | Publication date | Sunday, 29 November 2026 |
 | Paperback ISBN-13 | 978-93-345-8524-7 |
