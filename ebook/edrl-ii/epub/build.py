@@ -177,6 +177,7 @@ except Exception as exc:
 author_material = """::: {.author-portrait}
 ![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
 :::
+
 ::: {.epigraph}
 > So dance snake, dance!  
 > We'll set fire to divisions of caste,  
@@ -538,7 +539,8 @@ def rebuild_epub_navigation(epub_path):
             relative = posixpath.relpath(first_essay[2], posixpath.dirname(nav_path) or ".")
             ET.SubElement(li, qname(xhtml_ns, "a"), {
                 qname(epub_ns, "type"): "bodymatter",
-                "href": relative + "#" + first_essay[3],            }).text = "Start of content"
+                "href": relative + "#" + first_essay[3],
+            }).text = "Start of content"
 
         # Rebuild the visible Contents page, including H1, H2 and H3 entries.
         contents_path = None
@@ -717,7 +719,8 @@ def rebuild_epub_navigation(epub_path):
             item.attrib["id"]: posixpath.normpath(posixpath.join(check_dir, unquote(item.attrib["href"])))
             for item in check_opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
             if item.attrib.get("id") and item.attrib.get("href")
-        }        check_nav = next(
+        }
+        check_nav = next(
             (path for item_id, path in check_manifest.items()
              if "nav" in next((item.attrib.get("properties", "").split()
                               for item in check_opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
