@@ -1048,7 +1048,8 @@ with zipfile.ZipFile(epub) as foreword_check:
             if node.tag.rsplit("}", 1)[-1] == "li"
             and any(
                 ancestor.tag.rsplit("}", 1)[-1] == "section"
-                and "footnotes" in ancestor.attrib.get("class", "").split()
+                and ("footnotes" in ancestor.attrib.get("class", "").split()
+                     or "endnotes" in ancestor.attrib.get("class", "").split())
                 for ancestor in _ancestors(root, node)
             )
         )
@@ -1076,8 +1077,40 @@ with zipfile.ZipFile(epub) as archive:
     epub_titles = [node.text for node in opf.findall(".//dc:title", opf_ns) if node.text]
     if not epub_titles or "Essays on Dalits, Religion and Liberation II" not in epub_titles[0]:
         raise SystemExit("EPUB metadata check failed: book title is missing.")
-    if len([name for name in names if name.endswith(".xhtml")]) < len(items):
-        raise SystemExit("EPUB chapter check failed: fewer XHTML files than expected essays.")
+    if len([name for name in names if name.endswith(".xhtml")]) < len(items) + 7:
+        raise SystemExit("EPUB chapter check failed: front matter and essay documents were not split as expected.")
+    # Verify front-matter isolation and content integrity, not merely ZIP validity.
+    xhtml_docs = {}
+    for name in names:
+        if name.endswith(".xhtml"):
+            xhtml_docs[name] = ET.fromstring(archive.read(name))
+    def find_id(identifier):
+        for doc_name, doc_root in xhtml_docs.items():
+            node = next((element for element in doc_root.iter()
+                         if element.attrib.get("id") == identifier), None)
+            if node is not None:
+                return doc_name, node
+        return None, None
+    required_ids = ["publication-information", "author-portrait-page", "epigraph-page", "foreword", "editors-note", "contents"]
+    locations = {identifier: find_id(identifier)[0] for identifier in required_ids}
+    if any(value is None for value in locations.values()):
+        raise SystemExit(f"Front-matter structure check failed: {locations}")
+    if len(set(locations.values())) != len(locations):
+        raise SystemExit(f"Front-matter page isolation failed: {locations}")
+    foreword_file, foreword_node = find_id("foreword")
+    foreword_text_content = " ".join("".join(foreword_node.itertext()).split())
+    for required_phrase in ("The Christian Institute for the Study of Religion and Society", "His dedication to the study of religion", "We also thank Rajiv Gautam", "Dr. Y. T. Vinayaraj"):
+        if required_phrase not in foreword_text_content:
+            raise SystemExit(f"Foreword content check failed: missing '{required_phrase}'.")
+    foreword_paragraphs = [node for node in foreword_node.iter()
+                           if node.tag.rsplit("}", 1)[-1] == "p"]
+    if len(foreword_paragraphs) < 10:
+        raise SystemExit(f"Foreword paragraph check failed: expected at least 10 paragraphs, found {len(foreword_paragraphs)}.")
+    if "footnotes" in " ".join(node.attrib.get("class", "") for node in foreword_node.iter()):
+        raise SystemExit("Duplicate footnote semantics remain in the Foreword.")
+    if "signature" not in " ".join(node.attrib.get("class", "") for node in foreword_node.iter()):
+        raise SystemExit("Foreword signature block is missing.")
+    print("Front-matter checks passed: separate XHTML pages, complete Foreword paragraphs and signature.")
 print(f"EPUB created and package checks passed: {epub} ({epub.stat().st_size:,} bytes).")
 
 print("PREVIEW BUILD COMPLETE. This is a review proof, not a publication-approved edition.")
