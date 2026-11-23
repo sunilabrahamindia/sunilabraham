@@ -1,7 +1,25 @@
 name: Build EDRL II editorial preview
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "ebook/edrl-ii/epub/**"
+      - "ebook/edrl-ii/manifest.yml"
+      - "ebook/edrl-ii/foreword.md"
+      - "amaa/state-of-hinduism-in-2000-ad-full-text.md"
+      - "amaa/religion-spirituality-and-aspirations-of-the-people-full-text.md"
+      - "amaa/living-hindu-popular-religious-consciousness-full-text.md"
+      - "amaa/the-church-and-the-study-of-religion.md"
+      - "amaa/religions-and-the-aspirations-of-the-people.md"
+      - "amaa/religion-way-salvation-ideology-oppression-full-text.md"
+      - "amaa/dalit-theology-movement-counter-culture-full-text.md"
+      - "amaa/dalit-liberation-some-reflections-on-their-ideological-predicament.md"
+      - "amaa/the-ideological-nature-of-the-emerging-dalit-consciousness.md"
+      - ".github/workflows/build-edrl-ii.yml"
   workflow_dispatch:
+
 permissions:
   contents: read
 
@@ -31,3 +49,4 @@ jobs:
           name: edrl-ii-editorial-preview
           path: ebook/edrl-ii/epub/output/edrl-ii-preview.epub
           if-no-files-found: error
+          retention-days: 1
