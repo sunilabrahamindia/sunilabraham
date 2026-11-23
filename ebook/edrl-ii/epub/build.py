@@ -8,6 +8,8 @@ import sys
 import zipfile
 import urllib.request
 import xml.etree.ElementTree as ET
+import posixpath
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / "ebook" / "edrl-ii"
@@ -19,6 +21,8 @@ FOREWORD_SOURCE = BASE / "foreword.md"
 OUT.mkdir(parents=True, exist_ok=True)
 COVER_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/edrl-ii-v0.2.jpg"
 COVER_PATH = OUT / "edrl-ii-cover.jpg"
+AUTHOR_PHOTO_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/a-m-a-ayrookuzhiel-print-book-photo-01.png"
+AUTHOR_PHOTO_PATH = OUT / "author-portrait.png"
 
 def parse_manifest(path):
     items = []
@@ -132,6 +136,39 @@ if foreword_refs != 2 or foreword_notes != 2:
     raise SystemExit(f"Foreword reference check failed: {foreword_refs} markers, {foreword_notes} reference entries.")
 front_matter = front_matter.replace(foreword_marker, foreword_text)
 
+# Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
+# in the print source, but present them as responsive EPUB content.
+try:
+    request = urllib.request.Request(AUTHOR_PHOTO_URL, headers={"User-Agent": "EDRL-II-ebook-build"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        author_photo_bytes = response.read()
+    if len(author_photo_bytes) < 10000 or not author_photo_bytes.startswith(bytes.fromhex("89504e470d0a1a0a")):
+        raise SystemExit("Author photograph failed PNG validation.")
+    AUTHOR_PHOTO_PATH.write_bytes(author_photo_bytes)
+except Exception as exc:
+    raise SystemExit(f"Could not retrieve the author's photograph: {exc}")
+
+author_material = """::: {.author-portrait}
+![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
+:::
+
+::: {.epigraph}
+> So dance snake, dance!  
+> We'll set fire to divisions of caste,  
+> We'll debate philosophical questions in the market place;  
+> We'll have dealings with despised households,  
+> We'll go around in different paths.
+>
+> — *Cittar Gnanakkovai*  
+> Pambatti Cittar, verse 123.
+:::
+
+"""
+foreword_section = '\n:::: {.frontmatter-section}\n# Foreword'
+if foreword_section not in front_matter:
+    raise SystemExit("Could not locate the Foreword position for the author portrait and epigraph.")
+front_matter = front_matter.replace(foreword_section, "\n" + author_material + ":::: {.frontmatter-section}\n# Foreword", 1)
+
 def insert_epub_section(filename, marker):
     source = EPUB / filename
     if not source.is_file():
@@ -172,7 +209,7 @@ for item in items:
         raise SystemExit(f"Footnote references missing from {item['title']}: source {ref_count}, manuscript {out_ref_count}.")
     if note_count and out_note_count < note_count:
         raise SystemExit(f"Footnote notes missing from {item['title']}: source {note_count}, manuscript {out_note_count}.")
-    parts.extend(["# " + item["title"] + " {#essay-" + str(item["order"]) + "}", "", f"*Original publication: {item['publication_note']}*", "", body, "", "[Back to Contents](#contents)", ""])
+    parts.extend(["# " + item["title"] + " {#essay-" + str(item["order"]) + " .chapter-title}", "", f"*Original publication: {item['publication_note']}*", "", body, "", "[Back to Contents](#contents){.back-to-contents}", ""])
     checks.append((item["title"], len(body), ref_count, note_count, out_ref_count, out_note_count))
 
 manuscript = "\n".join(parts).rstrip() + "\n"
@@ -203,12 +240,253 @@ try:
     COVER_PATH.write_bytes(cover_bytes)
 except Exception as exc:
     raise SystemExit(f"Could not retrieve the EDRL II cover from the media repository: {exc}")
+
+
+def rebuild_epub_navigation(epub_path):
+    """Build complete EPUB navigation and the visible Contents list from XHTML headings."""
+    xhtml_ns = "http://www.w3.org/1999/xhtml"
+    epub_ns = "http://www.idpf.org/2007/ops"
+    container_ns = "urn:oasis:names:tc:opendocument:xmlns:container"
+    opf_ns = "http://www.idpf.org/2007/opf"
+    ET.register_namespace("", xhtml_ns)
+    ET.register_namespace("epub", epub_ns)
+
+    def qname(namespace, name):
+        return f"{{{namespace}}}{name}"
+
+    def local_name(tag):
+        return tag.rsplit("}", 1)[-1]
+
+    with zipfile.ZipFile(epub_path, "r") as source_zip:
+        names = set(source_zip.namelist())
+        container = ET.fromstring(source_zip.read("META-INF/container.xml"))
+        rootfile = container.find(f".//{{{container_ns}}}rootfile")
+        if rootfile is None:
+            raise SystemExit("EPUB navigation check failed: package document is missing.")
+        opf_path = rootfile.attrib["full-path"]
+        opf_dir = posixpath.dirname(opf_path)
+        opf = ET.fromstring(source_zip.read(opf_path))
+
+        manifest = {}
+        nav_path = None
+        for item in opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item"):
+            item_id = item.attrib.get("id")
+            href = item.attrib.get("href")
+            if item_id and href:
+                resolved = posixpath.normpath(posixpath.join(opf_dir, unquote(href.split("#", 1)[0])))
+                manifest[item_id] = resolved
+                if "nav" in item.attrib.get("properties", "").split():
+                    nav_path = resolved
+
+        if not nav_path or nav_path not in names:
+            raise SystemExit("EPUB navigation check failed: EPUB 3 navigation document is missing.")
+
+        spine_paths = []
+        for itemref in opf.findall(f".//{{{opf_ns}}}spine/{{{opf_ns}}}itemref"):
+            item_path = manifest.get(itemref.attrib.get("idref"))
+            if item_path in names and item_path.endswith((".xhtml", ".html")) and item_path not in spine_paths:
+                spine_paths.append(item_path)
+
+        documents = {}
+        id_locations = {}
+        headings = []
+        for path in spine_paths:
+            root = ET.fromstring(source_zip.read(path))
+            documents[path] = root
+            for element in root.iter():
+                element_id = element.attrib.get("id")
+                if element_id:
+                    id_locations.setdefault(element_id, []).append(path)
+                tag = local_name(element.tag)
+                if tag in ("h1", "h2", "h3") and element_id:
+                    title = " ".join("".join(element.itertext()).split())
+                    if title and title.casefold() != "contents":
+                        headings.append((int(tag[1]), title, path, element_id))
+
+        if not headings:
+            raise SystemExit("EPUB navigation check failed: no identified book headings were found.")
+
+        # Resolve fragment-only links across split XHTML files. This makes
+        # the visible Contents entries and chapter return links portable.
+        for path, root in documents.items():
+            for element in root.iter():
+                if local_name(element.tag) != "a":
+                    continue
+                href = element.attrib.get("href", "")
+                if not href.startswith("#") or len(href) == 1:
+                    continue
+                fragment = unquote(href[1:])
+                candidates = id_locations.get(fragment, [])
+                if path in candidates:
+                    continue
+                unique_targets = list(dict.fromkeys(candidates))
+                if len(unique_targets) == 1:
+                    target_path = unique_targets[0]
+                    relative = posixpath.relpath(target_path, posixpath.dirname(path) or ".")
+                    element.set("href", relative + "#" + fragment)
+
+        def make_contents_list(from_path):
+            ordered_list = ET.Element(qname(xhtml_ns, "ol"))
+            stack = [(0, ordered_list)]
+            for level, title, target_path, target_id in headings:
+                while stack[-1][0] >= level:
+                    stack.pop()
+                effective_level = min(level, stack[-1][0] + 1)
+                if effective_level != level:
+                    level = effective_level
+                li = ET.SubElement(stack[-1][1], qname(xhtml_ns, "li"))
+                relative = posixpath.relpath(target_path, posixpath.dirname(from_path) or ".")
+                anchor = ET.SubElement(li, qname(xhtml_ns, "a"), {"href": relative + "#" + target_id})
+                anchor.text = title
+                nested = ET.SubElement(li, qname(xhtml_ns, "ol"))
+                stack.append((level, nested))
+
+            parent_map = {child: parent for parent in ordered_list.iter() for child in parent}
+            for empty_list in list(ordered_list.iter(qname(xhtml_ns, "ol"))):
+                if len(empty_list) == 0:
+                    parent = parent_map.get(empty_list)
+                    if parent is not None:
+                        parent.remove(empty_list)
+            return ordered_list
+
+        # Rebuild the EPUB 3 reader navigation (the left-panel TOC).
+        nav_root = ET.fromstring(source_zip.read(nav_path))
+        toc_nav = next(
+            (element for element in nav_root.iter()
+             if local_name(element.tag) == "nav"
+             and (element.attrib.get(qname(epub_ns, "type"), "") == "toc"
+                  or element.attrib.get("role") == "doc-toc")),
+            None,
+        )
+        if toc_nav is None:
+            raise SystemExit("EPUB navigation check failed: no table-of-contents nav element exists.")
+        old_ol = next((element for element in toc_nav if local_name(element.tag) == "ol"), None)
+        new_nav_list = make_contents_list(nav_path)
+        if old_ol is not None:
+            index = list(toc_nav).index(old_ol)
+            toc_nav.remove(old_ol)
+            toc_nav.insert(index, new_nav_list)
+        else:
+            toc_nav.append(new_nav_list)
+
+        # Add a start-of-content landmark for assistive technology and
+        # reading systems, pointing to the first essay rather than front matter.
+        first_essay = next((entry for entry in headings if entry[3] == "essay-1"), None)
+        if first_essay:
+            landmarks = next(
+                (element for element in nav_root.iter()
+                 if local_name(element.tag) == "nav"
+                 and element.attrib.get(qname(epub_ns, "type"), "") == "landmarks"),
+                None,
+            )
+            if landmarks is None:
+                body = next((element for element in nav_root.iter() if local_name(element.tag) == "body"), nav_root)
+                landmarks = ET.SubElement(body, qname(xhtml_ns, "nav"), {
+                    qname(epub_ns, "type"): "landmarks",
+                    "hidden": "hidden",
+                })
+            landmark_list = next((element for element in landmarks if local_name(element.tag) == "ol"), None)
+            if landmark_list is None:
+                landmark_list = ET.SubElement(landmarks, qname(xhtml_ns, "ol"))
+            else:
+                landmark_list.clear()
+            li = ET.SubElement(landmark_list, qname(xhtml_ns, "li"))
+            relative = posixpath.relpath(first_essay[2], posixpath.dirname(nav_path) or ".")
+            ET.SubElement(li, qname(xhtml_ns, "a"), {
+                qname(epub_ns, "type"): "bodymatter",
+                "href": relative + "#" + first_essay[3],
+            }).text = "Start of content"
+
+        # Rebuild the visible Contents page, including H1, H2 and H3 entries.
+        contents_path = None
+        for path, root in documents.items():
+            contents_heading = next(
+                (element for element in root.iter()
+                 if local_name(element.tag) in ("h1", "h2", "h3")
+                 and element.attrib.get("id") == "contents"),
+                None,
+            )
+            if contents_heading is None:
+                continue
+            contents_path = path
+            parent_map = {child: parent for parent in root.iter() for child in parent}
+            section = parent_map.get(contents_heading)
+            if section is None:
+                break
+            old_list = next((element for element in section if local_name(element.tag) == "ol"), None)
+            new_visible_list = make_contents_list(path)
+            section.set("role", "doc-toc")
+            if old_list is not None:
+                index = list(section).index(old_list)
+                section.remove(old_list)
+                section.insert(index, new_visible_list)
+            else:
+                index = list(section).index(contents_heading) + 1
+                section.insert(index, new_visible_list)
+            break
+
+        if not contents_path:
+            raise SystemExit("EPUB navigation check failed: visible Contents section was not found.")
+
+        updated = {nav_path: ET.tostring(nav_root, encoding="utf-8", xml_declaration=True)}
+        for path, root in documents.items():
+            updated[path] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
+
+        temp_path = epub_path.with_suffix(".tmp")
+        with zipfile.ZipFile(temp_path, "w") as target_zip:
+            for info in source_zip.infolist():
+                data = updated.get(info.filename)
+                if data is None:
+                    data = source_zip.read(info.filename)
+                target_zip.writestr(info, data)
+
+    shutil.move(str(temp_path), str(epub_path))
+
+    # Re-open the rewritten package and verify every TOC destination.
+    with zipfile.ZipFile(epub_path, "r") as check_zip:
+        check_container = ET.fromstring(check_zip.read("META-INF/container.xml"))
+        check_rootfile = check_container.find(f".//{{{container_ns}}}rootfile")
+        check_opf_path = check_rootfile.attrib["full-path"]
+        check_opf = ET.fromstring(check_zip.read(check_opf_path))
+        check_dir = posixpath.dirname(check_opf_path)
+        check_manifest = {
+            item.attrib["id"]: posixpath.normpath(posixpath.join(check_dir, unquote(item.attrib["href"])))
+            for item in check_opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
+            if item.attrib.get("id") and item.attrib.get("href")
+        }
+        check_nav = next(
+            (path for item_id, path in check_manifest.items()
+             if "nav" in next((item.attrib.get("properties", "").split()
+                              for item in check_opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
+                              if item.attrib.get("id") == item_id), [])),
+            None,
+        )
+        nav_root = ET.fromstring(check_zip.read(check_nav))
+        toc_nav = next(element for element in nav_root.iter()
+                       if local_name(element.tag) == "nav"
+                       and element.attrib.get(qname(epub_ns, "type"), "") == "toc")
+        toc_links = [element for element in toc_nav.iter() if local_name(element.tag) == "a"]
+        for link in toc_links:
+            href = link.attrib.get("href", "")
+            file_part, _, fragment = href.partition("#")
+            target_file = posixpath.normpath(posixpath.join(posixpath.dirname(check_nav), unquote(file_part))) if file_part else check_nav
+            if target_file not in check_zip.namelist():
+                raise SystemExit(f"EPUB navigation link points to missing file: {href}")
+            if fragment:
+                target_root = ET.fromstring(check_zip.read(target_file))
+                if not any(element.attrib.get("id") == unquote(fragment) for element in target_root.iter()):
+                    raise SystemExit(f"EPUB navigation link points to missing anchor: {href}")
+        print(f"EPUB navigation rebuilt and checked: {len(toc_links)} entries (H1-H3).")
+
+
 subprocess.run([
     pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+smart",
     "--to=epub3", "--output", str(epub), "--metadata-file", str(meta),
     "--epub-title-page=false", "--epub-cover-image", str(COVER_PATH), "--css", str(css), "--split-level=1",
     "--epub-chapter-level=1"
 ], check=True)
+
+rebuild_epub_navigation(epub)
 
 with zipfile.ZipFile(epub) as archive:
     bad_member = archive.testzip()

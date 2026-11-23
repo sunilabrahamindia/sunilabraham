@@ -167,3 +167,51 @@ hr {
 .frontmatter-section > p:first-of-type {
   margin-top: 0;
 }
+
+
+/* Essay openings must begin at the top of a fresh EPUB screen/page.
+   The class is more specific than the first-child reset above. */
+h1.chapter-title {
+  page-break-before: always;
+  break-before: page;
+  margin: 0 0 1.1em;
+  padding-top: 0.8em;
+}
+
+/* Return navigation is functional but visually subordinate to the essay. */
+a.back-to-contents {
+  display: block;
+  margin: 2em 0 0;
+  padding-top: 0.65em;
+  border-top: 1px solid currentColor;
+  text-align: right;
+  font-size: 0.9em;
+  text-decoration: underline;
+}
+
+/* Responsive author portrait and epigraph; no fixed page geometry. */
+.author-portrait {
+  margin: 1.5em auto;
+  text-align: center;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.author-portrait img {
+  display: block;
+  width: 70%;
+  max-width: 18em;
+  height: auto;
+  margin: 0 auto;
+}
+.epigraph {
+  max-width: 34em;
+  margin: 2em auto;
+  text-align: center;
+}
+.epigraph blockquote {
+  margin: 0;
+}
+.epigraph p {
+  text-indent: 0;
+  line-height: 1.5;
+}
