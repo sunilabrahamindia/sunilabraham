@@ -1,9 +1,11 @@
-/* ==========================================================================
+@charset "UTF-8";
+
+@namespace epub url("http://www.idpf.org/2007/ops");
+
+/* ========================================================================== 
    EDRL II — Essays on Dalits, Religion and Liberation II
    Publication-Grade EPUB 3 Stylesheet (Foliate, ReadEra, Apple Books, Kobo)
    ========================================================================== */
-
-@charset "UTF-8";
 
 /* --------------------------------------------------------------------------
    1. Base Reading Measure & Reflowable Environment
@@ -400,11 +402,6 @@ p.signature {
   text-indent: -1.5em;
   margin: 0 0 0.18em;
   line-height: 1.48;
-}
-
-/* Stanza spacing between consecutive paragraph blocks inside .poem */
-.poem p + p {
-  margin-top: 0.85em;
 }
 
 .poem blockquote {
