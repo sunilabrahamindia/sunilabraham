@@ -1,3 +1,7 @@
+::: {.epub-cover}
+![Cover of Essays on Dalits, Religion and Liberation II](edrl-ii-cover.jpg)
+:::
+
 ```{=latex}
 \newgeometry{margin=0mm}
 \begin{titlepage}
