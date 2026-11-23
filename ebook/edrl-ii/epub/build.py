@@ -156,10 +156,49 @@ foreword_text = foreword_text.replace("`#h(0.25em)`{=typst}", " ")
 foreword_marker = "<!-- FOREWORD_SOURCE_INSERTION_POINT -->"
 if foreword_marker not in front_matter:
     raise SystemExit("Foreword insertion marker is missing from front-matter.md.")
-foreword_refs = len(re.findall(r"\[\^\d+\](?!:)", foreword_text))
-foreword_notes = len(re.findall(r"(?m)^\[\^\d+\]:", foreword_text))
-if foreword_refs != 2 or foreword_notes != 2:
-    raise SystemExit(f"Foreword reference check failed: {foreword_refs} markers, {foreword_notes} reference entries.")
+# Convert the Foreword's two Markdown notes into explicit EPUB endnotes.
+# This avoids Pandoc relocating or dropping notes across the front-matter split.
+definition_pattern = re.compile(
+    r"(?ms)^\[\^(\d+)\]:[ \t]*(.*?)(?=^\[\^\d+\]:|\Z)"
+)
+foreword_definitions = {
+    match.group(1): match.group(2).strip()
+    for match in definition_pattern.finditer(foreword_text)
+}
+foreword_refs = re.findall(r"\[\^(\d+)\](?!:)", foreword_text)
+if len(foreword_refs) != 2 or len(foreword_definitions) != 2:
+    raise SystemExit(
+        f"Foreword reference check failed: {len(foreword_refs)} markers, "
+        f"{len(foreword_definitions)} reference entries."
+    )
+if set(foreword_refs) != set(foreword_definitions):
+    raise SystemExit("Foreword footnote references and definitions do not match.")
+
+foreword_text = definition_pattern.sub("", foreword_text).rstrip()
+foreword_text = re.sub(
+    r"\[\^(\d+)\](?!:)",
+    lambda match: (
+        f'<sup id="ref-{match.group(1)}"><a class="footnote-ref" '
+        f'href="#note-{match.group(1)}">{match.group(1)}</a></sup>'
+    ),
+    foreword_text,
+)
+def foreword_note_html(note_id, note_text):
+    note_text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", note_text)
+    return (
+        f'<li id="note-{note_id}" role="doc-endnote">{note_text} '
+        f'<a href="#ref-{note_id}" class="footnote-back" aria-label="Back to note reference">↩</a></li>'
+    )
+foreword_notes_html = (
+    '\n\n<section class="footnotes" role="doc-endnotes">\n'
+    '<h3 id="notes">Notes</h3>\n<ol>\n'
+    + "\n".join(
+        foreword_note_html(note_id, foreword_definitions[note_id])
+        for note_id in sorted(foreword_definitions, key=int)
+    )
+    + '\n</ol>\n</section>'
+)
+foreword_text += foreword_notes_html
 front_matter = front_matter.replace(foreword_marker, foreword_text)
 
 # Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
