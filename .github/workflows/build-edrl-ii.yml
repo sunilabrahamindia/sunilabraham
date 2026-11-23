@@ -82,4 +82,4 @@ jobs:
           name: edrl-ii-epub-preview-${{ github.run_number }}
           path: ebook/edrl-ii/epub/output/edrl-ii-preview-${{ github.run_number }}.epub
           if-no-files-found: error
-          retention-days: 1
+          retention-days: 30
