@@ -315,7 +315,7 @@ if poem_start >= 0 and poem_close >= 0:
     poem_body = foreword_for_html[poem_start + len(poem_open):poem_close]
     poem_lines = [line.strip().rstrip("  ") for line in poem_body.splitlines() if line.strip()]
     poem_html = '<div class="poem">' + ''.join(
-        '<span class="poem-line">' + foreword_inline_html(line) + '</span>'
+        '<p class="poem-line">' + foreword_inline_html(line) + '</p>'
         for line in poem_lines
     ) + '</div>'
     poem_end = poem_close + len(":::")
