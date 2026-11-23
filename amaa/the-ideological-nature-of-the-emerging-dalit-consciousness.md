@@ -189,7 +189,7 @@ The challenging task is to translate these political ideas to blend with the cul
 <ol>
 
   <li id="note-1">
-    Cf. D.D. Kosambi, <em>The Culture and Civilization of Ancient India</em>, p.16.
+    Cf. D. D. Kosambi, <em>The Culture and Civilization of Ancient India</em>, p. 16.
     <a href="#ref-1">↩</a>
   </li>
 
@@ -199,19 +199,19 @@ The challenging task is to translate these political ideas to blend with the cul
   </li>
 
     <li id="note-3">
-    'History bears out the proposition that political revolutions have always been preceded by social and religious revolutions.' Ambedkar gives a number of examples from world history. B. R. Ambedkar, <em>Annihilation of Caste</em>, pp.68-69.
+    'History bears out the proposition that political revolutions have always been preceded by social and religious revolutions.' Ambedkar gives a number of examples from world history. B. R. Ambedkar, <em>Annihilation of Caste</em>, pp. 68–69.
     <a href="#ref-3">↩</a>
   </li>
 
   <li id="note-4">
-    Sixth Plan Document 1980-85, Govt. of India, Planning Commission, p. 417. Dalits' economic situation in Kerala: P. Sivanandan of the Centre for Development Studies, Trivandrum sums up the economic emancipation of the Dalits in this decade in the following words: To sum up, in the foregoing appraisal of the major economic programmes initiated for the upliftment of the Dalit population in Kerala, we note that the effective gains accrued to them are quite marginal. <em>In all aspects of land allotment, employment generation and asset creation in the agricultural sector, the Dalits do not seem to get their due share of benefits.</em> Programmes for diversification of occupations in other sectors are also quite ineffective. In short, in spite of a large number of developmental schemes for the overall economic advancement of the Dalits, they remain to be emancipated. Economic emancipation would still be harder than the social or political.' Centre for Development Studies, Ulloor, Trivandrum eleven. Paper presented in a consultation on 'Dalits and the Left Movement' at Trivandrum, Aug. 1988.<br>
+    Sixth Plan Document 1980–85, Govt. of India, Planning Commission, p. 417. Dalits' economic situation in Kerala: P. Sivanandan of the Centre for Development Studies, Trivandrum sums up the economic emancipation of the Dalits in this decade in the following words: To sum up, in the foregoing appraisal of the major economic programmes initiated for the upliftment of the Dalit population in Kerala, we note that the effective gains accrued to them are quite marginal. <em>In all aspects of land allotment, employment generation and asset creation in the agricultural sector, the Dalits do not seem to get their due share of benefits.</em> Programmes for diversification of occupations in other sectors are also quite ineffective. In short, in spite of a large number of developmental schemes for the overall economic advancement of the Dalits, they remain to be emancipated. Economic emancipation would still be harder than the social or political.' Centre for Development Studies, Ulloor, Trivandrum eleven. Paper presented in a consultation on 'Dalits and the Left Movement' at Trivandrum, Aug. 1988.<br>
     Cf. This author's papers, published in <em>Economic and Political Weekly</em>, and <em>Social Scientist</em>.<br>
     Cf. Dr. Babu Vijayanath: Report of the Commission on the Socio-Economic Conditions of Scheduled Castes and Scheduled Tribes, 1982.
     <a href="#ref-4">↩</a>
   </li>
 
   <li id="note-5">
-    Report of the Commissioner for SC &amp; ST, 1978–1979, p.119.
+    Report of the Commissioner for SC &amp; ST, 1978–1979, p. 119.
     <a href="#ref-5">↩</a>
   </li>
 
@@ -221,7 +221,7 @@ The challenging task is to translate these political ideas to blend with the cul
   </li>
 
   <li id="note-7">
-    Commissioner's Report, 1977–78, p.3. For a recent report on the "Nature, Extent and Limitations of Protection of Civil Rights and the kind of problems district authorities face in Southern States, I draw your attention to the report presented by Shri Syed Abid Ali, I. P. S., the present head of Civil Rights Enforcement Cell in Karnataka, at a seminar held in 1988 in Bangalore. <em>Religion and Society</em>, CISRS Publication Trust, June 1988.
+    Commissioner's Report, 1977–78, p. 3. For a recent report on the "Nature, Extent and Limitations of Protection of Civil Rights and the kind of problems district authorities face in Southern States, I draw your attention to the report presented by Shri Syed Abid Ali, I. P. S., the present head of Civil Rights Enforcement Cell in Karnataka, at a seminar held in 1988 in Bangalore. <em>Religion and Society</em>, CISRS Publication Trust, June 1988.
     <a href="#ref-7">↩</a>
   </li>
 
@@ -231,17 +231,17 @@ The challenging task is to translate these political ideas to blend with the cul
   </li>
 
   <li id="note-9">
-    V.S. Naipaul, <em>A Wounded Civilization</em>, 1977, p.157.
+    V. S. Naipaul, <em>A Wounded Civilization</em>, 1977, p. 157.
     <a href="#ref-9">↩</a>
   </li>
 
   <li id="note-10">
-  Cf. <em>The Dalits and the Left Movement</em> by Paul Chirakkarode, N.K. Jose, Indian Dalit Federation, 1989.
+  Cf. <em>The Dalits and the Left Movement</em> by Paul Chirakkarode, N. K. Jose, Indian Dalit Federation, 1989.
   <a href="#ref-10">↩</a>
 </li>
 
 <li id="note-10a">
-  B. R. Ambedkar, <em>Annihilation of Caste</em>, p.68.
+  B. R. Ambedkar, <em>Annihilation of Caste</em>, p. 68.
   <a href="#ref-10a">↩</a>
 </li>
 
@@ -252,13 +252,13 @@ The challenging task is to translate these political ideas to blend with the cul
 </li>
 
 <li id="note-12">
- A survey conducted in 1985 in Kerala by A.K. Vakil found that out of 68 village temples none are accessible to Dalits. If the relations between Dalits and caste people are so bad in Kerala, the situation is much worse, according to Vakil's study, in other parts of the country like Bihar, Uttar Pradesh, Andhra Pradesh, Orissa, Rajasthan, etc. where the exclusion of Dalits by caste people extends not only to their temples but also to village wells, hotels, barbers and washermen. For full details, Cf. A.K. Vakil, <em>Reservation Policy and Scheduled Castes in India</em>, New Delhi: Ashish Publishing House 1985. Cf. also A.M. Abraham Ayrookuzhiel, Swami Anand Thirth, <em>Untouchability: Gandhian Solution on Trial</em>, CISRS/CPSCK, Delhi, 1987.
+ A survey conducted in 1985 in Kerala by A. K. Vakil found that out of 68 village temples none are accessible to Dalits. If the relations between Dalits and caste people are so bad in Kerala, the situation is much worse, according to Vakil's study, in other parts of the country like Bihar, Uttar Pradesh, Andhra Pradesh, Orissa, Rajasthan, etc. where the exclusion of Dalits by caste people extends not only to their temples but also to village wells, hotels, barbers and washermen. For full details, Cf. A. K. Vakil, <em>Reservation Policy and Scheduled Castes in India</em>, New Delhi: Ashish Publishing House 1985. Cf. also A. M. Abraham Ayrookuzhiel, Swami Anand Thirth, <em>Untouchability: Gandhian Solution on Trial</em>, CISRS/CPSCK, Delhi, 1987.
 
   <a href="#ref-12">↩</a>
 </li>
 
 <li id="note-13">
-  V.L. Kalekar, quoted in Barbara Joshi, <em>Untouchable: Voice of the Dalit Liberation Movement</em>, Select Book Service Syndicate, New Delhi, 1986, p. 83.
+  V. L. Kalekar, quoted in Barbara Joshi, <em>Untouchable: Voice of the Dalit Liberation Movement</em>, Select Book Service Syndicate, New Delhi, 1986, p. 83.
   <a href="#ref-13">↩</a>
 </li>
 
@@ -283,7 +283,7 @@ The challenging task is to translate these political ideas to blend with the cul
 </li>
 
 <li id="note-18">
-  Romila Thapar, <em>Ethics, Religion and Social Protest in the First Millennium B. C. in North India</em>, in <em>Ancient Indian Social History</em>, Orient Longman, 1978, p.46.
+  Romila Thapar, <em>Ethics, Religion and Social Protest in the First Millennium B. C. in North India</em>, in <em>Ancient Indian Social History</em>, Orient Longman, 1978, p. 46.
   <a href="#ref-18">↩</a>
 </li>
 
