@@ -1095,17 +1095,26 @@ with zipfile.ZipFile(epub) as archive:
     if len(set(locations.values())) != len(locations):
         raise SystemExit(f"Front-matter page isolation failed: {locations}")
     foreword_file, foreword_node = find_id("foreword")
-    foreword_text_content = " ".join("".join(foreword_node.itertext()).split())
+    foreword_document = xhtml_docs[foreword_file]
+    foreword_content_node = next(
+        (node for node in foreword_document.iter()
+         if "foreword-content" in node.attrib.get("class", "").split()),
+        None,
+    )
+    if foreword_content_node is None:
+        raise SystemExit("Foreword content wrapper is missing.")
+    foreword_text_content = " ".join("".join(foreword_document.itertext()).split())
     for required_phrase in ("The Christian Institute for the Study of Religion and Society", "His dedication to the study of religion", "We also thank Rajiv Gautam", "Dr. Y. T. Vinayaraj"):
         if required_phrase not in foreword_text_content:
             raise SystemExit(f"Foreword content check failed: missing '{required_phrase}'.")
-    foreword_paragraphs = [node for node in foreword_node.iter()
+    foreword_paragraphs = [node for node in foreword_content_node.iter()
                            if node.tag.rsplit("}", 1)[-1] == "p"]
     if len(foreword_paragraphs) < 10:
         raise SystemExit(f"Foreword paragraph check failed: expected at least 10 paragraphs, found {len(foreword_paragraphs)}.")
-    if "footnotes" in " ".join(node.attrib.get("class", "") for node in foreword_node.iter()):
+    foreword_classes = " ".join(node.attrib.get("class", "") for node in foreword_document.iter())
+    if "footnotes" in foreword_classes:
         raise SystemExit("Duplicate footnote semantics remain in the Foreword.")
-    if "signature" not in " ".join(node.attrib.get("class", "") for node in foreword_node.iter()):
+    if "signature" not in foreword_classes:
         raise SystemExit("Foreword signature block is missing.")
     print("Front-matter checks passed: separate XHTML pages, complete Foreword paragraphs and signature.")
 print(f"EPUB created and package checks passed: {epub} ({epub.stat().st_size:,} bytes).")
