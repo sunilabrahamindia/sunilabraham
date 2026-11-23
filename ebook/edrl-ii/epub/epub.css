@@ -58,6 +58,7 @@ section.book-title { break-after: page; page-break-after: always; }
    Acknowledgement deliberately follows the Editor's Note without a break. */
 #foreword,
 #editors-note,
+#about-the-author,
 #contents {
   break-before: page;
   page-break-before: always;
