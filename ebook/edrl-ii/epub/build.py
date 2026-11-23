@@ -67,6 +67,9 @@ def tidy_markdown(text):
     text = re.sub(r'<div\s+class=["\']full-text["\']\s+markdown=["\']1["\']\s*>', "", text, flags=re.I)
     # Strip presentation-only div wrappers; source HTML contains unbalanced wrappers.
     text = re.sub(r"<div\b[^>]*>|</div\s*>", "", text, flags=re.I)
+    # XHTML requires explicit closing syntax for HTML void elements.
+    text = re.sub(r"<br\s*/?>", "<br />", text, flags=re.I)
+    text = re.sub(r"<hr\s*/?>", "<hr />", text, flags=re.I)
     # Convert raw HTML lists to Markdown so malformed source list wrappers
     # cannot produce invalid XHTML when Pandoc splits the book into chapters.
     text = re.sub(r"</?(?:ol|ul)\b[^>]*>", "", text, flags=re.I)
