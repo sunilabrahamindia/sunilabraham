@@ -52,9 +52,6 @@
 
 <!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->
 
-### Acknowledgement {#acknowledgement}
-
-<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->
 
 ## About the Author {#about-the-author}
 
