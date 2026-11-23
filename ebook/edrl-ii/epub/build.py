@@ -439,12 +439,12 @@ def rebuild_epub_navigation(epub_path):
                 if local_name(link.tag) != "a":
                     continue
                 href = link.attrib.get("href", "")
-                if href.startswith("#note-"):
-                    link.set(qname(epub_ns, "type"), "noteref")
-                    link.set("role", "doc-noteref")
-                elif href.startswith("#ref-"):
-                    link.set(qname(epub_ns, "type"), "backlink")
-                    link.set("role", "doc-backlink")
+                # Keep ordinary in-book links to endnotes. Do not mark them as
+                # EPUB pop-up footnotes: some readers render those a second time
+                # at the bottom of the page while also showing the Notes section.
+                if href.startswith("#note-") or href.startswith("#ref-"):
+                    link.attrib.pop(qname(epub_ns, "type"), None)
+                    link.attrib.pop("role", None)
             # Pandoc emits linked footnote markers without a <sup> wrapper.
             for link in list(root.iter()):
                 if local_name(link.tag) != "a" or "footnote-ref" not in link.attrib.get("class", "").split():
@@ -509,25 +509,26 @@ def rebuild_epub_navigation(epub_path):
 
             documents[path] = root
             if posixpath.basename(path) == "cover.xhtml":
+                # Use the body itself as a silent navigation destination.
+                # No visible heading or label is inserted into the cover page.
                 cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
-                if cover_body is not None and not any(local_name(element.tag) == "h1" and element.attrib.get("id") == "cover-heading" for element in root.iter()):
-                    cover_heading = ET.Element(qname(xhtml_ns, "h1"), {"id": "cover-heading", "class": "visually-hidden"})
-                    cover_heading.text = "Front Cover"
-                    cover_body.insert(0, cover_heading)
+                if cover_body is None:
+                    raise SystemExit("EPUB cover check failed: cover.xhtml has no body element.")
+                cover_body.set("id", "cover-heading")
             parent_map = {child: parent for parent in root.iter() for child in parent}
             for element in root.iter():
                 element_id = element.attrib.get("id")
                 if element_id:
                     id_locations.setdefault(element_id, []).append(path)
                 tag = local_name(element.tag)
-                if tag in ("h1", "h2", "h3"):
+                if tag in ("h1", "h2", "h3") or (tag == "body" and element_id == "cover-heading"):
                     # Pandoc places heading identifiers on the surrounding
                     # section element, not always on the heading element.
                     heading_id = element_id
                     if not heading_id:
                         parent = parent_map.get(element)
                         heading_id = parent.attrib.get("id") if parent is not None else None
-                    title = " ".join(navigation_heading_text(element).split())
+                    title = "Front Cover" if tag == "body" and heading_id == "cover-heading" else " ".join(navigation_heading_text(element).split())
                     if title and title.casefold() != "contents" and heading_id:
                         # Keep the actual title-page text unchanged, but give
                         # each front-matter page its proper, distinct TOC label.
@@ -537,7 +538,7 @@ def rebuild_epub_navigation(epub_path):
                             "cover-heading": "Front Cover",
                         }.get(heading_id, title)
                         front_matter_ids = {"cover-heading", "half-title", "title-page", "publication-information", "foreword", "editors-note", "about-the-author"}
-                        nav_level = 1 if heading_id in front_matter_ids else int(tag[1])
+                        nav_level = 1 if heading_id in front_matter_ids else (1 if tag == "body" else int(tag[1]))
                         headings.append((nav_level, toc_title, path, heading_id))
 
         if not headings:
