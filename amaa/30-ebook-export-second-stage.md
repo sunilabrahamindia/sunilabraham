@@ -374,6 +374,64 @@ The corrective pass has begun, but the EPUB is not yet considered finished. In p
 
 The user has begun reviewing the latest run 631 artifact. Further corrections will be made step by step, based on the defects found in that file. Run 631 is a corrective preview, not a final or distribution-ready EPUB.
 
+### 23 November 2026 - consolidated EPUB corrections and validation
+
+A further review of the generated EPUB was carried out against the screenshots and the actual XHTML, CSS, EPUB navigation and NCX files. The corrections below were implemented together rather than leaving the issues as separate future tasks.
+
+#### Front matter and Contents
+
+- The visible navigation now labels the cover as **Front Cover**, followed by **Half Title Page** and **Full Title Page**.
+- Removed Pandoc's automatically generated duplicate in-body book-title heading. The title remains in the EPUB package metadata; the authored half-title and full title pages remain in the reading sequence.
+- Changed front-matter headings to remain together in one XHTML document rather than splitting every front-matter heading into a separate document.
+- Kept the half-title and full title leaves distinct with page-break hints, without imposing print recto/verso rules.
+- Added EPUB rendition metadata declaring a reflowable layout and no synthetic two-page spread. This is intended to prevent Foliate and other supporting readers from inserting facing-page blanks merely to imitate print pagination.
+- Retained a visible Contents section and rebuilt its entries from the actual document headings.
+
+#### Publication Information and attribution
+
+- Grouped publication metadata in a dedicated, responsive information panel.
+- Adjusted the author portrait and caption for a reflowable reading layout.
+- Right-aligned the Cittar Gnanakkovai attribution.
+- Right-aligned the Foreword sign-off by Y.T. Vinayaraj.
+
+#### Foreword and essay notes
+
+- Added a visible **Notes** heading to the Foreword's generated footnote section.
+- Preserved the Foreword's two footnotes and wrapped their references in semantic superscript markup.
+- Added EPUB noteref and backlink semantics to the essay footnote references and return links, so reading systems can recognise them as footnote navigation.
+- Added Notes headings to essay note sections and included them in the book navigation.
+- Rebuilt the legacy EPUB 2 NCX directly from the final EPUB 3 navigation document. This corrected the earlier problem in which Notes entries could point into the wrong essay.
+
+#### Internal links and package validation
+
+The final run 642 artifact was downloaded and inspected as an EPUB ZIP package. Checks confirmed:
+
+- The first three Contents entries are exactly Front Cover, Half Title Page and Full Title Page; there is no additional duplicate book-title entry.
+- The EPUB 3 navigation and legacy NCX contain matching labels and destinations.
+- Notes destinations point to the corresponding Foreword or essay document.
+- 98 semantic footnote references and 92 backlinks were found in the generated XHTML.
+- No broken internal XHTML file or fragment links were found.
+- The EPUB ZIP archive passed its integrity test.
+- The custom epub.css is included, and the package declares rendition:layout as reflowable and rendition:spread as none.
+
+#### Repository changes and build
+
+The consolidated changes were made in:
+
+- ebook/edrl-ii/epub/build.py
+- ebook/edrl-ii/epub/front-matter.md
+- ebook/edrl-ii/epub/epub.css
+
+The latest relevant commits are a44ce4e (NCX synchronisation), a1bdeeb (Notes hierarchy and footnote semantics), e3dd9c1 (Contents insertion point), ba83f3d (preserve front matter while removing the generated title), 129bc64 (separate title leaves), d438e59 (remove the redundant generated title heading), f8b96f2 (front-matter styling), and 714a6a0 (keep front matter in one reflowable section).
+
+GitHub Actions run **642**, **Build EDRL II EPUB preview**, completed successfully. Its artifact is edrl-ii-epub-preview-642, containing edrl-ii-preview-642.epub.
+
+The print builder and print workflow were not changed. No Cloudflare dashboard, configuration or deployment was accessed or changed.
+
+#### Remaining reader-level check
+
+The EPUB package, navigation, footnote links and internal anchors have been checked programmatically. The final visual behaviour of the no-spread and page-break settings still needs confirmation in Foliate itself, because reading systems can interpret pagination hints differently. Run 642 is therefore the current corrected review proof, not a final publication-approved edition.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
