@@ -452,6 +452,26 @@ Run 642 completed successfully and produced the review artifact `edrl-ii-epub-pr
 
 The work was confined to the EPUB builder, front matter, EPUB stylesheet and the documentation record. The paperback print builder and print workflow were left untouched. No Cloudflare dashboard or configuration was accessed or changed.
 
+### 23 November 2026 - Foreword notes, navigation labels and reading styles
+
+A further review of the EPUB preview identified three issues: the Foreword displayed an empty Notes heading instead of its two notes; the Contents/navigation label for the essay section "Sony!" included its footnote number; and the reading styles needed to be checked against the print design without importing print-only layout rules.
+
+The following EPUB-only changes were made:
+
+- Removed the manually authored Notes heading from the Foreword source while retaining both footnote definitions. The EPUB builder now converts those two definitions into an explicit, semantic endnotes section, with numbered references and return links.
+- Added a build check that stops the EPUB build unless both Foreword notes are present in the generated EPUB.
+- Corrected navigation text extraction so a linked superscript footnote marker is excluded from a heading label. The section remains "Sony!" in the Contents; its footnote number is not part of the label.
+- Updated the EPUB stylesheet to justify ordinary body paragraphs, add paragraph separation, retain centred poem blocks and their line spacing, and increase the inset for block quotations. These are reflowable EPUB styles, not fixed print-page settings.
+- Extended the Notes heading styling to cover both H2 and H3 headings.
+
+No font family or font-size system was changed. No print builder, print source, essay source, Cloudflare configuration or deployment was changed.
+
+The changes were made in `ebook/edrl-ii/epub/build.py`, `ebook/edrl-ii/epub/epub.css` and `ebook/edrl-ii/epub/content/foreword.md`. The Foreword text and both footnote definitions remain in the EPUB-specific source.
+
+GitHub Actions run **657**, **Build EDRL II EPUB preview**, completed successfully. Its artifact is `edrl-ii-epub-preview-657`. The build log confirms that both Foreword notes were rendered, EPUB navigation was rebuilt with 96 entries, and the EPUB package checks passed. Runs 655 and 656 did not pass; the validation and note-generation issues exposed by those attempts were corrected before run 657.
+
+The current review file is therefore run 657, not run 642. Visual appearance still needs to be checked in the reading application. In particular, paragraph justification and poem alignment can be affected by reader-specific stylesheet handling, and the acknowledgement alignment issue seen in the screenshots has not been declared resolved by the package checks.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
