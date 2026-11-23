@@ -1,259 +1,30 @@
-/* EDRL II EPUB 3 — accessible, reflowable book typography. */
-html { hanging-punctuation: first last; }
-body {
-  font-family: serif;
-  font-size: 1em;
-  line-height: 1.28;
-  text-align: left;
-  hyphens: auto;
-  widows: 2;
-  orphans: 2;
-  margin: 0;
+/* EDRL II EPUB 3 — minimal structural stylesheet.
+   Typography is deliberately left to the reader application. */
+
+/* Preserve chapter and intentional front-matter page boundaries. */
+section.chapter-title,
+section.reader-page-break {
+  break-before: page;
+  page-break-before: always;
 }
 
-/* EPUB spine items already begin at a new reading position. Do not force
-   a CSS page break on their first section: that creates blank pages in many
-   reflowable readers. Chapter and front-matter boundaries are in the spine. */
-h1, h2, h3, h4, h5, h6,
-blockquote p, li p, p:first-child,
-.title-page p, .author-portrait p, .epigraph p,
-.publication-details p, .signature p, .editor-signature p {
-  text-indent: 0;
-}
-p {
-  margin: 0.3em 0;
-  line-height: 1.28;
-  text-indent: 1em;
-}
-h1 {
-  margin: 0.65em 0 0.45em;
-  line-height: 1.15;
-  text-align: left;
+/* Keep headings with the content that follows them. */
+h1, h2, h3, h4, h5, h6 {
   break-after: avoid;
   page-break-after: avoid;
 }
-h2 {
-  margin: 0.75em 0 0.35em;
-  line-height: 1.18;
-  break-after: avoid;
-  page-break-after: avoid;
-}
-h3, h4, h5, h6 {
-  margin: 0.55em 0 0.25em;
-  line-height: 1.18;
-  break-after: avoid;
-  page-break-after: avoid;
-}
-a { color: inherit; text-decoration: underline; }
-sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
-sup a { text-decoration: none; }
-blockquote { margin: 0.45em 1em; }
-blockquote p { margin: 0; }
-img { max-width: 100%; height: auto; }
-table { border-collapse: collapse; max-width: 100%; font-size: 0.95em; }
-th, td { padding: 0.3em 0.45em; vertical-align: top; }
-hr { border: 0; border-top: 1px solid currentColor; margin: 0.8em 0; }
 
-/* Cover and title page. */
-#cover-heading { margin: 0; padding: 0; }
-h1.book-title {
-  margin: 1.2em auto 0.5em;
-  max-width: 19em;
-  font-size: 1.8em;
-  line-height: 1.16;
-  text-align: center;
-}
-.title-page { margin: 0 auto 0.7em; text-align: center; }
-.title-page p { margin: 0.25em 0; line-height: 1.2; text-align: center; }
-.title-page .author-name { margin-top: 0.7em; font-size: 1.08em; }
-.title-page .publisher-name { margin-top: 0.7em; }
-.title-page .publication-date { margin-top: 0.2em; font-size: 0.95em; }
-
-/* Publication information: compact, consistently aligned. */
-.publication-details { margin: 0.25em 0 0.45em; padding: 0; }
-.publication-details p {
-  margin: 0.1em 0;
-  padding: 0;
-  line-height: 1.16;
-  text-indent: 0;
-  text-align: left;
-  text-align-last: left;
-  hyphens: none;
-}
-.publication-details strong { display: inline; }
-
-/* The portrait and epigraph are separate spine documents; no extra CSS break. */
-.reader-page-break { margin: 0; padding: 0; }
-.reader-page-break > h1 {
-  margin: 0 0 0.5em;
-  font-size: 1.15em;
-}
-.author-portrait,
-.author-portrait figure {
-  margin: 0 auto;
-  text-align: center;
-  break-inside: avoid;
-  page-break-inside: avoid;
-}
-.author-portrait img {
-  display: block;
-  width: auto;
-  max-width: 58%;
-  max-height: 62vh;
-  margin: 0 auto;
-}
-.author-portrait figcaption {
-  margin: 0.25em auto 0;
-  font-size: 0.88em;
-  line-height: 1.12;
-  text-align: center;
-}
-.epigraph {
-  max-width: 34em;
-  margin: 0 auto;
-  padding-top: 4vh;
-  text-align: center;
-}
-.epigraph blockquote, .epigraph blockquote p { margin: 0; text-align: center; }
-.epigraph p { line-height: 1.12; margin: 0; }
-.epigraph .epigraph-attribution { margin-top: 0.65em; }
-
-/* Foreword text, poems and signature. */
-.foreword-content p { margin: 0.35em 0; line-height: 1.25; text-indent: 1em; }
-.foreword-content .poem { margin: 0.55em 0; }
-.foreword-content .poem p { margin: 0; line-height: 1.08; text-indent: 0; }
-.foreword-content .poem .poem-line {
-  display: block;
-  margin: 0;
-  padding: 0;
-  line-height: 1.08;
-  text-indent: 0;
-}
-.signature {
-  display: block;
-  width: 100%;
-  margin: 0.65em 0 0 !important;
-  padding: 0;
-  text-align: right !important;
-  break-inside: avoid;
-  page-break-inside: avoid;
-}
-.signature > p,
-.signature .signature-name,
-.signature .signature-role,
-.signature .signature-institution,
-.signature .signature-date {
-  display: block;
-  width: 100%;
-  margin: 0.06em 0 !important;
-  padding: 0 !important;
-  line-height: 1.12 !important;
-  text-indent: 0 !important;
-  text-align: right !important;
-}
-.signature p {
-  margin: 0.06em 0 !important;
-  padding: 0 !important;
-  line-height: 1.12 !important;
-  text-indent: 0 !important;
-  text-align: right !important;
-}
-.editor-signature {
-  margin: 0.4em 0 0 !important;
-  text-align: right !important;
-  break-inside: avoid;
-  page-break-inside: avoid;
-}
-.editor-signature p {
-  margin: 0 !important;
-  padding: 0 !important;
-  line-height: 1.12 !important;
-  text-indent: 0 !important;
-  text-align: right !important;
+/* Images must fit within the available reading area. */
+img {
+  max-width: 100%;
+  height: auto;
 }
 
-/* Poetry: tight line spacing, with a small gap between stanzas. */
+/* Avoid splitting self-contained visual units where possible. */
+figure,
+.signature,
+.editor-signature,
 .poem {
-  margin: 0.4em 0;
-  text-align: center;
   break-inside: avoid;
   page-break-inside: avoid;
-}
-.poem p, .poem .poem-line {
-  margin: 0;
-  padding: 0;
-  text-indent: 0;
-  line-height: 1.08;
-  text-align: center;
-}
-.poem p + p { margin-top: 0.12em; }
-
-/* Visible Contents: compact nested list; omit the cover label. */
-#contents > ol {
-  margin: 0.2em 0 0;
-  padding-left: 1.35em;
-  line-height: 1.08;
-}
-#contents > ol > li:first-child { display: none; }
-#contents ol {
-  margin: 0.06em 0 0.12em;
-  padding-left: 1.25em;
-}
-#contents li {
-  margin: 0.04em 0;
-  padding: 0;
-  line-height: 1.08;
-  text-align: left;
-}
-#contents li > p {
-  margin: 0;
-  padding: 0;
-  text-indent: 0;
-}
-#contents a { text-align: left; text-decoration: underline; }
-
-/* Endnotes are left-aligned and compact. */
-.endnotes {
-  display: block;
-  margin: 0.8em 0 0;
-  padding: 0;
-  text-align: left !important;
-}
-.endnotes h1, .endnotes h2, .endnotes h3,
-.endnotes ol, .endnotes ul, .endnotes li, .endnotes p,
-h2[id="notes"] + ol, h3[id="notes"] + ol,
-h2[id="notes"] + ol li, h3[id="notes"] + ol li,
-h2[id="notes"] + ol p, h3[id="notes"] + ol p {
-  text-align: left !important;
-}
-.endnotes li,
-h2[id="notes"] + ol li, h3[id="notes"] + ol li { text-indent: 0; }
-.endnotes li p,
-h2[id="notes"] + ol li p, h3[id="notes"] + ol li p {
-  margin: 0.1em 0;
-  text-indent: 0;
-}
-.endnotes > h2, .endnotes > h3 {
-  margin: 0.55em 0 0.25em;
-  font-size: 1.08em;
-  break-before: avoid;
-  page-break-before: avoid;
-}
-.endnotes ol,
-h2[id="notes"] + ol, h3[id="notes"] + ol {
-  margin: 0.2em 0;
-  padding-left: 1.4em;
-}
-.endnotes li,
-h2[id="notes"] + ol li, h3[id="notes"] + ol li {
-  margin: 0.16em 0;
-  line-height: 1.18;
-}
-a.back-to-contents {
-  display: block;
-  margin: 0.65em 0 0;
-  padding-top: 0.25em;
-  border-top: 1px solid currentColor;
-  text-align: right;
-  font-size: 0.9em;
 }
