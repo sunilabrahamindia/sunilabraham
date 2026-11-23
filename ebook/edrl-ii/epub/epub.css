@@ -1,35 +1,297 @@
-/* EDRL II EPUB 3 — minimal structural stylesheet.
-   Typography is deliberately left to the reader application. */
+/* EDRL II — reflowable EPUB 3 stylesheet
+   Presentation rules live here. The reader controls its own page size,
+   margins, theme and preferred font settings. */
 
-/* Preserve chapter and intentional front-matter page boundaries. */
-section.chapter-title,
-section.reader-page-break {
-  break-before: page;
-  page-break-before: always;
+/* Reading text */
+body {
+  text-align: left;
+  widows: 2;
+  orphans: 2;
 }
 
-/* Keep headings with the content that follows them. */
+p {
+  text-align: left;
+  margin: 0 0 0.75em;
+  text-indent: 0;
+}
+
+/* Headings: keep the hierarchy clear without forcing a break after a heading. */
 h1, h2, h3, h4, h5, h6 {
+  text-align: left;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 1.25em 0 0.65em;
   break-after: avoid;
   page-break-after: avoid;
 }
 
-/* Images must fit within the available reading area. */
+h1 {
+  font-size: 1.65em;
+  margin-top: 0;
+  margin-bottom: 0.8em;
+}
+
+h2 { font-size: 1.35em; }
+h3 { font-size: 1.15em; }
+h4, h5, h6 { font-size: 1em; }
+
+/* A chapter begins on a fresh reader page.
+   The break is BEFORE the chapter heading, never after it. */
+h1.chapter-title {
+  break-before: page;
+  page-break-before: always;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* Intentional front-matter page starts, such as the portrait and epigraph. */
+.reader-page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* Do not insert a forced page break before or after the Contents heading.
+   The navigation document remains reflowable and the reader controls pagination. */
+#contents,
+#contents h1,
+#contents h2 {
+  break-before: auto;
+  page-break-before: auto;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+/* Title pages and publication information */
+.half-title,
+.book-title,
+.title-page,
+#title-page {
+  text-align: center;
+}
+
+.half-title {
+  margin-top: 35%;
+  text-align: center;
+  font-size: 1.45em;
+  font-weight: bold;
+}
+
+.book-title,
+#title-page h1 {
+  text-align: center;
+  font-size: 1.8em;
+  line-height: 1.25;
+  margin: 30% 0 1.5em;
+}
+
+.title-page p,
+#title-page p {
+  text-align: center;
+  text-indent: 0;
+  margin: 0.45em 0;
+}
+
+.author-name {
+  font-size: 1.15em;
+  font-weight: bold;
+}
+
+.publisher-name,
+.publication-date {
+  font-size: 0.95em;
+}
+
+#publication-information {
+  text-align: left;
+}
+
+.publication-details {
+  margin: 1em 0;
+}
+
+.publication-details p {
+  margin: 0.28em 0;
+  line-height: 1.25;
+  text-align: left;
+}
+
+#publication-information > p {
+  margin: 0.8em 0;
+}
+
+/* Foreword, editorial matter and signatures */
+.foreword-content p {
+  text-align: left;
+  margin: 0 0 0.8em;
+  text-indent: 0;
+}
+
+.signature,
+.editor-signature {
+  text-align: right;
+  margin: 1.2em 0 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.signature p,
+.editor-signature p {
+  text-align: right;
+  text-indent: 0;
+  margin: 0.08em 0;
+  line-height: 1.2;
+}
+
+.signature-name {
+  font-weight: bold;
+}
+
+/* Poems: centre the complete poem, while retaining readable line breaks. */
+.poem {
+  text-align: center;
+  margin: 1.1em auto;
+  line-height: 1.45;
+  text-indent: 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.poem p,
+.poem p *,
+.poem blockquote,
+.poem blockquote p {
+  text-align: center;
+  text-indent: 0;
+}
+
+.poem p {
+  margin: 0.15em 0;
+}
+
+.poem blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-style: normal;
+}
+
+.epigraph {
+  margin-top: 18%;
+}
+
+/* Ordinary quotations remain left-aligned and visually distinct. */
+blockquote {
+  margin: 1em 1.25em;
+  padding: 0;
+  text-align: left;
+  font-style: italic;
+}
+
+blockquote p {
+  text-align: left;
+  text-indent: 0;
+  margin: 0.45em 0;
+}
+
+/* Lists and notes */
+ul, ol {
+  margin: 0.5em 0 0.9em 1.4em;
+  padding: 0;
+}
+
+li {
+  margin: 0.25em 0;
+  text-align: left;
+}
+
+.footnotes,
+.endnotes {
+  margin-top: 1.5em;
+  font-size: 0.9em;
+}
+
+.footnotes ol,
+.endnotes ol {
+  padding-left: 1.4em;
+}
+
+.footnotes li,
+.endnotes li {
+  margin: 0.5em 0;
+  overflow-wrap: anywhere;
+}
+
+sup {
+  line-height: 0;
+  vertical-align: super;
+  font-size: 0.75em;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  margin: 1em 0;
+  font-size: 0.9em;
+}
+
+th, td {
+  padding: 0.35em 0.45em;
+  vertical-align: top;
+  text-align: left;
+}
+
+th[scope="col"] {
+  font-weight: bold;
+}
+
+th[scope="row"] {
+  font-weight: normal;
+}
+
+/* Images and self-contained elements */
 img {
   max-width: 100%;
   height: auto;
 }
 
-/* Avoid splitting self-contained visual units where possible. */
-figure,
-.signature,
-.editor-signature,
-.poem {
+figure {
+  margin: 1em auto;
+  text-align: center;
   break-inside: avoid;
   page-break-inside: avoid;
 }
 
-/* Preserve the source's distinction for row-heading cells in data tables. */
-th[scope="row"] {
-  font-weight: normal;
+.author-portrait {
+  text-align: center;
+  margin: 1em auto;
 }
+
+.author-portrait img {
+  display: block;
+  max-width: 85%;
+  max-height: 70vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* Navigation links are useful on screen, but should not dominate the page. */
+.back-to-contents {
+  display: block;
+  margin-top: 1.5em;
+  font-size: 0.9em;
+  text-align: left;
+}
+
+/* Keep meaningful blocks together when the reader can do so. */
+.signature,
+.editor-signature,
+.poem,
+figure {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+/* Honour reader-selected colours and themes; no fixed background or text colour. */
