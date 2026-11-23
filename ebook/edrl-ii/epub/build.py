@@ -279,8 +279,7 @@ for block in re.split(r"\n[ \t]*\n", foreword_for_conversion):
         input=block, text=True, capture_output=True, check=True,
     )
     prose_fragments.append(converted.stdout.strip())
-foreword_html = '<div class="foreword-content">\n' + "\n".join(prose_fragments) + '
-</div>'
+foreword_html = '<div class="foreword-content">' + chr(10) + chr(10).join(prose_fragments) + chr(10) + '</div>'
 for token, block_html in foreword_blocks_to_restore.items():
     foreword_html = foreword_html.replace(token, block_html)
 front_matter = front_matter.replace(foreword_marker, foreword_html)
