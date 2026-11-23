@@ -18,7 +18,7 @@ img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; max-width: 100%; font-size: 0.95em; }
 th,td { padding: 0.3em 0.45em; vertical-align: top; }
 hr { border: 0; border-top: 1px solid currentColor; margin: 1.8em 0; }
-h1.book-title { margin: 2.2em auto 0.5em; max-width: 19em; font-size: 2em; font-weight: 600; line-height: 1.18; text-align: center; }
+h1.book-title, h2.book-title { margin: 2.2em auto 0.5em; max-width: 19em; font-size: 2em; font-weight: 600; line-height: 1.18; text-align: center; }
 .title-page { margin: 0 auto 2em; text-align: center; }
 .title-page .author-name { margin-top: 1.5em; font-size: 1.2em; text-align: center; }
 .title-page .publisher-name { margin-top: 3em; text-align: center; }
@@ -33,3 +33,18 @@ a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; borde
 /* Front-matter hierarchy and accessible cover navigation. */
 .half-title { margin: 3em 0 1.5em; font-size: 1.65em; font-weight: 600; line-height: 1.25; text-align: center; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* Reflowable front matter: no print-style recto/verso positioning. */
+.publication-details { margin: 1.2em 0 1.8em; padding: 1em 1.15em; border: 1px solid currentColor; }
+.publication-details p { margin: 0.35em 0; text-indent: 0; }
+.publication-details strong { display: inline-block; min-width: 8.5em; }
+.author-portrait { margin: 1.8em auto 1em; text-align: center; }
+.author-portrait figure { margin: 0 auto; }
+.author-portrait img { width: auto; max-width: min(65%, 16em); max-height: 22em; }
+.author-portrait figcaption { margin-top: 0.45em; font-size: 0.88em; }
+.epigraph { max-width: 34em; margin: 1.4em auto 2em; }
+.epigraph-attribution { margin-top: 0.9em !important; text-align: right; }
+.signature { margin-top: 1em !important; text-align: right; }
+section.footnotes > h2 { margin: 1.5em 0 0.7em; font-size: 1.25em; }
+sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
+sup a { text-decoration: none; }
