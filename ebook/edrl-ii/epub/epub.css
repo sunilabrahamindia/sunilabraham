@@ -48,3 +48,7 @@ a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; borde
 section.footnotes > h2 { margin: 1.5em 0 0.7em; font-size: 1.25em; }
 sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
 sup a { text-decoration: none; }
+
+/* Keep the two intentional title leaves distinct without imposing recto/verso rules. */
+section.half-title { break-after: page; page-break-after: always; }
+section.book-title { break-after: page; page-break-after: always; }
