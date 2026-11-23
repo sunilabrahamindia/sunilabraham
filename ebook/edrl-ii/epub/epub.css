@@ -39,11 +39,27 @@ a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; borde
 .publication-details { margin: 1.2em 0 1.8em; padding: 1em 1.15em; border: 1px solid currentColor; }
 .publication-details p { margin: 0.35em 0; text-indent: 0; }
 .publication-details strong { display: inline-block; min-width: 8.5em; }
-.author-portrait { margin: 1.8em auto 1em; text-align: center; }
+/* Give the archival portrait and literary epigraph their own reader pages. */
+.author-portrait {
+  margin: 1.8em auto 1em;
+  text-align: center;
+  break-before: page;
+  page-break-before: always;
+  break-after: page;
+  page-break-after: always;
+}
 .author-portrait figure { margin: 0 auto; }
 .author-portrait img { width: auto; max-width: min(65%, 16em); max-height: 22em; }
 .author-portrait figcaption { margin-top: 0.45em; font-size: 0.88em; }
-.epigraph { max-width: 34em; margin: 1.4em auto 2em; text-align: center; }
+
+.epigraph {
+  max-width: 34em;
+  margin: 1.4em auto 2em;
+  padding-top: 16vh;
+  text-align: center;
+  break-before: page;
+  page-break-before: always;
+}
 .epigraph blockquote,
 .epigraph blockquote p { text-align: center; }
 .epigraph-attribution { margin-top: 0.9em !important; text-align: right; }
