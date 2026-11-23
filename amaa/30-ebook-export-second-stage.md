@@ -472,6 +472,33 @@ GitHub Actions run **657**, **Build EDRL II EPUB preview**, completed successful
 
 The current review file is therefore run 657, not run 642. Visual appearance still needs to be checked in the reading application. In particular, paragraph justification and poem alignment can be affected by reader-specific stylesheet handling, and the acknowledgement alignment issue seen in the screenshots has not been declared resolved by the package checks.
 
+### 23 November 2026 - alignment corrections and signature-classification fix
+
+The subsequent visual review of EPUB preview 658 showed that the Acknowledgement paragraph mentioning Dr. Y. T. Vinayaraj was still being right-aligned. Inspection of the EPUB builder identified the cause: the signature-detection code searched all front-matter paragraphs for the name and treated any paragraph containing it as the Foreword sign-off. The Acknowledgement therefore received the signature CSS class by mistake.
+
+The following additional corrections were made:
+
+- **Body alignment:** changed the EPUB's default body text alignment from justified to left-aligned. This applies to ordinary prose, including the Editor's Note and Acknowledgement. The change follows the accessibility-first reading approach selected for this reflowable EPUB; it does not alter the paperback print layout.
+- **Poem alignment:** added an explicit `text-align: center` rule to individual paragraphs inside `.poem`, in addition to centring the poem container. This ensures that each poem line is centred rather than relying only on the wrapper's alignment.
+- **Foreword signature detection:** narrowed the builder's signature detection to paragraphs inside the Foreword section. Acknowledgement paragraphs that mention Dr. Vinayaraj are no longer classified as signatures and should follow the ordinary left-aligned body style.
+- **Preserved existing settings:** no font family, font size, source wording, poem line spacing, stanza spacing, front-matter hierarchy or unrelated EPUB styling was changed in this correction.
+
+The changes were made in two EPUB files:
+
+- `ebook/edrl-ii/epub/epub.css` - left-aligned body text and explicit centring of poem paragraphs.
+- `ebook/edrl-ii/epub/build.py` - restrict Foreword signature classification to the Foreword section.
+
+#### Build verification
+
+- GitHub Actions run **658** completed successfully after the stylesheet alignment changes. Its artifact is `edrl-ii-epub-preview-658`.
+- The screenshot review of run 658 then exposed the Acknowledgement alignment defect described above.
+- The builder's signature-classification scope was corrected in commit `fdebca59`.
+- GitHub Actions run **659**, **Build EDRL II EPUB preview**, completed successfully after that correction.
+
+Run 659 is the latest generated EPUB preview. The build success confirms that the EPUB workflow completed; it does not by itself prove the final visual alignment in every reading application. The specific intended presentation is: ordinary prose left-aligned, poem lines centred, and only the actual Foreword sign-off right-aligned. No further screenshot should be needed to identify the cause of the Acknowledgement issue; any remaining verification should be performed against the generated EPUB itself.
+
+No print builder, print source, print workflow, essay source, Cloudflare configuration or deployment was changed.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
