@@ -258,7 +258,7 @@ foreword_blocks_to_restore = {
     "FOREWORD_ENDNOTES_BLOCK": foreword_notes_html,
 }
 foreword_for_conversion = foreword_text
-poem_match = re.search(r"(?ms)^:::\s*\\{\\.poem\\}.*?^:::\s*$", foreword_for_conversion)
+poem_match = re.search(r"(?ms)^:::\s*\{\.poem\}.*?^:::\s*$", foreword_for_conversion)
 if poem_match:
     foreword_blocks_to_restore["FOREWORD_POEM_BLOCK"] = poem_match.group(0)
     foreword_for_conversion = foreword_for_conversion[:poem_match.start()] + "FOREWORD_POEM_BLOCK" + foreword_for_conversion[poem_match.end():]
@@ -266,7 +266,7 @@ for token, block_html in foreword_blocks_to_restore.items():
     if token in ("FOREWORD_SIGNATURE_BLOCK", "FOREWORD_ENDNOTES_BLOCK"):
         foreword_for_conversion = foreword_for_conversion.replace(block_html, token)
 prose_fragments = []
-for block in re.split(r"\\n[ \\t]*\\n", foreword_for_conversion):
+for block in re.split(r"\n[ \t]*\n", foreword_for_conversion):
     block = block.strip()
     if not block:
         continue
@@ -279,7 +279,8 @@ for block in re.split(r"\\n[ \\t]*\\n", foreword_for_conversion):
         input=block, text=True, capture_output=True, check=True,
     )
     prose_fragments.append(converted.stdout.strip())
-foreword_html = '<div class="foreword-content">\\n' + "\\n".join(prose_fragments) + '\\n</div>'
+foreword_html = '<div class="foreword-content">\n' + "\n".join(prose_fragments) + '
+</div>'
 for token, block_html in foreword_blocks_to_restore.items():
     foreword_html = foreword_html.replace(token, block_html)
 front_matter = front_matter.replace(foreword_marker, foreword_html)
