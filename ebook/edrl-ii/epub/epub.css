@@ -29,3 +29,7 @@ h1.book-title { margin: 2.2em auto 0.5em; max-width: 19em; font-size: 2em; font-
 .epigraph blockquote { margin: 0; }
 .epigraph p { text-indent: 0; line-height: 1.5; }
 a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; border-top: 1px solid currentColor; text-align: right; font-size: 0.9em; }
+
+/* Front-matter hierarchy and accessible cover navigation. */
+.half-title { margin: 3em 0 1.5em; font-size: 1.65em; font-weight: 600; line-height: 1.25; text-align: center; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
