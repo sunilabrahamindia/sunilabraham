@@ -334,9 +334,27 @@ def rebuild_epub_navigation(epub_path):
                               if local_name(element.tag) == "section"
                               and "footnotes" in element.attrib.get("class", "").split()):
                 if not any(local_name(child.tag) in ("h1", "h2", "h3") for child in footnotes):
-                    notes_heading = ET.Element(qname(xhtml_ns, "h2"), {"id": "notes"})
+                    heading_level = "h2"
+                    ancestor = parent_map.get(footnotes)
+                    while ancestor is not None:
+                        if ancestor.attrib.get("id") == "foreword":
+                            heading_level = "h3"
+                            break
+                        ancestor = parent_map.get(ancestor)
+                    notes_heading = ET.Element(qname(xhtml_ns, heading_level), {"id": "notes"})
                     notes_heading.text = "Notes"
                     footnotes.insert(0, notes_heading)
+            # Add EPUB footnote semantics to the essay's source-authored links.
+            for link in root.iter():
+                if local_name(link.tag) != "a":
+                    continue
+                href = link.attrib.get("href", "")
+                if href.startswith("#note-"):
+                    link.set(qname(epub_ns, "type"), "noteref")
+                    link.set("role", "doc-noteref")
+                elif href.startswith("#ref-"):
+                    link.set(qname(epub_ns, "type"), "backlink")
+                    link.set("role", "doc-backlink")
             # Pandoc emits linked footnote markers without a <sup> wrapper.
             for link in list(root.iter()):
                 if local_name(link.tag) != "a" or "footnote-ref" not in link.attrib.get("class", "").split():
