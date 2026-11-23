@@ -17,7 +17,7 @@ EPUB = BASE / "epub"
 OUT = EPUB / "output"
 MANIFEST = BASE / "manifest.yml"
 FRONT_MATTER = EPUB / "front-matter.md"
-FOREWORD_SOURCE = BASE / "foreword.md"
+FOREWORD_SOURCE = EPUB / "content" / "foreword.md"
 OUT.mkdir(parents=True, exist_ok=True)
 COVER_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/edrl-ii-v0.2.jpg"
 COVER_PATH = OUT / "edrl-ii-cover.jpg"
@@ -194,22 +194,22 @@ def insert_epub_section(filename, marker):
 
 front_matter = front_matter.replace(
     "<!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->",
-    insert_epub_section("editor-note.md", "<!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->")
+    insert_epub_section("content/editor-note.md", "<!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->")
 )
 front_matter = front_matter.replace(
     "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->",
-    insert_epub_section("acknowledgement.md", "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->")
+    insert_epub_section("content/acknowledgement.md", "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->")
 )
 front_matter = front_matter.replace(
     "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->",
-    insert_epub_section("about-the-author.md", "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->")
+    insert_epub_section("content/about-the-author.md", "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->")
 )
 if re.search(r"<!-- [A-Z_]+_SOURCE_INSERTION_POINT -->", front_matter):
     raise SystemExit("An EPUB front-matter insertion marker was not replaced.")
 parts = [front_matter, ""]
 checks = []
 for item in items:
-    source = ROOT / item["source"]
+    source = ROOT / item["source"]  # Book-local snapshot, independent of live article pages.
     if not source.is_file():
         raise SystemExit(f"Missing source file: {item['source']}")
     body = clean_source(source)
