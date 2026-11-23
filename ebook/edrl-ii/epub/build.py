@@ -171,7 +171,7 @@ def clean_source(path):
             return match.group(0)
         return prefix + identifier + "-" + str(reference_ids[identifier]) + suffix
     body = re.sub(
-        r'(<sup\\b[^>]*\\bid=["\\'])(ref-[^"\\']+)(["\\'])',
+        r'(<sup\b[^>]*\bid=["\'])(ref-[^"\']+)(["\'])',
         make_reference_id,
         body,
         flags=re.I,
