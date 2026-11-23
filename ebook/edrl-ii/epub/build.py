@@ -72,7 +72,7 @@ def tidy_markdown(text):
         flags=re.I | re.S,
     )
     text, poem_count = poem_pattern.subn(
-        lambda match: "\\n::: {.poem}\\n" + match.group(1).strip() + "\\n:::\\n",
+        lambda match: "\n::: {.poem}\n" + match.group(1).strip() + "\n:::\n",
         text,
     )
     text = re.sub(r'<div\s+class=["\']full-text["\']\s+markdown=["\']1["\']\s*>', "", text, flags=re.I)
@@ -148,11 +148,11 @@ def clean_source(path):
         main, notes_section = remove_section(main, r"^#{1,6}\s+Notes\b")
 
     source_poem_count = len(re.findall(
-        r'<div\\b(?=[^>]*\\bclass=["\\']poem["\\'])(?=[^>]*\\bmarkdown=["\\']1["\\'])[^>]*>',
-        "\\n".join(main),
+        r'<div\b(?=[^>]*\bclass=["\\']poem["\\'])(?=[^>]*\bmarkdown=["\\']1["\\'])[^>]*>',
+        "\n".join(main),
         flags=re.I,
     ))
-    body = tidy_markdown("\\n".join(main))
+    body = tidy_markdown("\n".join(main))
     output_poem_count = body.count("::: {.poem}")
     if output_poem_count != source_poem_count:
         raise SystemExit(
