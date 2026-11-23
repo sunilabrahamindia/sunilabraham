@@ -217,8 +217,7 @@ A step must not be marked complete merely because a file was edited or a workflo
 - Keep EPUB and paperback production rules separate.
 - Do not reproduce print pagination, blank pages, folios or fixed page geometry in the reflowable EPUB.
 - Do not create a separate EPUB back-cover page.
-- Prefer reader-controlled typography and responsive layout.
-- Preserve accessible navigation and meaningful internal links.
+- Prefer reader-controlled typography and responsive layout.- Preserve accessible navigation and meaningful internal links.
 - Record proposals, changes, test results and unresolved questions distinctly.
 - Do not describe the EPUB as publication-ready until the content, technical validation and reader testing have been completed.
 
@@ -427,7 +426,6 @@ The latest relevant commits are a44ce4e (NCX synchronisation), a1bdeeb (Notes hi
 GitHub Actions run **642**, **Build EDRL II EPUB preview**, completed successfully. Its artifact is edrl-ii-epub-preview-642, containing edrl-ii-preview-642.epub.
 
 The print builder and print workflow were not changed. No Cloudflare dashboard, configuration or deployment was accessed or changed.
-
 #### Remaining reader-level check
 
 The EPUB package, navigation, footnote links and internal anchors have been checked programmatically. The final visual behaviour of the no-spread and page-break settings still needs confirmation in Foliate itself, because reading systems can interpret pagination hints differently. Run 642 is therefore the current corrected review proof, not a final publication-approved edition.
@@ -498,6 +496,23 @@ The changes were made in two EPUB files:
 Run 659 is the latest generated EPUB preview. The build success confirms that the EPUB workflow completed; it does not by itself prove the final visual alignment in every reading application. The specific intended presentation is: ordinary prose left-aligned, poem lines centred, and only the actual Foreword sign-off right-aligned. No further screenshot should be needed to identify the cause of the Acknowledgement issue; any remaining verification should be performed against the generated EPUB itself.
 
 No print builder, print source, print workflow, essay source, Cloudflare configuration or deployment was changed.
+
+### 23 November 2026 - poem line spacing and relative spacing review
+
+A further review considered whether the EPUB should use print-style point measurements or relative CSS units, and whether poem line spacing should match ordinary prose. The decision was to use relative `em` measurements for spacing and retain unitless line-height values, which scale with the active font size. No point (`pt`) measurements were introduced.
+
+The following EPUB-only stylesheet change was made:
+
+- **Poem line spacing:** changed from `1.45` to `1.55`, matching the ordinary body line-height.
+- **Stanza separation:** retained at `1.1em`. This remains clearly greater than the ordinary paragraph gap of `0.65em`; it was not reduced.
+- **Space around poems:** retained at `1.35em` above and below.
+- **Ordinary prose:** retained at `1.55` line-height, `0.65em` paragraph separation and `1.15em` first-line indentation.
+- **Block quotations:** inspected and left unchanged. The outer quotation retains `1em` vertical and `2em` horizontal margins. Paragraphs inside it retain `0.55em` bottom spacing, with no extra bottom margin on the final paragraph. The quotation's existing structural and alignment behaviour was not altered.
+- **Other typography and layout:** no font family, font-size system, heading spacing, table styling, title-page styling, signature handling, page-break rules or other unrelated CSS was changed.
+
+The change was limited to the `line-height` declaration for `.poem p` in `ebook/edrl-ii/epub/epub.css`. The print builder, print stylesheet and print workflow were not touched. No Cloudflare configuration or deployment was accessed or changed.
+
+Commit `695218b` records the stylesheet update. No EPUB build was triggered; the change is recorded as a source-level correction, not as a newly generated or visually verified preview.
 
 ### 25 November 2026 - EPUB accessibility and final alignment decisions
 
