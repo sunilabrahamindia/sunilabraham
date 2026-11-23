@@ -91,6 +91,17 @@ def clean_source(path):
     text = re.sub(r"\A---\s*\n.*?\n---\s*\n", "", text, flags=re.S)
     text = re.sub(r"^\s*\{%.*?%\}\s*$", "", text, flags=re.M)
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    # Remove the website introduction and generated article Contents list.
+    # The first heading after that list is the beginning of the essay itself.
+    contents_heading = re.search(
+        r'(?im)^\\s*(?:<h[1-6]\\b[^>]*>\\s*Contents\\s*</h[1-6]>|#{1,6}\\s+Contents\\b[^\\n]*)\\s*',
+        text,
+    )
+    if contents_heading:
+        tail = text[contents_heading.end():]
+        next_heading = re.search(r'(?im)^\\s*(?:<h[1-6]\\b|#{1,6}\\s+)', tail)
+        text = tail[next_heading.start():] if next_heading else ""
+
     lines = text.splitlines()
 
     # Dedicated full-text pages have a web introduction before their Contents list.
@@ -318,6 +329,12 @@ def rebuild_epub_navigation(epub_path):
                     f"{exc}. Source: {excerpt[:240]}"
                 )
             documents[path] = root
+            if posixpath.basename(path) == "cover.xhtml":
+                cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
+                if cover_body is not None and not any(element.attrib.get("id") == "cover" for element in root.iter()):
+                    cover_heading = ET.Element(qname(xhtml_ns, "h1"), {"id": "cover", "class": "visually-hidden"})
+                    cover_heading.text = "Cover"
+                    cover_body.insert(0, cover_heading)
             parent_map = {child: parent for parent in root.iter() for child in parent}
             for element in root.iter():
                 element_id = element.attrib.get("id")
@@ -332,7 +349,7 @@ def rebuild_epub_navigation(epub_path):
                         parent = parent_map.get(element)
                         heading_id = parent.attrib.get("id") if parent is not None else None
                     title = " ".join("".join(element.itertext()).split())
-                    if title and title.casefold() != "contents" and heading_id and heading_id != "title-page":
+                    if title and title.casefold() != "contents" and heading_id:
                         headings.append((int(tag[1]), title, path, heading_id))
 
         if not headings:
@@ -481,6 +498,43 @@ def rebuild_epub_navigation(epub_path):
             raise SystemExit("EPUB navigation check failed: visible Contents section was not found.")
 
         updated = {nav_path: ET.tostring(nav_root, encoding="utf-8", xml_declaration=True)}
+
+        # Rebuild the legacy NCX from the verified EPUB 3 navigation tree.
+        # This prevents stale Pandoc note links from pointing into another essay.
+        ncx_item = next((item for item in opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
+                         if item.attrib.get("media-type") == "application/x-dtbncx+xml"), None)
+        if ncx_item:
+            ncx_path = posixpath.normpath(posixpath.join(opf_dir, unquote(ncx_item.attrib["href"])))
+            ncx_ns = "http://www.daisy.org/z3986/2005/ncx/"
+            ncx_root = ET.fromstring(source_zip.read(ncx_path))
+            old_nav_map = next((element for element in ncx_root if local_name(element.tag) == "navMap"), None)
+            new_nav_map = ET.Element(qname(ncx_ns, "navMap"))
+            play_order = 0
+            def add_ncx_items(source_ol, target_parent):
+                nonlocal play_order
+                for li in (child for child in source_ol if local_name(child.tag) == "li"):
+                    anchor = next((child for child in li if local_name(child.tag) == "a"), None)
+                    if anchor is None:
+                        continue
+                    play_order += 1
+                    nav_point = ET.SubElement(target_parent, qname(ncx_ns, "navPoint"), {
+                        "id": f"navPoint-{play_order}", "playOrder": str(play_order)
+                    })
+                    nav_label = ET.SubElement(nav_point, qname(ncx_ns, "navLabel"))
+                    ET.SubElement(nav_label, qname(ncx_ns, "text")).text = " ".join("".join(anchor.itertext()).split())
+                    ET.SubElement(nav_point, qname(ncx_ns, "content"), {"src": anchor.attrib["href"]})
+                    nested = next((child for child in li if local_name(child.tag) == "ol"), None)
+                    if nested is not None:
+                        add_ncx_items(nested, nav_point)
+            add_ncx_items(new_nav_list, new_nav_map)
+            if old_nav_map is not None:
+                index = list(ncx_root).index(old_nav_map)
+                ncx_root.remove(old_nav_map)
+                ncx_root.insert(index, new_nav_map)
+            else:
+                ncx_root.append(new_nav_map)
+            updated[ncx_path] = ET.tostring(ncx_root, encoding="utf-8", xml_declaration=True)
+
         for path, root in documents.items():
             updated[path] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
 
@@ -534,7 +588,7 @@ def rebuild_epub_navigation(epub_path):
 subprocess.run([
     pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+smart",
     "--to=epub3", "--output", str(epub), "--metadata-file", str(meta), "--epub-title-page=false",
-    "--resource-path=" + str(OUT), "--split-level=1", "--epub-cover-image=" + str(COVER_PATH),
+    "--resource-path=" + str(OUT), "--split-level=1", "--css=" + str(css), "--epub-cover-image=" + str(COVER_PATH),
 ], check=True)
 
 rebuild_epub_navigation(epub)
