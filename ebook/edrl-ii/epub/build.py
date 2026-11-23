@@ -333,7 +333,7 @@ def rebuild_epub_navigation(epub_path):
                 cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
                 if cover_body is not None and not any(local_name(element.tag) == "h1" and element.attrib.get("id") == "cover-heading" for element in root.iter()):
                     cover_heading = ET.Element(qname(xhtml_ns, "h1"), {"id": "cover-heading", "class": "visually-hidden"})
-                    cover_heading.text = "Cover"
+                    cover_heading.text = "Front Cover"
                     cover_body.insert(0, cover_heading)
             parent_map = {child: parent for parent in root.iter() for child in parent}
             for element in root.iter():
@@ -350,7 +350,14 @@ def rebuild_epub_navigation(epub_path):
                         heading_id = parent.attrib.get("id") if parent is not None else None
                     title = " ".join("".join(element.itertext()).split())
                     if title and title.casefold() != "contents" and heading_id:
-                        headings.append((int(tag[1]), title, path, heading_id))
+                        # Keep the actual title-page text unchanged, but give
+                        # each front-matter page its proper, distinct TOC label.
+                        toc_title = {
+                            "half-title": "Half Title Page",
+                            "title-page": "Full Title Page",
+                            "cover-heading": "Front Cover",
+                        }.get(heading_id, title)
+                        headings.append((int(tag[1]), toc_title, path, heading_id))
 
         if not headings:
             raise SystemExit("EPUB navigation check failed: no identified book headings were found.")
