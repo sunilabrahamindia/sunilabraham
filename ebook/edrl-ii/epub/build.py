@@ -121,6 +121,8 @@ front_matter = FRONT_MATTER.read_text(encoding="utf-8").strip()
 if not FOREWORD_SOURCE.is_file():
     raise SystemExit(f"Missing foreword source: {FOREWORD_SOURCE}")
 foreword_text = FOREWORD_SOURCE.read_text(encoding="utf-8").strip()
+# Remove the print-only Typst spacing token from the shared foreword for EPUB.
+foreword_text = foreword_text.replace("`#h(0.25em)`{=typst}", " ")
 foreword_marker = "<!-- FOREWORD_SOURCE_INSERTION_POINT -->"
 if foreword_marker not in front_matter:
     raise SystemExit("Foreword insertion marker is missing from front-matter.md.")
@@ -129,6 +131,29 @@ foreword_notes = len(re.findall(r"(?m)^\[\^\d+\]:", foreword_text))
 if foreword_refs != 2 or foreword_notes != 2:
     raise SystemExit(f"Foreword reference check failed: {foreword_refs} markers, {foreword_notes} reference entries.")
 front_matter = front_matter.replace(foreword_marker, foreword_text)
+
+def insert_epub_section(filename, marker):
+    source = EPUB / filename
+    if not source.is_file():
+        raise SystemExit(f"Missing EPUB front-matter source: {source}")
+    if marker not in front_matter:
+        raise SystemExit(f"Missing insertion marker in front-matter.md: {marker}")
+    return source.read_text(encoding="utf-8").strip()
+
+front_matter = front_matter.replace(
+    "<!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->",
+    insert_epub_section("editor-note.md", "<!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->")
+)
+front_matter = front_matter.replace(
+    "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->",
+    insert_epub_section("acknowledgement.md", "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->")
+)
+front_matter = front_matter.replace(
+    "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->",
+    insert_epub_section("about-the-author.md", "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->")
+)
+if re.search(r"<!-- [A-Z_]+_SOURCE_INSERTION_POINT -->", front_matter):
+    raise SystemExit("An EPUB front-matter insertion marker was not replaced.")
 parts = [front_matter, ""]
 checks = []
 for item in items:
