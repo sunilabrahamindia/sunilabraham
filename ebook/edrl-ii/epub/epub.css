@@ -11,18 +11,9 @@ body {
   margin: 0;
 }
 
-/* Every spine document begins on a fresh reader page. */
-body > section {
-  break-before: page;
-  page-break-before: always;
-}
-
-/* Chapter titles are H1; section and subsection hierarchy remains H2-H6. */
-section.chapter-title,
-section.reader-page-break {
-  break-before: page;
-  page-break-before: always;
-}
+/* EPUB spine items already begin at a new reading position. Do not force
+   a CSS page break on their first section: that creates blank pages in many
+   reflowable readers. Chapter and front-matter boundaries are in the spine. */
 h1, h2, h3, h4, h5, h6,
 blockquote p, li p, p:first-child,
 .title-page p, .author-portrait p, .epigraph p,
@@ -91,13 +82,8 @@ h1.book-title {
 }
 .publication-details strong { display: inline; }
 
-/* The marker itself is not visible; its containing section creates the break. */
-.reader-page-break {
-  break-before: page;
-  page-break-before: always;
-  margin: 0;
-  padding: 0;
-}
+/* The portrait and epigraph are separate spine documents; no extra CSS break. */
+.reader-page-break { margin: 0; padding: 0; }
 .reader-page-break > h1 {
   margin: 0 0 0.5em;
   font-size: 1.15em;
