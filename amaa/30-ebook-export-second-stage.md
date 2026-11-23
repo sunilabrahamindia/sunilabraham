@@ -566,6 +566,29 @@ GitHub Actions **run 668**, **Build EDRL II EPUB preview**, completed successful
 
 The work was confined to EPUB production files and its workflow/documentation. No essay source, paperback print builder, print workflow or Cloudflare configuration was changed.
 
+### 23 November 2026 - centralised EPUB styling and final EPUB build
+
+A further source-level audit was carried out after the latest visual review. The aim was to keep presentation rules in the dedicated EPUB stylesheet rather than scattering them across the Python builder and individual essay files. This makes the EPUB easier to maintain and ensures that visual corrections can be made centrally without changing the essay wording.
+
+#### Styling and source clean-up
+
+- Removed presentation-related inline style attributes from `ebook/edrl-ii/epub/build.py`, including the Foreword sign-off and generated endnotes. Their presentation is now controlled through the EPUB stylesheet.
+- Removed embedded `<style>` blocks from Essays 4, 5, 8 and 9 in the EPUB-specific content copies.
+- Removed inline font-weight styling from table header cells in Essay 6.
+- Added a central stylesheet rule in `epub.css` for row-heading table cells, preserving their normal font weight without inline markup.
+- Kept the existing EPUB page-break rules and the established reflowable reading structure.
+- Left the original AMAA article pages and the paperback print builder and print stylesheet untouched.
+
+The changes were confined to the EPUB production files and their book-local essay copies. The purpose was to separate content and semantic markup from presentation: the Markdown and builder supply the structure, while `epub.css` controls the visual treatment.
+
+#### Final build and hand-off
+
+GitHub Actions run **717**, **Build EDRL II EPUB preview**, completed successfully against the final commit `9daf6a7`. The generated EPUB was retrieved from the workflow artifact and extracted as an individual `.epub` file for direct reading on mobile; the user was given the EPUB itself, not the ZIP archive.
+
+This is the generated EPUB from the latest successful build. Build completion confirms that the workflow succeeded; it does not replace the remaining reader-level visual review or constitute final publication approval.
+
+The work did not change the paperback print builder, print workflow, original AMAA essay pages, Cloudflare configuration or deployment.
+
 ### 25 November 2026 - EPUB accessibility and final alignment decisions
 
 The EPUB reading styles were reviewed against accessibility guidance and the distinction between reflowable electronic publishing and fixed-layout print production. The purpose was to settle the remaining alignment decisions and avoid carrying print conventions into the EPUB without considering their effect on readers.
