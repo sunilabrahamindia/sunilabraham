@@ -35,12 +35,26 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Install Pandoc and PDF engine
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y pandoc texlive-xetex texlive-fonts-recommended texlive-plain-generic
+      - name: Restore cached Pandoc
+        uses: actions/cache@v4
+        with:
+          path: .cache/pandoc
+          key: pandoc-3.7.0.2-ubuntu
 
-      - name: Build and validate manuscript, EPUB and PDF
+      - name: Prepare Pandoc
+        run: |
+          mkdir -p .cache/pandoc
+          if [ ! -x .cache/pandoc/usr/bin/pandoc ]; then
+            curl --fail --location --silent --show-error \
+              https://github.com/jgm/pandoc/releases/download/3.7.0.2/pandoc-3.7.0.2-1-amd64.deb \
+              --output /tmp/pandoc.deb
+            dpkg-deb --extract /tmp/pandoc.deb .cache/pandoc
+          fi
+          echo "$GITHUB_WORKSPACE/.cache/pandoc/usr/bin" >> "$GITHUB_PATH"
+          echo "PANDOC_DATA_DIR=$GITHUB_WORKSPACE/.cache/pandoc/usr/share/pandoc" >> "$GITHUB_ENV"
+          pandoc --version
+
+      - name: Build and validate EPUB
         run: python3 ebook/edrl-ii/epub/build.py
 
       - name: Upload e-book preview files
