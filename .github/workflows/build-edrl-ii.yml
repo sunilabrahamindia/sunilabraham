@@ -53,8 +53,16 @@ jobs:
           echo "PANDOC_DATA_DIR=$GITHUB_WORKSPACE/.cache/pandoc/usr/share/pandoc" >> "$GITHUB_ENV"
           pandoc --version
 
-      - name: Build and validate EPUB
+      - name: Install EPUBCheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes epubcheck
+
+      - name: Build EPUB
         run: python3 ebook/edrl-ii/epub/build.py
+
+      - name: Validate EPUB 3 conformance
+        run: epubcheck ebook/edrl-ii/epub/output/edrl-ii-preview.epub
 
       - name: Save Pandoc cache
         if: always()
