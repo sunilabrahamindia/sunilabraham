@@ -9,7 +9,7 @@ import zipfile
 import urllib.request
 import xml.etree.ElementTree as ET
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / "ebook" / "edrl-ii"
 EPUB = BASE / "epub"
 OUT = EPUB / "output"
