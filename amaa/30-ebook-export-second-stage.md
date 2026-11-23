@@ -499,6 +499,47 @@ Run 659 is the latest generated EPUB preview. The build success confirms that th
 
 No print builder, print source, print workflow, essay source, Cloudflare configuration or deployment was changed.
 
+### 25 November 2026 - EPUB accessibility and final alignment decisions
+
+The EPUB reading styles were reviewed against accessibility guidance and the distinction between reflowable electronic publishing and fixed-layout print production. The purpose was to settle the remaining alignment decisions and avoid carrying print conventions into the EPUB without considering their effect on readers.
+
+#### Alignment decisions
+
+- **Ordinary EPUB prose:** left-aligned by default, rather than fully justified. This applies to the Foreword, Editor's Note, Acknowledgement, essays and other ordinary paragraphs.
+- **Poems:** centred, with individual poem paragraphs explicitly centred rather than relying only on the alignment of the outer poem container. Existing poem line spacing and stanza spacing are retained.
+- **Signatures and attributions:** right-aligned only where they are genuine sign-offs or attributions. The Foreword signature detector must be scoped to the Foreword and must not classify an Acknowledgement paragraph merely because it mentions Dr. Y. T. Vinayaraj.
+- **Block quotations and headings:** retain their own structural styling; they are not to inherit signature alignment.
+- **Reader control:** avoid forcing a typeface, font size, colours or other presentation choices that should remain adjustable in the reading application.
+
+The decision for the EPUB is therefore left-aligned prose, centred poems and right-aligned genuine signatures. The paperback print edition remains a separate production format; its justified typography is not changed by this EPUB decision.
+
+#### Accessibility guidance considered
+
+The discussion considered WCAG 2.2 Success Criterion 1.4.8 (Visual Presentation), which is a Level AAA criterion. It includes a requirement for a mechanism to present text without full justification, alongside other presentation conditions such as line spacing, paragraph spacing, line width and text resizing. This criterion does not mean that every EPUB must universally default to left alignment; it does support providing a non-justified presentation. Left alignment was selected as the default for this project because it is a straightforward, reader-friendly choice for a reflowable edition.
+
+The EPUB Accessibility 1.1 specification and DAISY accessible-publishing guidance were also considered. The practical production principle is to use semantic structure, preserve reader overrides, and validate both the EPUB package and its actual reading behaviour. A successful build alone does not establish visual or accessibility conformance.
+
+#### Production and quality-control decisions
+
+The following process was agreed for remaining EPUB corrections:
+
+1. Inspect the actual generated EPUB, including its XHTML, CSS, navigation and package metadata, before changing source files.
+2. Make only changes that are necessary for the identified EPUB defect and supported by the source inspection.
+3. Do not copy print-only controls such as fixed page geometry, recto/verso rules, print folios or Typst page-composition settings into the reflowable EPUB.
+4. Validate the builder and generated output before triggering a GitHub Actions build. Do not use repeated production builds as the debugging process.
+5. After a consolidated correction, run one final EPUB build and inspect the resulting artifact. Use EPUBCheck and Ace by DAISY as appropriate, followed by a reader-level review.
+6. Do not ask the user to repeatedly upload the same screenshots when the relevant source and generated EPUB can be inspected directly.
+
+#### Current implementation status
+
+The code corrections already recorded in the 23 November entry remain the implementation baseline:
+
+- `ebook/edrl-ii/epub/epub.css` sets ordinary body text to left alignment and explicitly centres individual poem paragraphs.
+- `ebook/edrl-ii/epub/build.py` limits Foreword signature classification to the Foreword section, preventing the Acknowledgement paragraph mentioning Dr. Vinayaraj from receiving the signature class.
+- GitHub Actions run **659** completed successfully and produced the latest preview at the time of this record.
+
+No additional source or build change was made as part of this standards discussion. No font family or font-size change was authorised. The paperback print builder, print workflow and Cloudflare configuration remain untouched. Run 659's successful completion is not, by itself, a claim that every visual and accessibility check has passed.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
