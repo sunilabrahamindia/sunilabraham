@@ -330,9 +330,21 @@ def rebuild_epub_navigation(epub_path):
                 )
             # Repair semantic EPUB structures before navigation is collected.
             parent_map = {child: parent for parent in root.iter() for child in parent}
-            for footnotes in (element for element in root.iter()
+            for footnotes in (element for element in list(root.iter())
                               if local_name(element.tag) == "section"
                               and "footnotes" in element.attrib.get("class", "").split()):
+                # Pandoc can leave an empty footnotes section when an essay has
+                # a Notes heading but no note bodies. Do not publish or navigate
+                # to an orphan Notes heading in that case.
+                has_note_items = any(
+                    local_name(node.tag) == "li"
+                    for node in footnotes.iter()
+                )
+                if not has_note_items:
+                    parent = parent_map.get(footnotes)
+                    if parent is not None:
+                        parent.remove(footnotes)
+                    continue
                 if not any(local_name(child.tag) in ("h1", "h2", "h3") for child in footnotes):
                     heading_level = "h2"
                     ancestor = parent_map.get(footnotes)
