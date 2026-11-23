@@ -51,6 +51,7 @@ jobs:
             dpkg-deb --extract /tmp/pandoc.deb .cache/pandoc
           fi
           echo "$GITHUB_WORKSPACE/.cache/pandoc/usr/bin" >> "$GITHUB_PATH"
+          export PATH="$GITHUB_WORKSPACE/.cache/pandoc/usr/bin:$PATH"
           echo "PANDOC_DATA_DIR=$GITHUB_WORKSPACE/.cache/pandoc/usr/share/pandoc" >> "$GITHUB_ENV"
           pandoc --version
 
