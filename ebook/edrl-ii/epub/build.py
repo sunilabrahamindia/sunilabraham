@@ -736,6 +736,69 @@ subprocess.run([
 
 rebuild_epub_navigation(epub)
 
+def rebuild_legacy_ncx_from_nav(epub_path):
+    xhtml_ns = "http://www.w3.org/1999/xhtml"
+    epub_ns = "http://www.idpf.org/2007/ops"
+    ncx_ns = "http://www.daisy.org/z3986/2005/ncx/"
+    opf_ns = "http://www.idpf.org/2007/opf"
+    container_ns = "urn:oasis:names:tc:opendocument:xmlns:container"
+    def qname(namespace, name):
+        return f"{{{namespace}}}{name}"
+    with zipfile.ZipFile(epub_path, "r") as source_zip:
+        container = ET.fromstring(source_zip.read("META-INF/container.xml"))
+        rootfile = container.find(f".//{{{container_ns}}}rootfile")
+        opf_path = rootfile.attrib["full-path"]
+        opf_dir = posixpath.dirname(opf_path)
+        opf = ET.fromstring(source_zip.read(opf_path))
+        items = opf.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
+        nav_item = next(item for item in items if "nav" in item.attrib.get("properties", "").split())
+        ncx_item = next((item for item in items if item.attrib.get("media-type") == "application/x-dtbncx+xml"), None)
+        if ncx_item is None:
+            return
+        nav_path = posixpath.normpath(posixpath.join(opf_dir, unquote(nav_item.attrib["href"])))
+        ncx_path = posixpath.normpath(posixpath.join(opf_dir, unquote(ncx_item.attrib["href"])))
+        nav_root = ET.fromstring(source_zip.read(nav_path))
+        toc = next(element for element in nav_root.iter()
+                   if element.tag == qname(xhtml_ns, "nav")
+                   and element.attrib.get(qname(epub_ns, "type")) == "toc")
+        toc_list = next(element for element in toc if element.tag == qname(xhtml_ns, "ol"))
+        ncx_root = ET.fromstring(source_zip.read(ncx_path))
+        old_map = next((element for element in ncx_root if element.tag == qname(ncx_ns, "navMap")), None)
+        new_map = ET.Element(qname(ncx_ns, "navMap"))
+        play_order = 0
+        def add_points(source_list, parent):
+            nonlocal play_order
+            for li in (child for child in source_list if child.tag == qname(xhtml_ns, "li")):
+                link = next((child for child in li if child.tag == qname(xhtml_ns, "a")), None)
+                if link is None:
+                    continue
+                play_order += 1
+                point = ET.SubElement(parent, qname(ncx_ns, "navPoint"), {
+                    "id": f"navPoint-{play_order}", "playOrder": str(play_order)
+                })
+                label = ET.SubElement(ET.SubElement(point, qname(ncx_ns, "navLabel")),
+                                      qname(ncx_ns, "text"))
+                label.text = " ".join("".join(link.itertext()).split())
+                ET.SubElement(point, qname(ncx_ns, "content"), {"src": link.attrib["href"]})
+                nested = next((child for child in li if child.tag == qname(xhtml_ns, "ol")), None)
+                if nested is not None:
+                    add_points(nested, point)
+        add_points(toc_list, new_map)
+        if old_map is not None:
+            index = list(ncx_root).index(old_map)
+            ncx_root.remove(old_map)
+            ncx_root.insert(index, new_map)
+        else:
+            ncx_root.append(new_map)
+        replacement = ET.tostring(ncx_root, encoding="utf-8", xml_declaration=True)
+        temp_path = epub_path.with_suffix(".ncx.tmp")
+        with zipfile.ZipFile(temp_path, "w") as target_zip:
+            for info in source_zip.infolist():
+                target_zip.writestr(info, replacement if info.filename == ncx_path else source_zip.read(info.filename))
+    shutil.move(str(temp_path), str(epub_path))
+
+rebuild_legacy_ncx_from_nav(epub)
+
 # Correct legacy NCX Notes destinations using each essay's own chapter file.
 def repair_legacy_ncx(epub_path):
     ncx_namespace = "http://www.daisy.org/z3986/2005/ncx/"
