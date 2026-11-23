@@ -216,6 +216,104 @@ This document establishes the second-stage plan. The current repository files ha
 
 The print builder and current EPUB builder have now been examined for this stage. The next tasks are to confirm the final reading sequence and colophon wording, prepare the editorial index data and implement its link-generation procedure, and then map the builder dependencies before moving `build.py` into the dedicated `epub/` directory.
 
+
+## 23 November 2026 - EPUB redesign, GitHub Actions workflow and Cloudflare preview incident
+
+This entry records the work carried out on 23 November 2026, including the first independent EPUB 3 redesign, the workflow changes, the formatting problems found in the first preview, and the unexpected Cloudflare Pages preview deployments. It distinguishes what was directly checked from what was inferred from the notifications and deployment URLs.
+
+### 1. EPUB redesign merged through GitHub
+
+The EPUB redesign was consolidated in [pull request #64](https://github.com/sunilabrahamindia/sunilabraham/pull/64), titled **Redesign EDRL II as an independent EPUB 3 edition**. It was merged into `main` at commit `97c8844e6f8a6a07f3311e5f87876f86cbc8e12d`.
+
+The pull request recorded 24 commits and changes to 20 files. Its stated purpose was to make EDRL II a reflowable EPUB 3 edition, independent of the paperback layout. The work included a dedicated EPUB cover, a single title page, independent front matter, EPUB-specific styling and EPUB-only build output. The pull request description explicitly stated that the paperback print builder and print workflow were not being changed.
+
+The EPUB content was organised as independent local copies under `ebook/edrl-ii/epub/content/`. The EPUB build therefore uses its own content copies rather than modifying the live article pages to accommodate the e-book. This is an important separation: editorial source material, EPUB presentation and paperback production are not the same thing.
+
+The first generated EPUB was treated as a preliminary preview, not a finished edition. It established that the new build could produce an EPUB, but the output still had substantial formatting and presentation issues. The successful build must not be confused with a completed visual or editorial review.
+
+### 2. How the Cloudflare Pages preview deployments were triggered
+
+During the work on pull request #64, Cloudflare Pages generated preview deployments for the pull request branch. This was unexpected because the task was to work on the EPUB, not to publish or preview a website deployment.
+
+The sequence was:
+
+1. The EPUB redesign was developed on the Git branch `edrl-ii-epub-redesign`.
+2. Pull request #64 was opened against `main`, and the pull request was updated while the EPUB changes were being consolidated.
+3. The repository already had a Cloudflare Pages Git integration. That integration responded to the GitHub pull request/branch activity and started Pages preview builds.
+4. Cloudflare sent deployment notifications and provided preview addresses, including `https://00c141a2.sunilabraham.pages.dev` and `https://edrl-ii-epub-redesign.sunilabraham.pages.dev`.
+5. These were Cloudflare Pages website previews associated with the GitHub pull request. They were not EPUB files, and they were not created by the EPUB build steps in GitHub Actions.
+
+The important distinction is that two separate automation systems were involved:
+
+- **GitHub Actions EPUB workflow:** checks out the repository, prepares Pandoc, runs the EPUB builder and uploads the resulting EPUB as a workflow artifact.
+- **Cloudflare Pages Git integration:** reacts to repository activity and creates a website deployment/preview for a branch or pull request.
+
+The Cloudflare previews were therefore an effect of the existing repository integration responding to the pull request, not a command in `build-edrl-ii.yml`. The EPUB workflow did not contain a Cloudflare deployment step.
+
+The precise Cloudflare project configuration and its trigger settings were not inspected in the Cloudflare dashboard. The explanation above is based on the timing of the GitHub pull request activity, the Cloudflare deployment notifications and the preview URLs. No Cloudflare setting was changed as part of this work.
+
+### 3. What we checked after the Cloudflare previews appeared
+
+The following checks and distinctions were made to understand the incident and prevent the EPUB work from being confused with the website deployment process:
+
+- **The GitHub pull request:** inspected pull request #64, its title, branch, target branch, description, merge status and change summary. This established that the activity was a pull request from `edrl-ii-epub-redesign` into `main`.
+- **The Cloudflare notifications:** noted that Cloudflare had issued preview deployment notifications and supplied the two `.pages.dev` addresses recorded above.
+- **The type of output:** distinguished the Cloudflare Pages preview URLs from the EPUB artifact generated by GitHub Actions. A Pages preview is a website deployment; it is not the downloadable book.
+- **The EPUB workflow:** inspected `.github/workflows/build-edrl-ii.yml` and confirmed that its job builds the EPUB and uploads an artifact. It does not call Cloudflare or contain a Pages deployment action.
+- **The print workflow:** inspected `.github/workflows/build-edrl-ii-print.yml`. It remains a separate workflow, with its own manual trigger and print-specific path filters. The EPUB workflow changes were not a reason to modify the print workflow.
+- **The print builder:** the redesign was intended to leave `ebook/edrl-ii/print/build.py` untouched. The print production process remains separate from the EPUB production process.
+- **The scope of access:** no Cloudflare dashboard was opened, no Cloudflare configuration was changed, and no preview deployment was manually created, edited or deleted during this investigation.
+
+The checks established the likely mechanism and separated the two automation systems. They did not amount to a direct audit of the Cloudflare project's dashboard configuration.
+
+### 4. Avoiding another unwanted Cloudflare build
+
+For the later workflow-only change, the commit message was prefixed with `[CF-Pages-Skip]`:
+
+`[CF-Pages-Skip] Rename and number EDRL II EPUB preview workflow`
+
+This prefix was used as a Cloudflare Pages Git integration skip instruction for that commit. The intention was to make the GitHub workflow adjustment without asking Cloudflare Pages to build another website preview for it.
+
+This is a commit-specific precaution. It should not be treated as a permanent change to the Cloudflare integration or as a guarantee that future commits will be skipped. If a future commit should not trigger Pages, the skip instruction must be considered for that commit as well. No global Cloudflare setting was changed.
+
+### 5. Renaming and numbering the EPUB workflow
+
+After the redesign, the GitHub Actions workflow was given a clearer name:
+
+- Previous name: `Build EDRL II editorial preview`
+- New name: `Build EDRL II EPUB preview`
+
+The workflow was also changed to include the GitHub Actions run number in both the uploaded artifact name and the EPUB filename inside it. For example, run 624 produces:
+
+- Downloaded artifact ZIP: `edrl-ii-epub-preview-624.zip`
+- EPUB inside the ZIP: `edrl-ii-preview-624.epub`
+
+GitHub Actions creates the downloadable ZIP wrapper for the uploaded artifact. The workflow itself copies the built EPUB to the run-numbered filename and uploads that file.
+
+These changes were made only in `.github/workflows/build-edrl-ii.yml`, in commit `0d3ae436e0e9e22ebbc6b1c681148ba970d9112a`. The existing invocation of `python3 ebook/edrl-ii/epub/build.py` was retained. The EPUB builder `ebook/edrl-ii/epub/build.py` was not edited for this workflow rename and numbering change.
+
+The numbered copy is created only after the normal EPUB build step succeeds. The artifact upload then uses the numbered filename and retains the existing one-day artifact retention period.
+
+### 6. When the EPUB workflow runs
+
+The workflow is not triggered by every arbitrary repository change. Its current triggers are:
+
+- A push to `main` that changes a file matching the EPUB workflow's configured path filters.
+- A pull request targeting `main` that changes a file matching the pull-request path filters.
+- A manual run through GitHub Actions using `workflow_dispatch`.
+
+The build-number copy and upload steps run after the EPUB builder succeeds. If the EPUB build fails, those later steps do not produce a numbered EPUB artifact.
+
+This is separate from Cloudflare Pages. A matching GitHub Actions trigger does not itself mean that a Cloudflare preview will be created; the Pages preview behaviour comes from the repository's separate Cloudflare integration.
+
+### 7. Current outcome and remaining work
+
+The EPUB workflow now has a descriptive name and run-numbered output. The EPUB build is operating as a separate GitHub Actions process, and the paperback print workflow remains separate.
+
+The current EPUB is only a starting point. It has formatting issues that need to be reviewed in the actual reading file. The next stage is to record those defects, identify whether each one comes from source content, generated XHTML, EPUB CSS, images or reader behaviour, and correct them one at a time. A successful Actions run is not evidence that the EPUB is visually correct or ready for distribution.
+
+The immediate resumption point is therefore the formatting review of the generated EPUB. The Cloudflare incident is recorded here as a separate automation issue; no further Cloudflare action is authorised or implied by this record.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
