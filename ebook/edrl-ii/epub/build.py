@@ -240,7 +240,7 @@ author_material = """::: {.author-portrait}
 ![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
 :::
 
-::: {.epigraph}
+::: {.poem .epigraph}
 > So dance snake, dance!  
 > We'll set fire to divisions of caste,  
 > We'll debate philosophical questions in the market place;  
