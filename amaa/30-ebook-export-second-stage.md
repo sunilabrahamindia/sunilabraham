@@ -325,6 +325,55 @@ The current EPUB is only a starting point. It has formatting issues that need to
 
 The immediate resumption point is therefore the formatting review of the generated EPUB. The Cloudflare incident is recorded here as a separate automation issue; no further Cloudflare action is authorised or implied by this record.
 
+## 23 November 2026 - continued: EPUB preview audit and corrective work
+
+After the first redesign preview described above, we downloaded and examined the generated EPUB and began correcting defects found in the actual file. This was a second, corrective pass; it did not constitute final approval of the EPUB.
+
+### Defects identified in the first preview
+
+The inspection identified the following issues:
+
+- The EPUB contained generic Pandoc styling rather than the project's dedicated `epub.css`.
+- The generic stylesheet applied a page break before every level-one heading. This risked creating unnecessary blank pages and was not appropriate as a blanket rule for a reflowable EPUB.
+- The cover and title-page structure needed correction. The half-title and full title page were not represented as intended in the book structure and navigation.
+- The cover, half-title and full title page needed to be represented properly in the EPUB's navigation/Contents structure.
+- Website introductory material and redundant article-level Contents lists appeared in the text of Essays 1 and 6. These were not part of the intended reading experience.
+- The internal article Contents lists in Essays 1 and 6 contained 13 broken fragment links.
+- Some legacy entries in the EPUB 2 NCX navigation file pointed to the wrong notes locations, including entries for essays whose notes were being directed into Essay 2.
+
+These findings came from inspection of the generated EPUB. They were not all fixed merely by rebuilding the file.
+
+### Corrective changes made
+
+The following repository changes were committed to `main`:
+
+1. **Commit `a2aa56f`:** updated `ebook/edrl-ii/epub/build.py` to apply the dedicated EPUB stylesheet, remove unwanted introductory/Contents material from the affected essay output, and rebuild the EPUB navigation, including title-page and cover entries.
+2. **Commit `7220809`:** corrected regular-expression escaping in the builder so the source-cleaning logic could work as intended.
+3. **Commit `97bf168`:** updated `ebook/edrl-ii/epub/front-matter.md` to distinguish the half-title from the full title page.
+4. **Commit `eac4f07`:** updated `ebook/edrl-ii/epub/epub.css` with styling for the half-title and a visually-hidden helper class.
+5. **Commit `f550e19`:** further updated `ebook/edrl-ii/epub/build.py` to correct the cover heading identifier and add a repair step for legacy NCX Notes destinations.
+
+The changes were limited to the EPUB builder, EPUB stylesheet and EPUB front matter. The paperback print builder and print workflow were not edited as part of this corrective pass. No Cloudflare dashboard or configuration was accessed or changed.
+
+### Build verification
+
+GitHub Actions run **631**, named **Build EDRL II EPUB preview**, completed successfully against commit `f550e19518fade419959a60299ea296833661d67`. It produced the run-numbered preview artifact `edrl-ii-epub-preview-631`, containing the EPUB file `edrl-ii-preview-631.epub`.
+
+This confirms that the workflow completed and produced an artifact. It does not establish that every defect has been resolved. The latest artifact still requires inspection in an EPUB reader, and the remaining issues must be recorded and addressed individually.
+
+### Outstanding review
+
+The corrective pass has begun, but the EPUB is not yet considered finished. In particular:
+
+- The actual output must be checked to confirm that the custom stylesheet is present and applied.
+- The cover, half-title and full title page must be inspected for their actual reading order and navigation behaviour.
+- The removal of website introductions and article-level Contents material from Essays 1 and 6 must be checked against the intended essay text.
+- The 13 broken fragment links in the original article Contents lists need to be verified as resolved or otherwise dealt with; rebuilding the book-level navigation alone does not prove that these internal links work.
+- The NCX Notes destinations need to be tested in the generated EPUB, not assumed correct because the repair code ran.
+- The book should be checked for unintended blank pages, missing or duplicated text, and other visual or navigation defects.
+
+The user has begun reviewing the latest run 631 artifact. Further corrections will be made step by step, based on the defects found in that file. Run 631 is a corrective preview, not a final or distribution-ready EPUB.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
