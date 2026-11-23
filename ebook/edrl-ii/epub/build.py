@@ -55,11 +55,26 @@ def remove_section(lines, heading_pattern):
     return lines[:start] + lines[end:], lines[start:end]
 
 def promote_headings(lines):
-    """Promote headings inside a Full text wrapper by one level for the book."""
-    return [
-        re.sub(r"^(#{3,6})(?=\s)", lambda match: match.group(1)[1:], line)
-        for line in lines
-    ]
+    """Match print-book heading promotion inside an omitted Full text wrapper.
+
+    Both Markdown and raw HTML headings are used in the source essays.
+    Promote H3-H6 by one level, but leave H2 unchanged beneath the book's H1.
+    """
+    promoted = []
+    for line in lines:
+        line = re.sub(
+            r"^(#{3,6})(?=\\s)",
+            lambda match: match.group(1)[1:],
+            line,
+        )
+        line = re.sub(
+            r"(<\\s*/?\\s*h)([3-6])(?=[\\s>])",
+            lambda match: match.group(1) + str(int(match.group(2)) - 1),
+            line,
+            flags=re.I,
+        )
+        promoted.append(line)
+    return promoted
 
 def tidy_markdown(text):
     text = re.sub(r"^\s*\{%.*?%\}\s*$", "", text, flags=re.M)
