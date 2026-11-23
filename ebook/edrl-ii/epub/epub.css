@@ -220,19 +220,35 @@ h1.book-title {
   text-align: left !important;
 }
 .endnotes h1, .endnotes h2, .endnotes h3,
-.endnotes ol, .endnotes ul, .endnotes li, .endnotes p {
+.endnotes ol, .endnotes ul, .endnotes li, .endnotes p,
+h2[id="notes"] + ol, h3[id="notes"] + ol,
+h2[id="notes"] + ol li, h3[id="notes"] + ol li,
+h2[id="notes"] + ol p, h3[id="notes"] + ol p {
   text-align: left !important;
 }
-.endnotes li { text-indent: 0; }
-.endnotes li p { margin: 0.1em 0; text-indent: 0; }
+.endnotes li,
+h2[id="notes"] + ol li, h3[id="notes"] + ol li { text-indent: 0; }
+.endnotes li p,
+h2[id="notes"] + ol li p, h3[id="notes"] + ol li p {
+  margin: 0.1em 0;
+  text-indent: 0;
+}
 .endnotes > h2, .endnotes > h3 {
   margin: 0.55em 0 0.25em;
   font-size: 1.08em;
   break-before: avoid;
   page-break-before: avoid;
 }
-.endnotes ol { margin: 0.2em 0; padding-left: 1.4em; }
-.endnotes li { margin: 0.16em 0; line-height: 1.18; }
+.endnotes ol,
+h2[id="notes"] + ol, h3[id="notes"] + ol {
+  margin: 0.2em 0;
+  padding-left: 1.4em;
+}
+.endnotes li,
+h2[id="notes"] + ol li, h3[id="notes"] + ol li {
+  margin: 0.16em 0;
+  line-height: 1.18;
+}
 a.back-to-contents {
   display: block;
   margin: 0.65em 0 0;
