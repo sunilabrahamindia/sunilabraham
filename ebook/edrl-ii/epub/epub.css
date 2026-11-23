@@ -213,3 +213,18 @@ a.back-to-contents {
   text-indent: 0;
   line-height: 1.5;
 }
+
+
+/* Reflowable e-book cover page. */
+.epub-cover {
+  page-break-after: always;
+  break-after: page;
+  text-align: center;
+}
+.epub-cover img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
