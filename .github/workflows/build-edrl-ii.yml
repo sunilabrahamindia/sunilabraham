@@ -40,6 +40,7 @@ jobs:
         with:
           path: .cache/pandoc
           key: pandoc-3.7.0.2-ubuntu
+          save-always: true
 
       - name: Prepare Pandoc
         run: |
