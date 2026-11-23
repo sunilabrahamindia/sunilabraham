@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and validate the EDRL II preview manuscript, EPUB 3 and PDF."""
+"""Build and validate the independent EDRL II EPUB 3 edition."""
 from pathlib import Path
 import re
 import shutil
@@ -179,10 +179,10 @@ author_material = """::: {.author-portrait}
 :::
 
 """
-foreword_section = '\n:::: {.frontmatter-section}\n# Foreword'
-if foreword_section not in front_matter:
-    raise SystemExit("Could not locate the Foreword position for the author portrait and epigraph.")
-front_matter = front_matter.replace(foreword_section, "\n" + author_material + ":::: {.frontmatter-section}\n# Foreword", 1)
+author_material_marker = "<!-- AUTHOR_MATERIAL_INSERTION_POINT -->"
+if author_material_marker not in front_matter:
+    raise SystemExit("Author portrait and epigraph insertion point is missing.")
+front_matter = front_matter.replace(author_material_marker, author_material)
 
 def insert_epub_section(filename, marker):
     source = EPUB / filename
@@ -242,7 +242,6 @@ if not pandoc:
 meta = EPUB / "metadata.yml"
 css = EPUB / "epub.css"
 epub = OUT / "edrl-ii-preview.epub"
-pdf = OUT / "edrl-ii-preview.pdf"
 
 # Fetch the cover from the dedicated media repository so the main repository does not
 # need a second committed copy of the image.
@@ -333,7 +332,7 @@ def rebuild_epub_navigation(epub_path):
                         parent = parent_map.get(element)
                         heading_id = parent.attrib.get("id") if parent is not None else None
                     title = " ".join("".join(element.itertext()).split())
-                    if title and title.casefold() != "contents" and heading_id:
+                    if title and title.casefold() != "contents" and heading_id and heading_id != "title-page":
                         headings.append((int(tag[1]), title, path, heading_id))
 
         if not headings:
@@ -535,7 +534,7 @@ def rebuild_epub_navigation(epub_path):
 subprocess.run([
     pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+smart",
     "--to=epub3", "--output", str(epub), "--metadata-file", str(meta),
-    "--resource-path=" + str(OUT), "--split-level=1",
+    "--resource-path=" + str(OUT), "--split-level=1", "--epub-cover-image=" + str(COVER_PATH),
 ], check=True)
 
 rebuild_epub_navigation(epub)
@@ -560,26 +559,5 @@ with zipfile.ZipFile(epub) as archive:
     if len([name for name in names if name.endswith(".xhtml")]) < len(items):
         raise SystemExit("EPUB chapter check failed: fewer XHTML files than expected essays.")
 print(f"EPUB created and package checks passed: {epub} ({epub.stat().st_size:,} bytes).")
-
-engine = next((name for name in ("xelatex", "lualatex", "pdflatex") if shutil.which(name)), None)
-if engine:
-    # The cover page uses \\includegraphics in a raw LaTeX block. Load
-    # graphicx explicitly because Pandoc's default PDF template does not
-    # guarantee that package is present.
-    pdf_header = OUT / "pdf-header.tex"
-    pdf_header.write_text("\\usepackage{graphicx}\n", encoding="utf-8")
-    subprocess.run([
-        pandoc, str(manuscript_path), "--output", str(pdf),
-        "--from=markdown+raw_html+smart", "--pdf-engine=" + engine,
-        "--include-in-header", str(pdf_header),
-        "--metadata-file", str(meta), "-V", "geometry:margin=25mm",
-        "-V", "fontsize=11pt", "-V", "linestretch=1.3",
-        "-V", "indent: true", "-V", "parskip=0pt"
-    ], check=True)
-    if not pdf.is_file() or pdf.stat().st_size < 10000:
-        raise SystemExit("PDF output check failed: output is missing or unexpectedly small.")
-    print(f"PDF created: {pdf} ({pdf.stat().st_size:,} bytes).")
-else:
-    print("No LaTeX PDF engine installed; PDF export skipped.", file=sys.stderr)
 
 print("PREVIEW BUILD COMPLETE. This is a review proof, not a publication-approved edition.")
