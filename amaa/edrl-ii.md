@@ -1,7 +1,8 @@
 ---
 layout: default
-title: Essays on Dalits, Religion and Liberation II (2026)
+title: Essays on Dalits, Religion and Liberation II
 permalink: /amaa/edrl-ii/
+publication_year: 2026
 categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Essays on Dalits, Religion and Liberation", "Books"]
 description: An upcoming posthumous collection of nine essays by A. M. Abraham Ayrookuzhiel on religion, Dalit experience, theology and liberation, scheduled for publication on 29 November 2026.
 created: 2026-11-23
