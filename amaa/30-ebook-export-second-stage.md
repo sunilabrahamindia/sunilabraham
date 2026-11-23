@@ -666,9 +666,50 @@ GitHub Actions run **729**, **Build EDRL II EPUB preview**, completed successful
 
 All changes in this step were confined to the EPUB sources, EPUB builder, and this documentation record. The paperback print builder, print stylesheet and print workflow were not changed.
 
-### Next step - digital PDF
+## Third-stage plan: Digital PDF production
 
-The next work session will begin the digital PDF production stage. This will be treated as a separate output with its own requirements and checks. No digital PDF changes or successful digital PDF build are claimed yet.
+The EPUB work is being paused at this point. It is not being abandoned or declared complete; it will be resumed later, after the digital PDF work has progressed. The successful EPUB workflow run **729** provides a working build checkpoint, but its artifact has not yet undergone the next visual review.
+
+The immediate focus is a separate **digital PDF** edition. It will be developed by cloning the existing Typst-based print production files and then adapting that copy for digital reading. The existing paperback print production process must remain independent and unchanged.
+
+### Agreed production sequence
+
+1. **Update the covers.** First replace or revise the front and back covers using the versions prepared before the book was submitted to the press.
+2. **Verify the print edition.** Run the existing print build and inspect the resulting PDF to confirm that the revised covers appear correctly. This establishes the current press-ready PDF as the reference output. The existing print workflow configuration will not be edited.
+3. **Create an independent digital PDF folder.** Copy the required Typst source, templates, assets and build script into a new folder under `ebook/edrl-ii/`. The copied files will form the basis of the digital edition.
+4. **Test the untouched copy.** Run the copied build before making any digital-specific changes. Compare its output with the existing print PDF to establish that the copied pipeline reproduces the same print file. This is an essential checkpoint: do not proceed to adaptation until the clone is confirmed to work independently.
+5. **Adapt the digital copy.** Make the agreed digital-specific changes only in the new folder. These include removing print-only blank pages, replacing paperback publication information with the digital PDF details, removing the binding gutter by using equal left and right margins, and retaining the established typography, running headers, contents, footnotes, tables and poems wherever appropriate.
+6. **Add a separate GitHub Actions workflow.** Create a new workflow for the digital PDF preview, provisionally named **Build EDRL II digital PDF preview**. It will build from the new digital folder and produce its own preview artifact.
+
+### Intended separation of production files
+
+The proposed folder arrangement is:
+
+```text
+ebook/edrl-ii/
+├── print/
+│   ├── build.py
+│   └── existing print sources, templates and assets
+│
+└── digital-pdf/
+    ├── build.py
+    ├── templates/
+    ├── assets/
+    └── digital-specific sources and configuration
+```
+
+The exact files and dependencies to copy will be confirmed by inspecting the existing print build before creating the folder. The diagram records the intended separation, not a claim that the new folder already exists.
+
+### Protection of the existing workflows
+
+- The existing **Build EDRL II print preview** workflow and its configuration will not be modified.
+- The print builder and its source files will only receive the cover updates that are verified through the existing print build; digital-specific changes will not be made there.
+- The new digital PDF build will use the independent copy.
+- The existing EPUB workflow will remain separate. EPUB work is paused, not removed, and can resume later.
+
+The key validation rule is to prove that the untouched copy reproduces the existing print PDF before changing its layout or publication details. This makes it possible to distinguish copying problems from digital-format changes and protects the working print production pipeline.
+
+No digital PDF folder, digital-specific source changes or new PDF workflow are claimed to have been created yet. This section records the agreed plan for the third stage.
 
 ## See also
 
