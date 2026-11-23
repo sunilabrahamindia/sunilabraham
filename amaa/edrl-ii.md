@@ -8,9 +8,9 @@ description: An upcoming posthumous collection of nine essays by A. M. Abraham A
 created: 2026-11-23
 ---
 
-***Essays on Dalits, Religion and Liberation II* (2026)** is an upcoming posthumous collection of nine essays by Indian theologian and scholar [A. M. Abraham Ayrookuzhiel](/amaa/). The volume brings together writings that were not included in the earlier collection, *Essays on Dalits, Religion and Liberation* (2006). Originally published in journals and other publications between 1977 and 1990, the essays explore questions of religion, popular religious consciousness, caste, Dalit identity, theology and liberation.
+***Essays on Dalits, Religion and Liberation II*** (2026) is an upcoming posthumous collection of nine essays by Indian theologian and scholar [A. M. Abraham Ayrookuzhiel](/amaa/). The volume brings together writings that were not included in the earlier collection, *Essays on Dalits, Religion and Liberation* (2006). Originally published in journals and other publications between 1977 and 1990, the essays explore questions of religion, popular religious consciousness, caste, Dalit identity, theology and liberation.
 
-The book is scheduled to be published by The Sunil Abraham Project on Sunday, 29 November 2026, marking the thirtieth death anniversary of Ayrookuzhiel. It includes a foreword by Dr. Y. T. Vinayaraj, Director of the Christian Institute for the Study of Religion and Society (CISRS), and an Editor's Note by Tito Dutta.
+The book is scheduled to be published by The Sunil Abraham Project on Sunday, 29 November 2026, marking the thirtieth death anniversary of Ayrookuzhiel. It includes a foreword by [Dr. Y. T. Vinayaraj](/articles/vinayaraj/), Director of the Christian Institute for the Study of Religion and Society (CISRS), and an Editor's Note by Tito Dutta.
 
 ## Contents
 
