@@ -432,6 +432,26 @@ The print builder and print workflow were not changed. No Cloudflare dashboard, 
 
 The EPUB package, navigation, footnote links and internal anchors have been checked programmatically. The final visual behaviour of the no-spread and page-break settings still needs confirmation in Foliate itself, because reading systems can interpret pagination hints differently. Run 642 is therefore the current corrected review proof, not a final publication-approved edition.
 
+### 23 November 2026 - review hand-off for EPUB preview 642
+
+The corrective work was carried through a series of GitHub Actions builds, from the initial corrective preview at run 631 to the consolidated preview at run 642. The successive builds were used to catch and correct problems in the builder and generated EPUB; they were not eleven separate features or eleven independent rounds of editorial review. Some intermediate builds exposed defects in the correction code itself, which were fixed before the final run.
+
+The final consolidated pass brought together the following work:
+
+- Applied the dedicated EPUB stylesheet and removed the generic Pandoc heading page-break rule.
+- Corrected the front-matter structure, keeping the half-title and full title page distinct while avoiding unnecessary XHTML splitting and a duplicate generated title.
+- Rebuilt the visible Contents and EPUB 3 navigation, including Front Cover, Half Title Page and Full Title Page, and set the start-of-content landmark at the first essay.
+- Added reflowable/no-spread rendition metadata and title-page break hints, without copying paperback recto/verso pagination into the EPUB.
+- Removed unwanted website introductory copy and redundant article-level Contents material from Essays 1 and 6, and repaired internal fragment-link handling.
+- Improved the Publication Information panel, author portrait presentation, Cittar Gnanakkovai attribution and Foreword sign-off.
+- Added and organised Notes headings, retained the Foreword notes, and applied semantic superscript, footnote-reference and backlink markup.
+- Rebuilt the legacy EPUB 2 NCX from the final EPUB 3 navigation so that its labels and destinations agree.
+- Checked the generated package for internal file and fragment links, navigation destinations and ZIP integrity.
+
+Run 642 completed successfully and produced the review artifact `edrl-ii-epub-preview-642`, containing `edrl-ii-preview-642.epub`. This is the file now being handed over for the user's reading and visual review. No further build should be started merely to continue polishing speculatively; the next changes should be based on issues actually found while reviewing this artifact.
+
+The work was confined to the EPUB builder, front matter, EPUB stylesheet and the documentation record. The paperback print builder and print workflow were left untouched. No Cloudflare dashboard or configuration was accessed or changed.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
