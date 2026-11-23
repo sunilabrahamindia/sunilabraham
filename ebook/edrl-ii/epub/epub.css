@@ -16,10 +16,6 @@ body > section {
   break-before: page;
   page-break-before: always;
 }
-body > section:first-child {
-  break-before: auto;
-  page-break-before: auto;
-}
 
 /* Chapter titles are H1; section and subsection hierarchy remains H2-H6. */
 section.chapter-title,
