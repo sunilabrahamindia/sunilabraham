@@ -214,7 +214,7 @@ for item in items:
     ref_count = len(re.findall(r'<sup\s+id=["\']ref-', source_text, re.I))
     note_count = len(re.findall(r'<li\s+id=["\']note-', source_text, re.I))
     out_ref_count = len(re.findall(r'<sup\s+id=["\']ref-', body, re.I))
-    out_note_count = len(re.findall(r'<span\s+id=["\']note-', body, re.I))
+    out_note_count = len(re.findall(r'id=["\']note-', body, re.I))
     if ref_count and out_ref_count < ref_count:
         raise SystemExit(f"Footnote references missing from {item['title']}: source {ref_count}, manuscript {out_ref_count}.")
     if note_count and out_note_count < note_count:
