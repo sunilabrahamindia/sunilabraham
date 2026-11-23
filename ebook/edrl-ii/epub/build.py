@@ -198,6 +198,20 @@ if set(foreword_refs) != set(foreword_definitions):
     raise SystemExit("Foreword footnote references and definitions do not match.")
 
 foreword_text = definition_pattern.sub("", foreword_text).rstrip()
+signature_pattern = re.compile(
+    r"(?m)^\\*\\*Dr\\. Y\\. T\\. Vinayaraj\\*\\*\\s*\\n"
+    r"Director\\s*\\n"
+    r"Christian Institute for the Study of Religion and Society\\s*\\n"
+    r"9 November 2026\\s*$"
+)
+foreword_text, signature_count = signature_pattern.subn(
+    '<div class="signature">\\n<p><strong>Dr. Y. T. Vinayaraj</strong></p>\\n'
+    '<p>Director</p>\\n<p>Christian Institute for the Study of Religion and Society</p>\\n'
+    '<p>9 November 2026</p>\\n</div>',
+    foreword_text,
+)
+if signature_count != 1:
+    raise SystemExit(f"Foreword signature formatting check failed: found {signature_count} signatures.")
 foreword_text = re.sub(
     r"\[\^(\d+)\](?!:)",
     lambda match: (
@@ -236,9 +250,13 @@ try:
 except Exception as exc:
     raise SystemExit(f"Could not retrieve the author's photograph: {exc}")
 
-author_material = """::: {.author-portrait}
+author_material = """<h2 class="reader-page-break visually-hidden" aria-hidden="true">Portrait</h2>
+
+::: {.author-portrait}
 ![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
 :::
+
+<h2 class="reader-page-break visually-hidden" aria-hidden="true">Epigraph</h2>
 
 ::: {.poem .epigraph}
 > So dance snake, dance!  
