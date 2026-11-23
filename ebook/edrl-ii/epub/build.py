@@ -250,12 +250,38 @@ foreword_text += foreword_notes_html
 pandoc_for_front_matter = shutil.which("pandoc")
 if not pandoc_for_front_matter:
     raise SystemExit("Pandoc is required to prepare the Foreword XHTML.")
-foreword_html_result = subprocess.run(
-    [pandoc_for_front_matter, "--from=markdown+fenced_divs+raw_html+smart",
-     "--to=html5", "--wrap=none"],
-    input=foreword_text, text=True, capture_output=True, check=True,
-)
-foreword_html = '<div class="foreword-content">\n' + foreword_html_result.stdout.strip() + '\n</div>'
+# Protect complete block-level constructs, then convert each prose paragraph
+# independently. This prevents Pandoc from flattening paragraph boundaries
+# around raw XHTML footnote anchors in this mixed Markdown/HTML source.
+foreword_blocks_to_restore = {
+    "FOREWORD_SIGNATURE_BLOCK": signature_html,
+    "FOREWORD_ENDNOTES_BLOCK": foreword_notes_html,
+}
+foreword_for_conversion = foreword_text
+poem_match = re.search(r"(?ms)^:::\s*\\{\\.poem\\}.*?^:::\s*$", foreword_for_conversion)
+if poem_match:
+    foreword_blocks_to_restore["FOREWORD_POEM_BLOCK"] = poem_match.group(0)
+    foreword_for_conversion = foreword_for_conversion[:poem_match.start()] + "FOREWORD_POEM_BLOCK" + foreword_for_conversion[poem_match.end():]
+for token, block_html in foreword_blocks_to_restore.items():
+    if token in ("FOREWORD_SIGNATURE_BLOCK", "FOREWORD_ENDNOTES_BLOCK"):
+        foreword_for_conversion = foreword_for_conversion.replace(block_html, token)
+prose_fragments = []
+for block in re.split(r"\\n[ \\t]*\\n", foreword_for_conversion):
+    block = block.strip()
+    if not block:
+        continue
+    if block in foreword_blocks_to_restore:
+        prose_fragments.append(block)
+        continue
+    converted = subprocess.run(
+        [pandoc_for_front_matter, "--from=markdown+fenced_divs+raw_html+smart",
+         "--to=html5", "--wrap=none"],
+        input=block, text=True, capture_output=True, check=True,
+    )
+    prose_fragments.append(converted.stdout.strip())
+foreword_html = '<div class="foreword-content">\\n' + "\\n".join(prose_fragments) + '\\n</div>'
+for token, block_html in foreword_blocks_to_restore.items():
+    foreword_html = foreword_html.replace(token, block_html)
 front_matter = front_matter.replace(foreword_marker, foreword_html)
 
 # Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
@@ -1111,9 +1137,8 @@ with zipfile.ZipFile(epub) as archive:
     foreword_paragraphs = [node for node in foreword_content_node.iter()
                            if node.tag.rsplit("}", 1)[-1] == "p"]
     print(f"Foreword XHTML audit: {len(foreword_paragraphs)} paragraphs, {len(foreword_text_content)} text characters.")
-    print("Foreword XHTML sample: " + ET.tostring(foreword_content_node, encoding="unicode")[:1800])
-    if len(foreword_paragraphs) < 4:
-        raise SystemExit(f"Foreword paragraph check failed: expected at least 4 paragraphs, found {len(foreword_paragraphs)}.")
+    if len(foreword_paragraphs) < 15:
+        raise SystemExit(f"Foreword paragraph check failed: expected at least 15 paragraphs, found {len(foreword_paragraphs)}.")
     foreword_classes = " ".join(node.attrib.get("class", "") for node in foreword_document.iter())
     if "footnotes" in foreword_classes:
         raise SystemExit("Duplicate footnote semantics remain in the Foreword.")
