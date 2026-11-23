@@ -375,10 +375,12 @@ def rebuild_epub_navigation(epub_path):
                 section = parent_map.get(heading)
                 if section is None or "unnumbered" not in section.attrib.get("class", "").split():
                     continue
-                section_parent = parent_map.get(section)
-                if section_parent is not None:
-                    section_parent.remove(section)
-                    break
+                # Remove only Pandoc's redundant title heading. The
+                # surrounding section also contains all authored front matter.
+                section.remove(heading)
+                section.attrib.pop("id", None)
+                section.attrib.pop("class", None)
+                break
 
             documents[path] = root
             if posixpath.basename(path) == "cover.xhtml":
