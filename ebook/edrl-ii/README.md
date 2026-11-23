@@ -41,7 +41,7 @@ Requires Python 3 and Pandoc.
 
 ## Automated build
 
-The GitHub Actions workflow at `.github/workflows/build-edrl-ii.yml` runs on relevant pushes and can also be started manually from the Actions tab. The downloadable artifact contains the generated EPUB preview. Artifacts expire after 30 days, so download and retain a reviewed copy.
+The GitHub Actions workflow at `.github/workflows/build-edrl-ii.yml` runs on relevant pushes and can also be started manually from the Actions tab. The downloadable artifact contains the generated EPUB preview. Artifacts are retained for 30 days, so download and retain a reviewed copy. The automated workflow also runs EPUBCheck against the generated EPUB and fails the build if EPUB conformance errors or warnings are reported.
 
 ## Quality assurance
 
