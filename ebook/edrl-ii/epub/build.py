@@ -1202,3 +1202,5 @@ with zipfile.ZipFile(epub) as archive:
 print(f"EPUB created and package checks passed: {epub} ({epub.stat().st_size:,} bytes).")
 
 print("PREVIEW BUILD COMPLETE. This is a review proof, not a publication-approved edition.")
+
+# EPUB build trigger: verify the current EPUB pipeline after front-matter consolidation.
