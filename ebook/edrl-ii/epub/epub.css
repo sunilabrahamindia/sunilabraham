@@ -1,7 +1,7 @@
 /* EDRL II: accessible, reflowable EPUB 3 typography.
    No fixed page geometry, forced page breaks, or reader colour overrides. */
 html { hanging-punctuation: first last; }
-body { font-family: serif; line-height: 1.55; widows: 2; orphans: 2; text-align: justify; hyphens: manual; }
+body { font-family: serif; line-height: 1.55; widows: 2; orphans: 2; text-align: left; hyphens: manual; }
 p { margin: 0; text-indent: 1.15em; }
 h1,h2,h3,h4,h5,h6,blockquote p,li p,p:first-child,.title-page p,.author-portrait p,.epigraph p { text-indent: 0; }
 h1 { margin: 1.8em 0 0.9em; break-after: avoid; line-height: 1.2; text-align: left; }
@@ -13,7 +13,7 @@ blockquote { margin: 1em 2em; }
 blockquote p { margin: 0 0 0.55em; }
 blockquote p:last-child { margin-bottom: 0; }
 .poem { margin: 1.35em 0; text-align: center; break-inside: avoid; }
-.poem p { margin: 0; text-indent: 0; line-height: 1.45; }
+.poem p { margin: 0; text-indent: 0; line-height: 1.45; text-align: center; }
 .poem p + p { margin-top: 1.1em; }
 img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; max-width: 100%; font-size: 0.95em; }
