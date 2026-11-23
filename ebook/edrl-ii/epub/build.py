@@ -65,7 +65,8 @@ def tidy_markdown(text):
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     text = re.sub(r"<style\b[^>]*>.*?</style\s*>", "", text, flags=re.I | re.S)
     text = re.sub(r'<div\s+class=["\']full-text["\']\s+markdown=["\']1["\']\s*>', "", text, flags=re.I)
-    text = re.sub(r"</div\s*>", "", text, flags=re.I)
+    # Strip presentation-only div wrappers; source HTML contains unbalanced wrappers.
+    text = re.sub(r"<div\\b[^>]*>|</div\\s*>", "", text, flags=re.I)
     # Internal TSAP page links are not useful navigation in a standalone book.
     text = re.sub(r"\[([^\]]+)\]\((?:https?://sunilabraham\.in)?/(?!#)[^)]*\)", r"\1", text)
     text = re.sub(r"\n[ \t]*\n(?:[ \t]*\n)+", "\n\n", text)
@@ -482,7 +483,7 @@ def rebuild_epub_navigation(epub_path):
 subprocess.run([
     pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+smart",
     "--to=epub3", "--output", str(epub), "--metadata-file", str(meta),
-    "--epub-title-page=false", "--epub-cover-image", str(COVER_PATH), "--css", str(css), "--split-level=1",
+    "--epub-title-page=false", "--epub-cover-image", str(COVER_PATH), "--css", str(css),\n    "--resource-path=" + str(OUT), "--split-level=1",
     "--epub-chapter-level=1"
 ], check=True)
 
