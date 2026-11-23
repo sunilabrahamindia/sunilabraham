@@ -32,15 +32,15 @@ The essays address the relationship between religion and society, the aspiration
 
 The volume contains the following nine essays, arranged chronologically according to their original publication details:
 
-1. *The State of Hinduism in 2000 A.D.—Some Emerging Trends* (1977), originally published in *Indian Journal of Theology*, Vol. 26, No. 2, April–June 1977.
-2. *Religion, Spirituality and Aspirations of the People* (1978), originally published in *Religion and Society*, Vol. XXV, No. 1, March 1978.
-3. *The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue* (1979), originally published in *Religion and Society*, Vol. XXVI, No. 1, March 1979, pp. 5–25.
-4. *The Church and the Study of Religion* (1981), originally published in *Religion and Society*, Vol. XXVIII, No. 3, September 1981, pp. 36–41.
-5. *Religions and the Aspirations of the People* (1983), originally published in *Religion and Society*, Vol. XXX, Nos. 3 & 4, September–December 1983, pp. 102–108.
-6. *Religion: A Way of Salvation or an Ideology of Oppression?* (1985), originally published in *Religion and Society*, Vol. XXXII, No. 1, March 1985.
-7. *Dalit Theology: A Movement of Counter-Culture* (1988), published as Paper No. 7, pp. 83–103, in *Towards a Dalit Theology* (1988).
-8. *Dalit Liberation—Some Reflections on Their Ideological Predicament* (1988), originally published in *Religion and Society*, Vol. XXXV, No. 2, June 1988, pp. 47–52.
-9. *The Ideological Nature of the Emerging Dalit Consciousness* (1990), originally published in *Religion and Society*, Vol. XXXVII, No. 3, September 1990, pp. 14–23.
+1. [*The State of Hinduism in 2000 A.D.—Some Emerging Trends*](/amaa/state-of-hinduism-in-2000-ad/) (1977), originally published in *Indian Journal of Theology*, Vol. 26, No. 2, April–June 1977.
+2. [*Religion, Spirituality and Aspirations of the People*](/amaa/religion-spirituality-and-aspirations-of-the-people/) (1978), originally published in *Religion and Society*, Vol. XXV, No. 1, March 1978.
+3. [*The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue*](/amaa/living-hindu-popular-religious-consciousness/) (1979), originally published in *Religion and Society*, Vol. XXVI, No. 1, March 1979, pp. 5–25.
+4. [*The Church and the Study of Religion*](/amaa/the-church-and-the-study-of-religion/) (1981), originally published in *Religion and Society*, Vol. XXVIII, No. 3, September 1981, pp. 36–41.
+5. [*Religions and the Aspirations of the People*](/amaa/religions-and-the-aspirations-of-the-people/) (1983), originally published in *Religion and Society*, Vol. XXX, Nos. 3 & 4, September–December 1983, pp. 102–108.
+6. [*Religion: A Way of Salvation or an Ideology of Oppression?*](/amaa/religion-way-salvation-ideology-oppression/) (1985), originally published in *Religion and Society*, Vol. XXXII, No. 1, March 1985.
+7. [*Dalit Theology: A Movement of Counter-Culture*](/amaa/dalit-theology-movement-counter-culture/) (1988), published as Paper No. 7, pp. 83–103, in *Towards a Dalit Theology* (1988).
+8. [*Dalit Liberation—Some Reflections on Their Ideological Predicament*](/amaa/dalit-liberation-some-reflections-on-their-ideological-predicament/) (1988), originally published in *Religion and Society*, Vol. XXXV, No. 2, June 1988, pp. 47–52.
+9. [*The Ideological Nature of the Emerging Dalit Consciousness*](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/) (1990), originally published in *Religion and Society*, Vol. XXXVII, No. 3, September 1990, pp. 14–23.
 
 ## Publication History
 
