@@ -648,6 +648,28 @@ The code corrections already recorded in the 23 November entry remain the implem
 
 No additional source or build change was made as part of this standards discussion. No font family or font-size change was authorised. The paperback print builder, print workflow and Cloudflare configuration remain untouched. Run 659's successful completion is not, by itself, a claim that every visual and accessibility check has passed.
 
+
+### 23 November 2026 - acknowledgement consolidation and EPUB build verification
+
+The Editor's Note and Acknowledgement were reorganised to match the intended book sequence and the existing print source, while keeping the EPUB implementation independent of the print production files.
+
+- Consolidated the Editor's Note and Acknowledgement in `ebook/edrl-ii/epub/content/editor-note.md`.
+- Kept **Acknowledgement** as a separate second-level section (`## Acknowledgement`), following the Editor's Note, rather than treating it as a subsection of the Editor's Note.
+- Placed the editor's signature at the end of the Acknowledgement, after its text.
+- Removed the separate acknowledgement insertion marker from `front-matter.md`. The builder now inserts the combined source at the Editor's Note marker.
+- Removed the builder logic that separately loaded `acknowledgement.md`, and deleted that now-redundant file.
+- Updated this production record to reflect the consolidated source arrangement.
+
+A harmless comment-only change was then made to `ebook/edrl-ii/epub/build.py` to trigger the existing EPUB GitHub Actions workflow. It did not change the builder's behaviour.
+
+GitHub Actions run **729**, **Build EDRL II EPUB preview**, completed successfully. This confirms that the EPUB build and validation workflow ran successfully and produced its numbered preview artifact. The artifact has not yet been downloaded or visually reviewed; no claim is being made here about the final appearance of the generated EPUB.
+
+All changes in this step were confined to the EPUB sources, EPUB builder, and this documentation record. The paperback print builder, print stylesheet and print workflow were not changed.
+
+### Next step - digital PDF
+
+The next work session will begin the digital PDF production stage. This will be treated as a separate output with its own requirements and checks. No digital PDF changes or successful digital PDF build are claimed yet.
+
 ## See also
 
 - [E-book Export: A. M. A. Ayrookuzhiel](/amaa/30-ebook-export/) - first-stage export plan and production history.
