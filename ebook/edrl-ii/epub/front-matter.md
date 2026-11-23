@@ -47,3 +47,5 @@
 <!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->
 
 ## Contents {#contents}
+
+<p class="visually-hidden">Book contents</p>
