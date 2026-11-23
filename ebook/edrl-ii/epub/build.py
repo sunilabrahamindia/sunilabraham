@@ -71,7 +71,7 @@ def tidy_markdown(text):
         r'<div\b(?=[^>]*\bclass=["\']poem["\'])(?=[^>]*\bmarkdown=["\']1["\'])[^>]*>(.*?)</div\s*>',
         flags=re.I | re.S,
     )
-    text, poem_count = poem_pattern.subn(
+    text, _poem_count = poem_pattern.subn(
         lambda match: "\n::: {.poem}\n" + match.group(1).strip() + "\n:::\n",
         text,
     )
@@ -148,7 +148,7 @@ def clean_source(path):
         main, notes_section = remove_section(main, r"^#{1,6}\s+Notes\b")
 
     source_poem_count = len(re.findall(
-        r'<div\b(?=[^>]*\bclass=["\\']poem["\\'])(?=[^>]*\bmarkdown=["\\']1["\\'])[^>]*>',
+        r'<div\b(?=[^>]*\bclass=["\']poem["\\'])(?=[^>]*\bmarkdown=["\']1["\\'])[^>]*>',
         "\n".join(main),
         flags=re.I,
     ))
@@ -159,7 +159,7 @@ def clean_source(path):
             f"Poem preservation check failed for {path.name}: "
             f"source {source_poem_count}, manuscript {output_poem_count}."
         )
-    notes = tidy_markdown("\\n".join(notes_section))
+    notes = tidy_markdown("\n".join(notes_section))
     if notes:
         body += "\n\n" + notes
     return body
