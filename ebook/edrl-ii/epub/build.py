@@ -71,8 +71,8 @@ def tidy_markdown(text):
     # cannot produce invalid XHTML when Pandoc splits the book into chapters.
     text = re.sub(r"</?(?:ol|ul)\b[^>]*>", "", text, flags=re.I)
     text = re.sub(
-        r'<li\b[^>]*\bid=["\']note-(\d+)["\'][^>]*>',
-        lambda match: f'\n{match.group(1)}. <span id="note-{match.group(1)}"></span>',
+        r'<li\b[^>]*\bid=["\']note-([^"\']+)["\'][^>]*>',
+        lambda match: f'\n1. <span id="note-{match.group(1)}"></span>',
         text,
         flags=re.I,
     )
