@@ -67,15 +67,17 @@ def tidy_markdown(text):
     text = re.sub(r'<div\s+class=["\']full-text["\']\s+markdown=["\']1["\']\s*>', "", text, flags=re.I)
     # Strip presentation-only div wrappers; source HTML contains unbalanced wrappers.
     text = re.sub(r"<div\b[^>]*>|</div\s*>", "", text, flags=re.I)
-    # Convert raw HTML footnote lists to Markdown to avoid malformed EPUB list XHTML.
-    text = re.sub(r"<ol\b[^>]*>", "", text, flags=re.I)
+    # Convert raw HTML lists to Markdown so malformed source list wrappers
+    # cannot produce invalid XHTML when Pandoc splits the book into chapters.
+    text = re.sub(r"</?(?:ol|ul)\b[^>]*>", "", text, flags=re.I)
     text = re.sub(
         r'<li\b[^>]*\bid=["\']note-(\d+)["\'][^>]*>',
         lambda match: f'\n{match.group(1)}. <span id="note-{match.group(1)}"></span>',
         text,
         flags=re.I,
     )
-    text = re.sub(r"</li\s*>|</ol\s*>", "\n", text, flags=re.I)
+    text = re.sub(r"<li\b[^>]*>", "\n- ", text, flags=re.I)
+    text = re.sub(r"</li\s*>", "\n", text, flags=re.I)
     # Internal TSAP page links are not useful navigation in a standalone book.
     text = re.sub(r"\[([^\]]+)\]\((?:https?://sunilabraham\.in)?/(?!#)[^)]*\)", r"\1", text)
     text = re.sub(r"\n[ \t]*\n(?:[ \t]*\n)+", "\n\n", text)
