@@ -1,0 +1,85 @@
+---
+layout: default
+title: Essays on Dalits, Religion and Liberation II (2026)
+permalink: /amaa/edrl-ii/
+categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Essays on Dalits, Religion and Liberation", "Books"]
+description: An upcoming posthumous collection of nine essays by A. M. Abraham Ayrookuzhiel on religion, Dalit experience, theology and liberation, scheduled for publication on 29 November 2026.
+created: 2026-11-23
+---
+
+***Essays on Dalits, Religion and Liberation II* (2026)** is an upcoming posthumous collection of nine essays by Indian theologian and scholar [A. M. Abraham Ayrookuzhiel](/amaa/). The volume brings together writings that were not included in the earlier collection, *Essays on Dalits, Religion and Liberation* (2006). Originally published in journals and other publications between 1977 and 1990, the essays explore questions of religion, popular religious consciousness, caste, Dalit identity, theology and liberation.
+
+The book is scheduled to be published by The Sunil Abraham Project on Sunday, 29 November 2026, marking the thirtieth death anniversary of Ayrookuzhiel. It includes a foreword by Dr. Y. T. Vinayaraj, Director of the Christian Institute for the Study of Religion and Society (CISRS), and an Editor's Note by Tito Dutta.
+
+## Contents
+
+1. [Summary](#summary)
+2. [Contents of the Volume](#contents-of-the-volume)
+3. [Publication History](#publication-history)
+4. [Production and Typesetting](#production-and-typesetting)
+5. [Publication Details](#publication-details)
+6. [References](#references)
+7. [External Links](#external-links)
+
+## Summary
+
+The volume continues the work of collecting and preserving the writings of A. M. Abraham Ayrookuzhiel. It brings together nine essays that appeared across different publications over several decades, making them available in a single collection.
+
+The essays address the relationship between religion and society, the aspirations and religious consciousness of ordinary people, the study of religion, and the ideological questions surrounding Dalit identity and liberation. Together, they reflect Ayrookuzhiel's sustained engagement with the religious experiences of marginalised communities and the search for an authentic theology and ideology of Dalit liberation.
+
+## Contents of the Volume
+
+The volume contains the following nine essays, arranged chronologically according to their original publication details:
+
+1. *The State of Hinduism in 2000 A.D.—Some Emerging Trends* (1977), originally published in *Indian Journal of Theology*, Vol. 26, No. 2, April–June 1977.
+2. *Religion, Spirituality and Aspirations of the People* (1978), originally published in *Religion and Society*, Vol. XXV, No. 1, March 1978.
+3. *The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue* (1979), originally published in *Religion and Society*, Vol. XXVI, No. 1, March 1979, pp. 5–25.
+4. *The Church and the Study of Religion* (1981), originally published in *Religion and Society*, Vol. XXVIII, No. 3, September 1981, pp. 36–41.
+5. *Religions and the Aspirations of the People* (1983), originally published in *Religion and Society*, Vol. XXX, Nos. 3 & 4, September–December 1983, pp. 102–108.
+6. *Religion: A Way of Salvation or an Ideology of Oppression?* (1985), originally published in *Religion and Society*, Vol. XXXII, No. 1, March 1985.
+7. *Dalit Theology: A Movement of Counter-Culture* (1988), published as Paper No. 7, pp. 83–103, in *Towards a Dalit Theology* (1988).
+8. *Dalit Liberation—Some Reflections on Their Ideological Predicament* (1988), originally published in *Religion and Society*, Vol. XXXV, No. 2, June 1988, pp. 47–52.
+9. *The Ideological Nature of the Emerging Dalit Consciousness* (1990), originally published in *Religion and Society*, Vol. XXXVII, No. 3, September 1990, pp. 14–23.
+
+## Publication History
+
+The volume is a continuation of *Essays on Dalits, Religion and Liberation*, published in 2006 to mark the tenth anniversary of Ayrookuzhiel's death. The earlier collection was published by the Asian Trading Corporation, Bangalore, for CISRS, with a foreword by Dr. Godwin Shiri and an introduction by Dr. K. C. Abraham.
+
+The present collection brings together nine essays that were not included in the 2006 volume. Most first appeared in *Religion and Society*, the journal of CISRS. Another was published in the *Indian Journal of Theology*, while "Dalit Theology: A Movement of Counter-Culture" appeared in *Towards a Dalit Theology* in 1988.
+
+The book is scheduled for publication on Sunday, 29 November 2026, the thirtieth death anniversary of A. M. A. Ayrookuzhiel, who died on 29 November 1996. The foreword is written by Dr. Y. T. Vinayaraj, Director of CISRS. The volume also includes an Editor's Note by Tito Dutta.
+
+## Production and Typesetting
+
+Typesetting and preparation of the book's print-production files were carried out using Python, Pandoc and Typst. Source files and production code are managed on GitHub, with automated builds run through GitHub Actions.
+
+The paperback is designed in A5 format. The production workflow maintains the book's source material and typesetting code as version-controlled files, allowing the print edition to be built through an automated process.
+
+## Publication Details
+
+| Particular | Details |
+|---|---|
+| Title | *Essays on Dalits, Religion and Liberation II* |
+| Author | A. M. Abraham Ayrookuzhiel |
+| Foreword | Dr. Y. T. Vinayaraj |
+| Editor | Tito Dutta |
+| Publisher | The Sunil Abraham Project |
+| Language | English |
+| Publication date | Sunday, 29 November 2026 |
+| Paperback ISBN-13 | 978-93-345-8524-7 |
+| E-book ISBN-13 | 978-93-345-1180-2 |
+| Printed price | ₹120 (Rupees One Hundred and Twenty Only) |
+
+## References
+
+- A. M. Abraham Ayrookuzhiel, *Essays on Dalits, Religion and Liberation II* (The Sunil Abraham Project, 2026).
+- A. M. Abraham Ayrookuzhiel, *Essays on Dalits, Religion and Liberation* (Bangalore: Asian Trading Corporation, 2006).
+- *Religion and Society*, selected issues, 1978–1990.
+- *Indian Journal of Theology*, Vol. 26, No. 2, April–June 1977.
+- *Towards a Dalit Theology* (1988).
+
+## External Links
+
+- [*Essays on Dalits, Religion and Liberation* (2006)](/amaa/edrl/)
+
+{% include navbox-amaa.html %}
