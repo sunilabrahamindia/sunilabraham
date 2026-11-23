@@ -59,6 +59,13 @@ jobs:
       - name: Build and validate EPUB
         run: python3 ebook/edrl-ii/epub/build.py
 
+      - name: Save Pandoc cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/pandoc
+          key: pandoc-3.7.0.2-ubuntu
+
       - name: Upload e-book preview files
         uses: actions/upload-artifact@v4
         with:
