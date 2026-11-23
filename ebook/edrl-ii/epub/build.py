@@ -94,12 +94,12 @@ def clean_source(path):
     # Remove the website introduction and generated article Contents list.
     # The first heading after that list is the beginning of the essay itself.
     contents_heading = re.search(
-        r'(?im)^\\s*(?:<h[1-6]\\b[^>]*>\\s*Contents\\s*</h[1-6]>|#{1,6}\\s+Contents\\b[^\\n]*)\\s*',
+        r'(?im)^\s*(?:<h[1-6]\b[^>]*>\s*Contents\s*</h[1-6]>|#{1,6}\s+Contents\b[^\n]*)\s*',
         text,
     )
     if contents_heading:
         tail = text[contents_heading.end():]
-        next_heading = re.search(r'(?im)^\\s*(?:<h[1-6]\\b|#{1,6}\\s+)', tail)
+        next_heading = re.search(r'(?im)^\s*(?:<h[1-6]\b|#{1,6}\s+)', tail)
         text = tail[next_heading.start():] if next_heading else ""
 
     lines = text.splitlines()
