@@ -171,6 +171,10 @@ if not FRONT_MATTER.is_file():
     raise SystemExit(f"Missing front-matter source: {FRONT_MATTER}")
 
 front_matter = FRONT_MATTER.read_text(encoding="utf-8").strip()
+# Promote front-matter page headings to H1 so Pandoc creates independent
+# XHTML spine documents for the title, publication information, portrait,
+# epigraph, Foreword, editorial matter and Contents. Essays already use H1.
+front_matter = re.sub(r"(?m)^##(?!#)\s+", "# ", front_matter)
 if not FOREWORD_SOURCE.is_file():
     raise SystemExit(f"Missing foreword source: {FOREWORD_SOURCE}")
 foreword_text = FOREWORD_SOURCE.read_text(encoding="utf-8").strip()
@@ -240,7 +244,22 @@ foreword_notes_html = (
     + '\n</ol>\n</section>'
 )
 foreword_text += foreword_notes_html
-front_matter = front_matter.replace(foreword_marker, foreword_text)
+# Convert the Foreword independently to HTML before inserting it. This
+# guarantees real paragraph elements in the EPUB instead of loose text nodes
+# inside Pandoc section wrappers (which ReadEra was dropping).
+pandoc_for_front_matter = shutil.which("pandoc")
+if not pandoc_for_front_matter:
+    raise SystemExit("Pandoc is required to prepare the Foreword XHTML.")
+foreword_html_result = subprocess.run(
+    [pandoc_for_front_matter, "--from=markdown+fenced_divs+raw_html+smart",
+     "--to=html5", "--wrap=none"],
+    input=foreword_text, text=True, capture_output=True, check=True,
+)
+foreword_body_match = re.search(r"<body[^>]*>(.*?)</body>", foreword_html_result.stdout, flags=re.S | re.I)
+if not foreword_body_match:
+    raise SystemExit("Foreword HTML conversion failed: body element was not produced.")
+foreword_html = '<div class="foreword-content">\n' + foreword_body_match.group(1).strip() + '\n</div>'
+front_matter = front_matter.replace(foreword_marker, foreword_html)
 
 # Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
 # in the print source, but present them as responsive EPUB content.
@@ -254,13 +273,13 @@ try:
 except Exception as exc:
     raise SystemExit(f"Could not retrieve the author's photograph: {exc}")
 
-author_material = """<h2 class="reader-page-break" aria-hidden="true">Portrait</h2>
+author_material = """# Portrait {#author-portrait-page .reader-page-break}
 
 ::: {.author-portrait}
 ![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
 :::
 
-<h2 class="reader-page-break" aria-hidden="true">Epigraph</h2>
+# Epigraph {#epigraph-page .reader-page-break}
 
 ::: {.poem .epigraph}
 > So dance snake, dance!  
@@ -432,7 +451,13 @@ def rebuild_epub_navigation(epub_path):
             parent_map = {child: parent for parent in root.iter() for child in parent}
             for footnotes in (element for element in list(root.iter())
                               if local_name(element.tag) == "section"
-                              and "footnotes" in element.attrib.get("class", "").split()):
+                              and ("footnotes" in element.attrib.get("class", "").split()
+                                   or "endnotes" in element.attrib.get("class", "").split())):
+                footnotes.set("class", "endnotes")
+                footnotes.attrib.pop("role", None)
+                for note_item in footnotes.iter():
+                    if local_name(note_item.tag) == "li":
+                        note_item.attrib.pop("role", None)
                 # Pandoc can leave an empty footnotes section when an essay has
                 # a Notes heading but no note bodies. Do not publish or navigate
                 # to an orphan Notes heading in that case.
@@ -467,6 +492,11 @@ def rebuild_epub_navigation(epub_path):
                 if href.startswith("#note-") or href.startswith("#ref-"):
                     link.attrib.pop(qname(epub_ns, "type"), None)
                     link.attrib.pop("role", None)
+                    link.attrib.pop("class", None)
+                    parent = parent_map.get(link)
+                    if parent is not None and local_name(parent.tag) == "sup":
+                        parent.attrib.pop(qname(epub_ns, "type"), None)
+                        parent.attrib.pop("role", None)
             # Pandoc emits linked footnote markers without a <sup> wrapper.
             for link in list(root.iter()):
                 if local_name(link.tag) != "a" or "footnote-ref" not in link.attrib.get("class", "").split():
