@@ -387,7 +387,8 @@ def rebuild_epub_navigation(epub_path):
                 if local_name(paragraph.tag) != "p":
                     continue
                 paragraph_text = " ".join("".join(paragraph.itertext()).split())
-                if "Y.T. Vinayaraj" in paragraph_text:
+                normalised_signature = re.sub(r"\\s+", "", paragraph_text).casefold()
+                if "y.t.vinayaraj" in normalised_signature:
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " signature").strip())
                 if "Cittar Gnanakkovai" in paragraph_text or "Pambatti Cittar, verse 123" in paragraph_text:
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " epigraph-attribution").strip())
@@ -441,7 +442,9 @@ def rebuild_epub_navigation(epub_path):
                             "title-page": "Full Title Page",
                             "cover-heading": "Front Cover",
                         }.get(heading_id, title)
-                        headings.append((int(tag[1]), toc_title, path, heading_id))
+                        front_matter_ids = {"cover-heading", "half-title", "title-page", "publication-information", "foreword", "editors-note", "acknowledgement", "about-the-author"}
+                        nav_level = 1 if heading_id in front_matter_ids else int(tag[1])
+                        headings.append((nav_level, toc_title, path, heading_id))
 
         if not headings:
             raise SystemExit("EPUB navigation check failed: no identified book headings were found.")
