@@ -67,6 +67,15 @@ def tidy_markdown(text):
     text = re.sub(r'<div\s+class=["\']full-text["\']\s+markdown=["\']1["\']\s*>', "", text, flags=re.I)
     # Strip presentation-only div wrappers; source HTML contains unbalanced wrappers.
     text = re.sub(r"<div\b[^>]*>|</div\s*>", "", text, flags=re.I)
+    # Convert raw HTML footnote lists to Markdown to avoid malformed EPUB list XHTML.
+    text = re.sub(r"<ol\b[^>]*>", "", text, flags=re.I)
+    text = re.sub(
+        r'<li\b[^>]*\bid=["\']note-(\d+)["\'][^>]*>',
+        lambda match: f'\n{match.group(1)}. <span id="note-{match.group(1)}"></span>',
+        text,
+        flags=re.I,
+    )
+    text = re.sub(r"</li\s*>|</ol\s*>", "\n", text, flags=re.I)
     # Internal TSAP page links are not useful navigation in a standalone book.
     text = re.sub(r"\[([^\]]+)\]\((?:https?://sunilabraham\.in)?/(?!#)[^)]*\)", r"\1", text)
     text = re.sub(r"\n[ \t]*\n(?:[ \t]*\n)+", "\n\n", text)
@@ -205,7 +214,7 @@ for item in items:
     ref_count = len(re.findall(r'<sup\s+id=["\']ref-', source_text, re.I))
     note_count = len(re.findall(r'<li\s+id=["\']note-', source_text, re.I))
     out_ref_count = len(re.findall(r'<sup\s+id=["\']ref-', body, re.I))
-    out_note_count = len(re.findall(r'<li\s+id=["\']note-', body, re.I))
+    out_note_count = len(re.findall(r'<span\s+id=["\']note-', body, re.I))
     if ref_count and out_ref_count < ref_count:
         raise SystemExit(f"Footnote references missing from {item['title']}: source {ref_count}, manuscript {out_ref_count}.")
     if note_count and out_note_count < note_count:
