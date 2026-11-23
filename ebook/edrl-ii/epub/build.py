@@ -260,7 +260,12 @@ foreword_blocks_to_restore = {
 foreword_for_conversion = foreword_text
 poem_match = re.search(r"(?ms)^:::\s*\{\.poem\}.*?^:::\s*$", foreword_for_conversion)
 if poem_match:
-    foreword_blocks_to_restore["FOREWORD_POEM_BLOCK"] = poem_match.group(0)
+    poem_html_result = subprocess.run(
+        [pandoc_for_front_matter, "--from=markdown+fenced_divs+raw_html+smart",
+         "--to=html5", "--wrap=none"],
+        input=poem_match.group(0), text=True, capture_output=True, check=True,
+    )
+    foreword_blocks_to_restore["FOREWORD_POEM_BLOCK"] = poem_html_result.stdout.strip()
     foreword_for_conversion = foreword_for_conversion[:poem_match.start()] + "FOREWORD_POEM_BLOCK" + foreword_for_conversion[poem_match.end():]
 for token, block_html in foreword_blocks_to_restore.items():
     if token in ("FOREWORD_SIGNATURE_BLOCK", "FOREWORD_ENDNOTES_BLOCK"):
