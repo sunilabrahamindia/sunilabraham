@@ -214,13 +214,14 @@ expected_signature = [
 if [foreword_lines[i].strip() for i in signature_indices[-4:]] != expected_signature:
     raise SystemExit("Foreword signature formatting check failed: source signature differs from expected text.")
 signature_html = (
-    '<div class="signature">\\n'
-    '<p><strong>Dr. Y. T. Vinayaraj</strong></p>\\n'
-    '<p>Director</p>\\n'
-    '<p>Christian Institute for the Study of Religion and Society</p>\\n'
-    '<p>9 November 2026</p>\\n</div>'
+    '<div class="signature">'
+    '<p><strong>Dr. Y. T. Vinayaraj</strong></p>'
+    '<p>Director</p>'
+    '<p>Christian Institute for the Study of Religion and Society</p>'
+    '<p>9 November 2026</p>'
+    '</div>'
 )
-foreword_text = "\\n".join(foreword_lines[:signature_indices[-4]] + [signature_html])
+foreword_text = "\n".join(foreword_lines[:signature_indices[-4]] + [signature_html])
 foreword_text = re.sub(
     r"\[\^(\d+)\](?!:)",
     lambda match: (
@@ -232,11 +233,11 @@ foreword_text = re.sub(
 def foreword_note_html(note_id, note_text):
     note_text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", note_text)
     return (
-        f'<li id="note-{note_id}" role="doc-endnote">{note_text} '
-        f'<a href="#ref-{note_id}" class="footnote-back" aria-label="Back to note reference">↩</a></li>'
+        f'<li id="note-{note_id}">{note_text} '
+        f'<a href="#ref-{note_id}" aria-label="Back to note reference">↩</a></li>'
     )
 foreword_notes_html = (
-    '\n\n<section class="footnotes" role="doc-endnotes">\n'
+    '\n\n<section class="endnotes">\n'
     '<h3 id="notes">Notes</h3>\n<ol>\n'
     + "\n".join(
         foreword_note_html(note_id, foreword_definitions[note_id])
