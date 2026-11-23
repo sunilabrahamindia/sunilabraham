@@ -437,13 +437,29 @@ def rebuild_epub_navigation(epub_path):
                 index = list(parent).index(link)
                 parent.remove(link)
                 parent.insert(index, superscript)
-            # Align the foreword sign-off and epigraph attribution to the right.
+            # Align the Foreword sign-off only. Other front-matter paragraphs
+            # may mention Dr. Vinayaraj (for example, in the Acknowledgement)
+            # and must not be mistaken for the Foreword signature.
+            parent_map = {child: parent for parent in root.iter() for child in parent}
+            foreword_section = next(
+                (node for node in root.iter()
+                 if local_name(node.tag) == "section"
+                 and node.attrib.get("id") == "foreword"),
+                None,
+            )
             for paragraph in root.iter():
                 if local_name(paragraph.tag) != "p":
                     continue
                 paragraph_text = " ".join("".join(paragraph.itertext()).split())
                 normalised_signature = re.sub(r"\s+", "", paragraph_text).casefold()
-                if "y.t.vinayaraj" in normalised_signature:
+                current = paragraph
+                inside_foreword = False
+                while current in parent_map:
+                    current = parent_map[current]
+                    if current is foreword_section:
+                        inside_foreword = True
+                        break
+                if inside_foreword and "y.t.vinayaraj" in normalised_signature:
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " signature").strip())
                 if "Cittar Gnanakkovai" in paragraph_text or "Pambatti Cittar, verse 123" in paragraph_text:
                     paragraph.set("class", (paragraph.attrib.get("class", "") + " epigraph-attribution").strip())
