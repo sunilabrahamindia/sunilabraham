@@ -533,7 +533,7 @@ def rebuild_epub_navigation(epub_path):
 
 subprocess.run([
     pandoc, str(manuscript_path), "--from=markdown+fenced_divs+raw_html+smart",
-    "--to=epub3", "--output", str(epub), "--metadata-file", str(meta),
+    "--to=epub3", "--output", str(epub), "--metadata-file", str(meta), "--epub-title-page=false",
     "--resource-path=" + str(OUT), "--split-level=1", "--epub-cover-image=" + str(COVER_PATH),
 ], check=True)
 
