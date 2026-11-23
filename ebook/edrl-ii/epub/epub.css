@@ -30,10 +30,11 @@ h1 {
   page-break-after: avoid;
 }
 h2 {
-  margin: 0.7em 0 0.4em;
-  line-height: 1.18;
-  break-before: page;
-  page-break-before: always;
+  margin: 0.9em 0 0.4em;
+  line-height: 1.2;
+  /* H2 is used for ordinary essay sections. Never force a new reader page. */
+  break-before: auto;
+  page-break-before: auto;
   break-after: avoid;
   page-break-after: avoid;
 }
@@ -123,8 +124,24 @@ h1.book-title {
 .foreword-content .poem p { margin: 0; line-height: 1.16; text-indent: 0; }
 .foreword-content .poem .poem-line { display: block; margin: 0; padding: 0; line-height: 1.16; text-indent: 0; }
 .signature {
-  margin: 0.55em 0 0 !important;
-  text-align: right;
+  display: block;
+  width: 100%;
+  margin: 0.75em 0 0 !important;
+  padding: 0;
+  text-align: right !important;
+}
+.signature > p,
+.signature .signature-name,
+.signature .signature-role,
+.signature .signature-institution,
+.signature .signature-date {
+  display: block;
+  width: 100%;
+  margin: 0.12em 0 !important;
+  padding: 0 !important;
+  line-height: 1.18 !important;
+  text-indent: 0 !important;
+  text-align: right !important;
 }
 .signature p {
   margin: 0.08em 0 !important;
@@ -154,11 +171,25 @@ h1.book-title {
   line-height: 1.18;
 }
 #contents ol { margin-top: 0.12em; margin-bottom: 0.28em; }
-#contents li { margin: 0.12em 0; padding: 0; line-height: 1.18; }
+#contents li { margin: 0.12em 0; padding: 0; line-height: 1.18; text-align: left; }
+#contents li > p { margin: 0; padding: 0; text-indent: 0; }
+#contents li > ol { margin-top: 0.08em; margin-bottom: 0.12em; }
+#contents a { text-align: left; }
 #contents li > ol { padding-left: 1.35em; }
 #contents a { text-decoration: underline; text-underline-offset: 0.08em; }
 
-.endnotes { margin-top: 1em; }
+.endnotes {
+  display: block;
+  margin: 1em 0 0;
+  padding: 0;
+  text-align: left !important;
+}
+.endnotes h1, .endnotes h2, .endnotes h3,
+.endnotes ol, .endnotes ul, .endnotes li, .endnotes p {
+  text-align: left !important;
+}
+.endnotes li { text-indent: 0; }
+.endnotes li p { margin: 0.12em 0; text-indent: 0; }
 .endnotes > h2, .endnotes > h3 {
   margin: 0.7em 0 0.35em;
   font-size: 1.12em;
