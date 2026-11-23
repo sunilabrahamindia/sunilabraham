@@ -426,19 +426,39 @@ def rebuild_epub_navigation(epub_path):
         # Rebuild the visible Contents page, including H1, H2 and H3 entries.
         contents_path = None
         for path, root in documents.items():
-            contents_heading = next(
-                (element for element in root.iter()
-                 if local_name(element.tag) in ("h1", "h2", "h3")
-                 and element.attrib.get("id") == "contents"),
+            contents_node = next(
+                (element for element in root.iter() if element.attrib.get("id") == "contents"),
                 None,
             )
-            if contents_heading is None:
+            if contents_node is None:
+                continue
+            parent_map = {child: parent for parent in root.iter() for child in parent}
+            if local_name(contents_node.tag) in ("h1", "h2", "h3"):
+                contents_heading = contents_node
+                section = parent_map.get(contents_heading)
+            else:
+                section = contents_node
+                contents_heading = next(
+                    (element for element in section.iter()
+                     if local_name(element.tag) in ("h1", "h2", "h3")),
+                    None,
+                )
+            if section is None:
                 continue
             contents_path = path
-            parent_map = {child: parent for parent in root.iter() for child in parent}
-            section = parent_map.get(contents_heading)
-            if section is None:
-                break
+            old_list = next((element for element in section if local_name(element.tag) == "ol"), None)
+            new_visible_list = make_contents_list(path)
+            section.set("role", "doc-toc")
+            if old_list is not None:
+                index = list(section).index(old_list)
+                section.remove(old_list)
+                section.insert(index, new_visible_list)
+            elif contents_heading is not None:
+                index = list(section).index(contents_heading) + 1
+                section.insert(index, new_visible_list)
+            else:
+                section.append(new_visible_list)
+            break
             old_list = next((element for element in section if local_name(element.tag) == "ol"), None)
             new_visible_list = make_contents_list(path)
             section.set("role", "doc-toc")
