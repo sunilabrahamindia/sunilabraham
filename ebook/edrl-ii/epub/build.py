@@ -198,14 +198,15 @@ if set(foreword_refs) != set(foreword_definitions):
     raise SystemExit("Foreword footnote references and definitions do not match.")
 
 foreword_text = definition_pattern.sub("", foreword_text).rstrip()
-signature_lines = [line.strip() for line in foreword_text.splitlines() if line.strip()]
+foreword_lines = foreword_text.splitlines()
+signature_indices = [i for i, line in enumerate(foreword_lines) if line.strip()]
 expected_signature = [
     "**Dr. Y. T. Vinayaraj**",
     "Director",
     "Christian Institute for the Study of Religion and Society",
     "9 November 2026",
 ]
-if signature_lines[-4:] != expected_signature:
+if [foreword_lines[i].strip() for i in signature_indices[-4:]] != expected_signature:
     raise SystemExit("Foreword signature formatting check failed: source signature differs from expected text.")
 signature_html = (
     '<div class="signature">\\n'
@@ -214,7 +215,7 @@ signature_html = (
     '<p>Christian Institute for the Study of Religion and Society</p>\\n'
     '<p>9 November 2026</p>\\n</div>'
 )
-foreword_text = "\\n".join(signature_lines[:-4] + [signature_html])
+foreword_text = "\\n".join(foreword_lines[:signature_indices[-4]] + [signature_html])
 foreword_text = re.sub(
     r"\[\^(\d+)\](?!:)",
     lambda match: (
