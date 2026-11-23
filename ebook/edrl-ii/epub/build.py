@@ -392,10 +392,6 @@ front_matter = front_matter.replace(
     insert_epub_section("content/editor-note.md", "<!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->")
 )
 front_matter = front_matter.replace(
-    "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->",
-    insert_epub_section("content/acknowledgement.md", "<!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->")
-)
-front_matter = front_matter.replace(
     "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->",
     insert_epub_section("content/about-the-author.md", "<!-- AUTHOR_BIOGRAPHY_SOURCE_INSERTION_POINT -->")
 )
