@@ -15,26 +15,26 @@ This directory contains a direct-to-main production workflow for the EDRL II edi
 ## Files
 
 - `manifest.yml`: ordered essay selection, source paths and original publication details.
-- `front-matter.md`: cover insertion, half-title, full title page, publication details, foreword, Editor's Note and linked contents.
+- `epub/front-matter.md`: cover insertion, half-title, full title page, publication details, foreword, Editor's Note and linked contents.
 - `foreword.md`: the received foreword text, shared by the e-book and paperback print builders.
-- `metadata.yml`: EPUB/PDF bibliographic metadata.
-- `epub.css`: reflowable EPUB styling and front-matter composition rules.
-- `build.py`: extraction, manuscript assembly, note-integrity checks and export validation.
-- `build.sh`: local launcher.
-- `output/`: generated manuscript and preview files; build products are not committed by default.
+- `epub/metadata.yml`: EPUB/PDF bibliographic metadata.
+- `epub/epub.css`: reflowable EPUB styling and front-matter composition rules.
+- `epub/build.py`: extraction, manuscript assembly, note-integrity checks and export validation.
+- `epub/build.sh`: local launcher.
+- `epub/output/`: generated manuscript and preview files; build products are not committed by default.
 
 ## Build locally
 
 From the repository root:
 
 ```bash
-python3 ebook/edrl-ii/build.py
+python3 ebook/edrl-ii/epub/build.py
 ```
 
 Or:
 
 ```bash
-bash ebook/edrl-ii/build.sh
+bash ebook/edrl-ii/epub/build.sh
 ```
 
 Requires Python 3, Pandoc and (for PDF) a working LaTeX engine such as XeLaTeX.
