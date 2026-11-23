@@ -358,7 +358,8 @@ def rebuild_epub_navigation(epub_path):
                     notes_heading.text = "Notes"
                     footnotes.insert(0, notes_heading)
             # Add EPUB footnote semantics to the essay's source-authored links.
-            for link in root.iter():                if local_name(link.tag) != "a":
+            for link in root.iter():
+                if local_name(link.tag) != "a":
                     continue
                 href = link.attrib.get("href", "")
                 if href.startswith("#note-"):
