@@ -509,32 +509,25 @@ def rebuild_epub_navigation(epub_path):
 
             documents[path] = root
             if posixpath.basename(path) == "cover.xhtml":
-                # Keep the cover page visually clean: the navigation destination
-                # belongs to the cover image, not to an in-body heading.
-                parent_map = {child: parent for parent in root.iter() for child in parent}
-                for old_heading in list(root.iter()):
-                    if local_name(old_heading.tag) == "h1" and old_heading.attrib.get("id") == "cover-heading":
-                        parent = parent_map.get(old_heading)
-                        if parent is not None:
-                            parent.remove(old_heading)
-                cover_image = next((element for element in root.iter() if local_name(element.tag) == "img"), None)
-                if cover_image is None:
-                    raise SystemExit("EPUB cover check failed: cover.xhtml contains no cover image.")
-                cover_image.set("id", "cover-heading")
+                cover_body = next((element for element in root.iter() if local_name(element.tag) == "body"), None)
+                if cover_body is not None and not any(local_name(element.tag) == "h1" and element.attrib.get("id") == "cover-heading" for element in root.iter()):
+                    cover_heading = ET.Element(qname(xhtml_ns, "h1"), {"id": "cover-heading", "class": "visually-hidden"})
+                    cover_heading.text = "Front Cover"
+                    cover_body.insert(0, cover_heading)
             parent_map = {child: parent for parent in root.iter() for child in parent}
             for element in root.iter():
                 element_id = element.attrib.get("id")
                 if element_id:
                     id_locations.setdefault(element_id, []).append(path)
                 tag = local_name(element.tag)
-                if tag in ("h1", "h2", "h3") or (tag == "img" and element_id == "cover-heading"):
+                if tag in ("h1", "h2", "h3"):
                     # Pandoc places heading identifiers on the surrounding
                     # section element, not always on the heading element.
                     heading_id = element_id
                     if not heading_id:
                         parent = parent_map.get(element)
                         heading_id = parent.attrib.get("id") if parent is not None else None
-                    title = "Front Cover" if tag == "img" and heading_id == "cover-heading" else " ".join(navigation_heading_text(element).split())
+                    title = " ".join(navigation_heading_text(element).split())
                     if title and title.casefold() != "contents" and heading_id:
                         # Keep the actual title-page text unchanged, but give
                         # each front-matter page its proper, distinct TOC label.
