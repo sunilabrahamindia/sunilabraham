@@ -633,6 +633,64 @@ def rebuild_epub_navigation(epub_path):
 
     shutil.move(str(temp_path), str(epub_path))
 
+    # Rebuild NCX directly from the final EPUB 3 navigation file. This keeps
+    # legacy-reader destinations identical to nav.xhtml, including each
+    # essay's own Notes section.
+    with zipfile.ZipFile(epub_path, "r") as source_zip:
+        container = ET.fromstring(source_zip.read("META-INF/container.xml"))
+        rootfile = container.find(f".//{{{container_ns}}}rootfile")
+        package_path = rootfile.attrib["full-path"]
+        package_dir = posixpath.dirname(package_path)
+        package = ET.fromstring(source_zip.read(package_path))
+        nav_item = next(item for item in package.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
+                        if "nav" in item.attrib.get("properties", "").split())
+        ncx_item = next((item for item in package.findall(f".//{{{opf_ns}}}manifest/{{{opf_ns}}}item")
+                         if item.attrib.get("media-type") == "application/x-dtbncx+xml"), None)
+        if ncx_item:
+            final_nav_path = posixpath.normpath(posixpath.join(package_dir, unquote(nav_item.attrib["href"])))
+            final_ncx_path = posixpath.normpath(posixpath.join(package_dir, unquote(ncx_item.attrib["href"])))
+            final_nav = ET.fromstring(source_zip.read(final_nav_path))
+            final_toc = next(element for element in final_nav.iter()
+                             if local_name(element.tag) == "nav"
+                             and element.attrib.get(qname(epub_ns, "type"), "") == "toc")
+            final_ol = next(element for element in final_toc if local_name(element.tag) == "ol")
+            ncx_namespace = "http://www.daisy.org/z3986/2005/ncx/"
+            final_ncx = ET.fromstring(source_zip.read(final_ncx_path))
+            old_map = next((element for element in final_ncx if local_name(element.tag) == "navMap"), None)
+            new_map = ET.Element(qname(ncx_namespace, "navMap"))
+            play_order = 0
+            def copy_nav_points(source_ol, target_parent):
+                nonlocal play_order
+                for li in (child for child in source_ol if local_name(child.tag) == "li"):
+                    link = next((child for child in li if local_name(child.tag) == "a"), None)
+                    if link is None:
+                        continue
+                    play_order += 1
+                    point = ET.SubElement(target_parent, qname(ncx_namespace, "navPoint"), {
+                        "id": f"navPoint-{play_order}", "playOrder": str(play_order)
+                    })
+                    label = ET.SubElement(ET.SubElement(point, qname(ncx_namespace, "navLabel")),
+                                          qname(ncx_namespace, "text"))
+                    label.text = " ".join("".join(link.itertext()).split())
+                    ET.SubElement(point, qname(ncx_namespace, "content"), {"src": link.attrib["href"]})
+                    nested = next((child for child in li if local_name(child.tag) == "ol"), None)
+                    if nested is not None:
+                        copy_nav_points(nested, point)
+            copy_nav_points(final_ol, new_map)
+            if old_map is not None:
+                index = list(final_ncx).index(old_map)
+                final_ncx.remove(old_map)
+                final_ncx.insert(index, new_map)
+            else:
+                final_ncx.append(new_map)
+            replacement = ET.tostring(final_ncx, encoding="utf-8", xml_declaration=True)
+            ncx_temp = epub_path.with_suffix(".ncx.tmp")
+            with zipfile.ZipFile(ncx_temp, "w") as target_zip:
+                for info in source_zip.infolist():
+                    target_zip.writestr(info, replacement if info.filename == final_ncx_path else source_zip.read(info.filename))
+    if ncx_item:
+        shutil.move(str(ncx_temp), str(epub_path))
+
     # Re-open the rewritten package and verify every TOC destination.
     with zipfile.ZipFile(epub_path, "r") as check_zip:
         check_container = ET.fromstring(check_zip.read("META-INF/container.xml"))
