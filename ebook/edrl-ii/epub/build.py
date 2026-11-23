@@ -297,6 +297,7 @@ for block in re.split(r"\n[ \t]*\n", foreword_for_html):
     else:
         foreword_fragments.append("<p>" + foreword_inline_html(block) + "</p>")
 foreword_html = '<div class="foreword-content">' + chr(10) + chr(10).join(foreword_fragments) + chr(10) + '</div>'
+print(f"Foreword source audit: {len(foreword_fragments)} blocks, {foreword_html.count('<p>')} paragraph tags, {foreword_text.count(chr(10) + chr(10))} blank-line separators.")
 front_matter = front_matter.replace(foreword_marker, foreword_html)
 
 # Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
