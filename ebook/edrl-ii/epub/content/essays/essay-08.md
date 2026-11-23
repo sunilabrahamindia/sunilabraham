@@ -97,17 +97,3 @@ This article was published in *Religion and Society*, Vol. XXXV, No. 2 (June 198
 
 {% include navbox-amaa.html %}
 
-<style>
-.full-text {
-  margin: 1.5rem 0;
-  padding: 1.25rem;
-  border: 1px solid var(--border-color, #d0d7de);
-  border-left: 4px solid #1f5fbf;
-  border-radius: 0.5rem;
-  background: transparent;
-}
-
-.full-text p {
-  text-align: justify;
-}
-</style>
