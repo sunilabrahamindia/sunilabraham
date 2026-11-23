@@ -18,6 +18,14 @@ on:
       - "amaa/dalit-liberation-some-reflections-on-their-ideological-predicament.md"
       - "amaa/the-ideological-nature-of-the-emerging-dalit-consciousness.md"
       - ".github/workflows/build-edrl-ii.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "ebook/edrl-ii/epub/**"
+      - "ebook/edrl-ii/manifest.yml"
+      - "ebook/edrl-ii/foreword.md"
+      - "amaa/**"
   workflow_dispatch:
 
 permissions:
