@@ -514,6 +514,58 @@ The change was limited to the `line-height` declaration for `.poem p` in `ebook/
 
 Commit `695218b` records the stylesheet update. No EPUB build was triggered; the change is recorded as a source-level correction, not as a newly generated or visually verified preview.
 
+### 23 November 2026 - publication information, portrait and epigraph refinements
+
+The EPUB was reviewed again in Foliate using the generated preview. The review focused on the Publication Information page, the author's archival portrait and the Cittar Gnanakkovai epigraph. The EPUB workflow was also narrowed so that edits to the original AMAA source pages do not trigger unnecessary builds.
+
+#### EPUB workflow trigger scope
+
+- Updated `.github/workflows/build-edrl-ii.yml` so automatic builds are triggered by changes under `ebook/edrl-ii/epub/`, changes to `ebook/edrl-ii/manifest.yml`, or changes to the EPUB workflow itself.
+- Removed the nine AMAA source pages and the shared `ebook/edrl-ii/foreword.md` from the trigger list. Editing those source pages alone no longer starts an EPUB build.
+- Retained manual workflow dispatch.
+- The workflow change was committed separately as part of the EPUB-only workflow adjustment. The subsequent EPUB-specific changes triggered the preview build as intended.
+
+#### Publication Information
+
+The Publication Information section was expanded using relevant publication data and credits from the paperback production source, without importing its print layout or print-only details. The existing EPUB fields were retained, and the following information was added:
+
+- Contact: publications@sunilabraham.in
+- Cover illustration concept: Ezme Davis
+- Cover design: Herbert Paul
+- Typesetting: Tito Dutta
+- Publication occasion: the thirtieth death anniversary of A. M. Abraham Ayrookuzhiel
+- Source attribution explaining that the essays first appeared in various journals and other publications, with original publication details on each essay's opening page
+- A digital production note recording the use of Python, Pandoc and EPUB 3, with source files and production code managed on GitHub and automated builds run through GitHub Actions
+
+Print-only information was excluded: the printer, paperback ISBN, printed price and print coordination credit. The paperback layout and print builder were not copied or changed.
+
+#### Author portrait and epigraph presentation
+
+The author portrait and the Cittar Gnanakkovai epigraph were given distinct presentation in the reflowable EPUB:
+
+- The author's portrait now starts on a separate reader page, with its caption below the image.
+- The epigraph starts on its own separate reader page rather than appearing at the top of the Publication Information page or sharing a page with the Foreword.
+- The epigraph is marked as both a poem and an epigraph. Its individual verse paragraphs are centred.
+- The attribution remains right-aligned beneath the poem.
+- Added responsive top spacing of `16vh` to give the poem breathing room and position it lower on the epigraph page.
+- The Foreword continues to start on a fresh reader page.
+
+These are EPUB page-break and spacing hints, not fixed paperback page dimensions or recto/verso instructions. Reading applications may interpret pagination hints differently, and the final appearance remains subject to reader-level review.
+
+#### Files changed and build verification
+
+The publication-information and epigraph-markup changes were made in:
+
+- `ebook/edrl-ii/epub/front-matter.md`
+- `ebook/edrl-ii/epub/build.py`
+- `ebook/edrl-ii/epub/epub.css`
+
+The separate-page portrait and epigraph presentation was then implemented in `ebook/edrl-ii/epub/epub.css`.
+
+GitHub Actions **run 668**, **Build EDRL II EPUB preview**, completed successfully and produced the next EPUB preview. The successful build confirms that the workflow completed; the portrait placement, vertical epigraph position and alignment should still be judged in the reading application.
+
+The work was confined to EPUB production files and its workflow/documentation. No essay source, paperback print builder, print workflow or Cloudflare configuration was changed.
+
 ### 25 November 2026 - EPUB accessibility and final alignment decisions
 
 The EPUB reading styles were reviewed against accessibility guidance and the distinction between reflowable electronic publishing and fixed-layout print production. The purpose was to settle the remaining alignment decisions and avoid carrying print conventions into the EPUB without considering their effect on readers.
