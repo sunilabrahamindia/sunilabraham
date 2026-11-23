@@ -1095,15 +1095,17 @@ with zipfile.ZipFile(epub) as archive:
     if len(set(locations.values())) != len(locations):
         raise SystemExit(f"Front-matter page isolation failed: {locations}")
     foreword_file, foreword_node = find_id("foreword")
-    foreword_document = xhtml_docs[foreword_file]
-    foreword_content_node = next(
-        (node for node in foreword_document.iter()
+    foreword_content_location = next(
+        ((doc_name, node) for doc_name, doc_root in xhtml_docs.items()
+         for node in doc_root.iter()
          if "foreword-content" in node.attrib.get("class", "").split()),
         None,
     )
-    if foreword_content_node is None:
+    if foreword_content_location is None:
         raise SystemExit("Foreword content wrapper is missing.")
-    foreword_text_content = " ".join("".join(foreword_document.itertext()).split())
+    foreword_content_file, foreword_content_node = foreword_content_location
+    foreword_document = xhtml_docs[foreword_content_file]
+    foreword_text_content = " ".join("".join(foreword_content_node.itertext()).split())
     for required_phrase in ("The Christian Institute for the Study of Religion and Society", "His dedication to the study of religion", "We also thank Rajiv Gautam", "Dr. Y. T. Vinayaraj"):
         if required_phrase not in foreword_text_content:
             raise SystemExit(f"Foreword content check failed: missing '{required_phrase}'.")
