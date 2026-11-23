@@ -254,13 +254,13 @@ try:
 except Exception as exc:
     raise SystemExit(f"Could not retrieve the author's photograph: {exc}")
 
-author_material = """<h2 class="reader-page-break visually-hidden" aria-hidden="true">Portrait</h2>
+author_material = """<h2 class="reader-page-break" aria-hidden="true">Portrait</h2>
 
 ::: {.author-portrait}
 ![Portrait of A. M. Abraham Ayrookuzhiel](author-portrait.png)
 :::
 
-<h2 class="reader-page-break visually-hidden" aria-hidden="true">Epigraph</h2>
+<h2 class="reader-page-break" aria-hidden="true">Epigraph</h2>
 
 ::: {.poem .epigraph}
 > So dance snake, dance!  
