@@ -255,10 +255,7 @@ foreword_html_result = subprocess.run(
      "--to=html5", "--wrap=none"],
     input=foreword_text, text=True, capture_output=True, check=True,
 )
-foreword_body_match = re.search(r"<body[^>]*>(.*?)</body>", foreword_html_result.stdout, flags=re.S | re.I)
-if not foreword_body_match:
-    raise SystemExit("Foreword HTML conversion failed: body element was not produced.")
-foreword_html = '<div class="foreword-content">\n' + foreword_body_match.group(1).strip() + '\n</div>'
+foreword_html = '<div class="foreword-content">\n' + foreword_html_result.stdout.strip() + '\n</div>'
 front_matter = front_matter.replace(foreword_marker, foreword_html)
 
 # Retain the author portrait and the Cittar Gnanakkovai epigraph recorded
