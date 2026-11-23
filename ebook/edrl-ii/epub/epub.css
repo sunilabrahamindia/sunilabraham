@@ -1,19 +1,20 @@
 /* EDRL II: accessible, reflowable EPUB 3 typography.
    No fixed page geometry, forced page breaks, or reader colour overrides. */
 html { hanging-punctuation: first last; }
-body { font-family: serif; line-height: 1.55; widows: 2; orphans: 2; text-align: left; hyphens: manual; }
+body { font-family: serif; line-height: 1.55; widows: 2; orphans: 2; text-align: justify; hyphens: manual; }
 p { margin: 0; text-indent: 1.15em; }
 h1,h2,h3,h4,h5,h6,blockquote p,li p,p:first-child,.title-page p,.author-portrait p,.epigraph p { text-indent: 0; }
 h1 { margin: 1.8em 0 0.9em; break-after: avoid; line-height: 1.2; text-align: left; }
 h2,h3,h4,h5,h6 { margin: 1.45em 0 0.55em; break-after: avoid; line-height: 1.25; }
-p + p { margin-top: 0; }
+p + p { margin-top: 0.65em; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 0.12em; }
 sup a { text-decoration: none; }
-blockquote { margin: 1em 1.4em; }
+blockquote { margin: 1em 2em; }
 blockquote p { margin: 0 0 0.55em; }
 blockquote p:last-child { margin-bottom: 0; }
 .poem { margin: 1.35em 0; text-align: center; break-inside: avoid; }
 .poem p { margin: 0; text-indent: 0; line-height: 1.45; }
+.poem p + p { margin-top: 1.1em; }
 img { max-width: 100%; height: auto; }
 table { border-collapse: collapse; max-width: 100%; font-size: 0.95em; }
 th,td { padding: 0.3em 0.45em; vertical-align: top; }
@@ -45,7 +46,8 @@ a.back-to-contents { display: block; margin: 2em 0 0; padding-top: 0.65em; borde
 .epigraph { max-width: 34em; margin: 1.4em auto 2em; }
 .epigraph-attribution { margin-top: 0.9em !important; text-align: right; }
 .signature { margin-top: 1em !important; text-align: right; }
-section.footnotes > h2 { margin: 1.5em 0 0.7em; font-size: 1.25em; }
+section.footnotes > h2,
+section.footnotes > h3 { margin: 1.5em 0 0.7em; font-size: 1.25em; }
 sup { font-size: 0.72em; line-height: 0; vertical-align: super; }
 sup a { text-decoration: none; }
 

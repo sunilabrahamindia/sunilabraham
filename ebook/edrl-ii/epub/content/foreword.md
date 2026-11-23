@@ -49,7 +49,5 @@ Christian Institute for the Study of Religion and Society
 9 November 2026
 
 
-## Notes {#notes}
-
 [^1]: Giorgio Agamben, *The Coming Community* (Minneapolis: University of Minnesota, 1993), 90.
 [^2]: Song cited by A.M.A Ayrookuzhiel in his book titled *The Sacred in Popular Hinduism* (Bangalore: CISRS, 1983).
