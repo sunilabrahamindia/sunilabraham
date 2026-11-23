@@ -28,3 +28,8 @@ figure,
   break-inside: avoid;
   page-break-inside: avoid;
 }
+
+/* Preserve the source's distinction for row-heading cells in data tables. */
+th[scope="row"] {
+  font-weight: normal;
+}
