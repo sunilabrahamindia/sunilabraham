@@ -309,7 +309,8 @@ def rebuild_epub_navigation(epub_path):
             except ET.ParseError as exc:
                 bad_lines = raw_xhtml.decode("utf-8", errors="replace").splitlines()
                 bad_line, bad_column = exc.position
-                error_line = bad_lines[bad_line - 1] if 0 < bad_line <= len(bad_lines) else ""\n                excerpt = error_line[max(0, bad_column - 300):bad_column + 300]
+                error_line = bad_lines[bad_line - 1] if 0 < bad_line <= len(bad_lines) else ""
+                excerpt = error_line[max(0, bad_column - 300):bad_column + 300]
                 raise SystemExit(
                     f"Malformed EPUB XHTML in {path} at line {bad_line}, column {bad_column}: "
                     f"{exc}. Source: {excerpt[:240]}"
