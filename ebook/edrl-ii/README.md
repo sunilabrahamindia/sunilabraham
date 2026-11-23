@@ -6,20 +6,17 @@ This directory contains a direct-to-main production workflow for the EDRL II edi
 
 - Nine full-text essays selected exclusively from the TSAP category "Writings not in Essays on Dalits, Religion and Liberation".
 - Essays arranged by original publication date, oldest first. The relative order of the two 1988 works remains provisional because one publication date is known only to the year.
-- The EPUB is designed independently as a reflowable EPUB 3 publication. Its reading order begins with a dedicated cover, followed by one title page, publication information, author portrait and epigraph, Foreword, Editor's Note, Acknowledgement, About the Author, linked Contents and the nine essays. It does not reproduce print pagination, half-title pages, blank versos or print page-breaks. The Foreword is included from the shared editorial text source; EPUB-specific front matter is maintained separately.
+- The EPUB is designed independently as a reflowable EPUB 3 publication. Its reading order begins with a dedicated cover, followed by one title page, publication information, author portrait and epigraph, Foreword, Editor's Note, Acknowledgement, About the Author, linked Contents and the nine essays. It does not reproduce print pagination, half-title pages, blank versos or print page-breaks. All nine essays and all front-matter text are copied into `epub/content/` as book-local source files. The EPUB builder reads only these copies; it does not read the live article pages, the paperback PDF, or the print builder.
 - Editor: Tito Dutta. Project website: https://sunilabraham.in. Planned publication date: 29 November 2026.
 - The e-book ISBN is 978-93-345-1180-2. The paperback ISBN must not be used for the EPUB.
 - The front matter is a preview, not a final rights/copyright page. Do not publish the preview as a final edition.
-- Source Markdown pages remain the content source of truth.
+- The book-local snapshots are the EPUB's content source of truth for this edition. Later edits to the website articles do not silently alter this book.
 
 ## Files
 
 - `manifest.yml`: ordered essay selection, source paths and original publication details.
 - `epub/front-matter.md`: EPUB-specific title page, publication details, front-matter sequence and linked Contents. The cover is embedded separately as the EPUB cover image.
-- `epub/editor-note.md`: approved Editor's Note text.
-- `epub/acknowledgement.md`: acknowledgement text and editor's signature.
-- `epub/about-the-author.md`: approved author biography.
-- `foreword.md`: the received foreword text, shared by the e-book and paperback print builders.
+- `epub/content/`: independent text snapshots for the nine essays, Foreword, Editor's Note, Acknowledgement and About the Author.
 - `epub/metadata.yml`: EPUB bibliographic metadata.
 - `epub/epub.css`: reflowable EPUB styling and front-matter composition rules.
 - `epub/build.py`: extraction, manuscript assembly, note-integrity checks, EPUB 3 cover and navigation generation, and package validation. This workflow builds an EPUB only; it does not generate a PDF.
