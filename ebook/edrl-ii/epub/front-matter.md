@@ -38,7 +38,7 @@
 
 <!-- EDITORS_NOTE_SOURCE_INSERTION_POINT -->
 
-## Acknowledgement {#acknowledgement}
+### Acknowledgement {#acknowledgement}
 
 <!-- ACKNOWLEDGEMENT_SOURCE_INSERTION_POINT -->
 
