@@ -217,6 +217,18 @@ This document establishes the second-stage plan. The current repository files ha
 The print builder and current EPUB builder have now been examined for this stage. The next tasks are to confirm the final reading sequence and colophon wording, prepare the editorial index data and implement its link-generation procedure, and then map the builder dependencies before moving `build.py` into the dedicated `epub/` directory.
 
 
+## Working files
+
+These are the five principal files that control the EDRL II EPUB build. The stylesheet is the EPUB's visual design layer; the Python builder assembles the book and applies that stylesheet.
+
+1. [`epub.css`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/epub.css) - **The EPUB style sheet.** This is the visual design layer: typography, paragraph spacing and indentation, headings, links, block quotations, poems, images, tables, title page, author portrait and other presentation rules. This is the file to inspect first when diagnosing visual formatting issues.
+2. [`build.py`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/build.py) - **The EPUB build engine.** Reads the source material, assembles the manuscript, downloads the cover and author photograph, invokes Pandoc, applies the EPUB stylesheet, rebuilds navigation and checks the generated EPUB.
+3. [`front-matter.md`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/front-matter.md) - **The front matter and book structure.** Contains the title page, publication information, insertion points for the foreword, Editor's Note, acknowledgement and author biography, and the Contents heading.
+4. [`metadata.yml`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/epub/metadata.yml) - **EPUB publication metadata.** Holds the title, author, publisher, language, publication date, EPUB ISBN, rights statement and subjects.
+5. [`manifest.yml`](https://github.com/sunilabrahamindia/sunilabraham/blob/main/ebook/edrl-ii/manifest.yml) - **Essay selection and order.** Lists the nine essays, their order, source-file paths and original publication details. It is located one directory above `epub/`, in `ebook/edrl-ii/`.
+
+The book-local text files used by the build are in the [EPUB content directory](https://github.com/sunilabrahamindia/sunilabraham/tree/main/ebook/edrl-ii/epub/content). This includes the independent copies of the nine essays and the foreword, Editor's Note, acknowledgement and About the Author text. The build script also retrieves the cover and author photograph from the separate media repository at build time.
+
 ## 23 November 2026
 
 This entry records the work carried out on 23 November 2026, including the first independent EPUB 3 redesign, the workflow changes, the formatting problems found in the first preview, and the unexpected Cloudflare Pages preview deployments. It distinguishes what was directly checked from what was inferred from the notifications and deployment URLs.
