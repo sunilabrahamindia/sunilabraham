@@ -1,4 +1,4 @@
-name: Build EDRL II editorial preview
+name: Build EDRL II EPUB preview
 
 on:
   push:
@@ -74,10 +74,15 @@ jobs:
           path: .cache/pandoc
           key: pandoc-3.7.0.2-ubuntu
 
-      - name: Upload e-book preview files
+      - name: Add build number to EPUB filename
+        run: |
+          cp ebook/edrl-ii/epub/output/edrl-ii-preview.epub \
+             "ebook/edrl-ii/epub/output/edrl-ii-preview-${GITHUB_RUN_NUMBER}.epub"
+
+      - name: Upload numbered EPUB preview
         uses: actions/upload-artifact@v4
         with:
-          name: edrl-ii-editorial-preview
-          path: ebook/edrl-ii/epub/output/edrl-ii-preview.epub
+          name: edrl-ii-epub-preview-${{ github.run_number }}
+          path: ebook/edrl-ii/epub/output/edrl-ii-preview-${{ github.run_number }}.epub
           if-no-files-found: error
           retention-days: 1
