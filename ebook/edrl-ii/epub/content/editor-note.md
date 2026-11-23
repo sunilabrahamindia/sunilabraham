@@ -6,7 +6,7 @@ The essays reflect A. M. Abraham Ayrookuzhiel's sustained engagement with Dalit 
 
 The work of collecting and documenting his writings remains ongoing. Further essays and related materials may be identified as the archival work proceeds. Any errors or inaccuracies brought to my attention will be examined and, where necessary, addressed in a subsequent edition.
 
-### Acknowledgement
+## Acknowledgement
 
 We would like to express our sincere gratitude to everyone who generously shared their valuable inputs and extended their kind cooperation during the production of this book. The names mentioned below represent only a few among the many people whose contributions and support we gratefully acknowledge.
 
