@@ -26,7 +26,21 @@
 **E-book ISBN:** 978-93-345-1180-2
 
 **Edition:** Editorial preview
+
+**Contact:** publications@sunilabraham.in
+
+**Cover illustration concept:** Ezme Davis
+
+**Cover design:** Herbert Paul
+
+**Typesetting:** Tito Dutta
+
+**Publication occasion:** On the occasion of the thirtieth death anniversary of A. M. Abraham Ayrookuzhiel
 :::
+
+**Source attribution:** The essays in this volume were originally published in various journals and other publications. Details of the original publication of each essay are provided on its opening page.
+
+**Digital production:** The digital edition was prepared using Python, Pandoc and EPUB 3. Source files and production code are managed on GitHub, with automated builds run through GitHub Actions.
 
 <!-- AUTHOR_MATERIAL_INSERTION_POINT -->
 
