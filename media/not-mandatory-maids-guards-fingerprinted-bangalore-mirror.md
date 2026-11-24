@@ -115,7 +115,7 @@ created: 2025-12-21
 
 The story appeared in 2011 as Bengaluru grappled with a rise in crimes linked to domestic workers, including high-profile thefts and murders in upscale areas. Police responded with this database pilot run through a private website, hamarisuraksha.com, allowing apartment complexes to access biometric details of prospective hires.
 
-Critics like Vijay Menon and Sunil Abraham flagged the absence of legal backing for mass fingerprinting, potential data leaks and the one-sided focus on workers while ignoring employer abuses. RWAs backed the scheme for security reasons, but legal experts noted that voluntary compliance masked coercion through job pressures, exposing gaps in privacy protections before Aadhaar's full rollout.
+Critics like Vijay Menon and [Sunil Abraham](/sunil/) flagged the absence of legal backing for mass fingerprinting, potential data leaks and the one-sided focus on workers while ignoring employer abuses. RWAs backed the scheme for security reasons, but legal experts noted that voluntary compliance masked coercion through job pressures, exposing gaps in privacy protections before Aadhaar's full rollout.
 
 ## External Link
 
