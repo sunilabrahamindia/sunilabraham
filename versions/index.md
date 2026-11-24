@@ -34,6 +34,7 @@ The **Versions** page documents the release history of the Sunil Abraham Project
 19. [Version 2.8](#version-28)
 20. [Version 2.8.1](#version-281)
 21. [Version 2.9](#version-29)
+22. [Version 2.9.1](#version-291)
 
 <div align="center" style="width:75%; margin:auto;">
   <img    src="https://github.com/sunilabrahamindia/sunilabraham/blob/main/assets/images/Every%20Sun%20New%20Version%20banner.png?raw=true" 
@@ -97,7 +98,6 @@ Between 5 July and 11 July 2026, 12 new pages were published.
 **Biographical and Book Articles**
 - Started an article on [Rev. Dr. Y. T. Vinayaraj](/vinayaraj/).
 - Started work on [*Sacrafanations: Dalit Religion(s): Epistemology, Theology, and Politics*](/amaa/sacrafanations/), edited by Y. T. Vinayaraj.
-
 **A. M. A. Ayrookuzhiel**
 - Started [Unfinished Manuscript of A. M. A. Ayrookuzhiel (Working Document)](/amaa/unfinished-manuscript/), a preparatory project to document and explore the possible reconstruction of an unfinished manuscript by Rev. A. M. A. Ayrookuzhiel, tentatively titled *Dalit and Hindu Religious Identity*. The manuscript remained incomplete at the time of his death in 1996 and was intended to explore questions surrounding caste identity and religious identity in India.- Started work on [*The Dalit Deśiyata: The Kerala Experience in Development and Class Struggle*](/amaa/the-dalit-desiyata/), a 1990 volume edited by Rev. A. M. A. Ayrookuzhiel that brings together perspectives on the experiences of Dalit communities in Kerala in relation to development, class struggle, and wider social, economic, and political conditions.
 
@@ -197,7 +197,6 @@ Completion date: 8 August 2026
 Between 9 August and 15 August 2026
 
 - 25 new pages have been published on The Sunil Abraham Project.
-
 **Elonnai Hickok**- Continued documenting and archiving the works of [Elonnai Hickok](/elonnai/), including [*An Interview with Dr. Ann Cavoukian, Information and Privacy Commissioner, Ontario, Canada*](/elonnai/interview-with-anne-cavoukian/), [*Privacy Perspectives on the 2012–2013 Goa Beach Shack Policy*](/elonnai/privacy-perspectives-on-the-2012-2013-goa-beach-shack-policy/), and [*SCOSTA and UID Comparison Not Valid, Says Finance Committee*](/elonnai/scosta-uid-comparison-invalid/).
 
 **General Maintenance**
@@ -297,8 +296,7 @@ From Sunday 6 September 2026 to Saturday 12 September 2026, 25 pages were create
 * **[TSPA #0009](/tspa/0009/)**, created on 9 September 2026 – TSPA #0009, a Bangla comic strip about food, gifts and choosing what to accept.
 * **[TSPA #0008](/tspa/0008/)**, created on 9 September 2026 – TSPA #0008, a comic strip about the limitations of sound-based communication.
 * **[TSPA #0007](/tspa/0007/)**, created on 9 September 2026 – TSPA #0007, a comic strip about staying up late after taking a phone to set an alarm.
-* **[TSPA #0006](/tspa/0006/)**, created on 9 September 2026 – TSPA #0006, a Bangla comic strip about overthinking.* **[TSPA #0005](/tspa/0005/)**, created on 9 September 2026 – TSPA #0005, the fifth comic strip in the TSPA series.
-* **[TSPA #0004](/tspa/0004/)**, created on 9 September 2026 – TSPA #0004, the fourth comic strip in the TSPA series.
+* **[TSPA #0006](/tspa/0006/)**, created on 9 September 2026 – TSPA #0006, a Bangla comic strip about overthinking.* **[TSPA #0005](/tspa/0005/)**, created on 9 September 2026 – TSPA #0005, the fifth comic strip in the TSPA series.* **[TSPA #0004](/tspa/0004/)**, created on 9 September 2026 – TSPA #0004, the fourth comic strip in the TSPA series.
 * **[TSPA #0010](/tspa/0010/)**, created on 10 September 2026 – TSPA #0010, a Hindi comic strip about Ti replacing solitude with Cha.
 * **[Category:TSPA Hindi](/categories/tspa-hi/)**, created on 10 September 2026 – Hindi-language comic strips published as TSPA.
 * **[Category:TSPA English](/categories/tspa-en/)**, created on 10 September 2026 – English-language comic strips published as TSPA.
@@ -397,8 +395,7 @@ From Sunday 27 September 2026 to Saturday 3 October 2026, 7 pages were created.
 
 **GitHub issues created:** 1.
 * #50 [Create IFKI project page](https://github.com/sunilabrahamindia/sunilabraham/issues/50), created on 3 October 2026
-**Status** ✅ Done  
-Completion date: 3 October 2026
+**Status** ✅ Done  Completion date: 3 October 2026
 
 
 
@@ -497,8 +494,7 @@ From Sunday 25 October 2026 to Saturday 31 October 2026, 14 pages were created.
 
 * **[Re-imagining Reformation: Essays in Honor of P. G. George](/articles/re-imagining-reformation/)**, created on 25 October 2026 – A collected volume honouring P. G. George, co-edited by Y. T. Vinayaraj, Dexter Maben and Woba James.
 * **[Re-visiting the Other: Discourses on Postmodern Theology](/articles/re-visiting-the-other/)**, created on 26 October 2026 – A book by Y. T. Vinayaraj exploring postmodern theology, the Other and Christian mission.
-* **[Saral Kumar Chatterji](/saral/)**, created on 27 October 2026 – A biography of Saral Kumar Chatterji, theologian and social thinker who directed the Christian Institute for the Study of Religion and Society from 1976 to 2002.
-* **[K. C. Abraham](/kcabraham/)**, created on 27 October 2026 – A biography of Rev. Dr. Kuruvilla Cherukara Abraham, an Indian theologian, educator and ecumenical leader known for his contributions to liberation theology, mission and social justice.
+* **[Saral Kumar Chatterji](/saral/)**, created on 27 October 2026 – A biography of Saral Kumar Chatterji, theologian and social thinker who directed the Christian Institute for the Study of Religion and Society from 1976 to 2002.* **[K. C. Abraham](/kcabraham/)**, created on 27 October 2026 – A biography of Rev. Dr. Kuruvilla Cherukara Abraham, an Indian theologian, educator and ecumenical leader known for his contributions to liberation theology, mission and social justice.
 * **[Religion: A Way of Salvation or an Ideology of Oppression?](/amaa/religion-way-salvation-ideology-oppression/)**, created on 27 October 2026 – An empirical study by A. M. A. Ayrookuzhiel of Hindu village religion in Sarjapura Hobli, examining how land, caste, worship, festivals and rites of passage reproduce social power and exclusion.
 * **[Full Text: Religion: A Way of Salvation or an Ideology of Oppression?](/amaa/religion-way-salvation-ideology-oppression-full-text/)**, created on 27 October 2026 – A full-text transcription of A. M. Abraham Ayrookuzhiel's 'Religion: A Way of Salvation or an Ideology of Oppression? The Power Dimensions of Hindu Village Religion - An Empirical Study', published in *Religion and Society*, Vol. XXXII, No. 1, March 1985.
 * **[The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue](/amaa/living-hindu-popular-religious-consciousness/)**, created on 27 October 2026 – A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, reflecting on Hindu-Christian dialogue, religious experience, moral values, ritual and changing understandings of the sacred.
@@ -555,5 +551,30 @@ From Sunday 8 November 2026 to Saturday 14 November 2026, 7 pages were created.
 * #60 [Add and maintain site-wide LaTeX support with MathJax](https://github.com/sunilabrahamindia/sunilabraham/issues/60), created on 9 November 2026
 * #61 [Create TSAP documentation: Displaying a formula](https://github.com/sunilabrahamindia/sunilabraham/issues/61), created on 9 November 2026
 
+
+
+
+## Version 2.9.1
+
+From Sunday 15 November 2026 to Saturday 21 November 2026, 8 pages were created.
+
+* **[GNI-Industry Dialogue Learning Session: Human Rights Impact Assessments and Due Diligence in the ICT Sector](/elonnai/gni-industry-dialogue-learning-session-human-rights-impact-assessments/)**, created on 15 November 2026 – A record of Elonnai Hickok's participation in the Global Network Initiative learning session on human rights impact assessments and due diligence in the ICT sector, held in Washington, D.C., in March 2016.
+* **[Editorial Source Audit: Capitalisation and Italicisation of Indic Words in Essays on Dalits, Religion and Liberation II](/amaa/30-editorial-source-audit/)**, created on 15 November 2026 – An essay-by-essay source audit examining the capitalisation and italicisation of Indic words and terms across all nine essays in *Essays on Dalits, Religion and Liberation II*.
+* **[Editorial Source Audit: Second Stage — Source Verification for Essays on Dalits, Religion and Liberation II](/amaa/30-editorial-source-audit-second-stage/)**, created on 16 November 2026 – The second stage of the editorial source audit, documenting additional source checks and verification findings, corrections, and the temporary suspension of automatic print builds when essays are edited.
+* **[Editorial Source Audit: Third Stage — Heading Consistency and Manual of Style](/amaa/30-editorial-source-audit-third-stage/)**, created on 17 November 2026 – The third stage of the editorial source audit, concentrating on consistent headings, the preparation and application of a manual of style, and associated source-verification work.
+* **[Editorial Source Audit: Fourth Stage — Source Editing, Final Checks and Style Review](/amaa/30-editorial-source-audit-fourth-stage/)**, created on 18 November 2026 – The fourth stage of the editorial source audit, documenting pending source editing, checks and balances, style review, and related production tasks.
+* **[Editorial Source Audit: Fifth Stage — Remaining Checks and Work Log](/amaa/30-editorial-source-audit-fifth-stage/)**, created on 19 November 2026 – The fifth stage of the editorial source audit, recording outstanding checks, corrections, print-proof reviews, and production verification.
+* **[Editorial Source Audit: Sixth Stage — Print Proof and Pagination Review](/amaa/30-editorial-source-audit-sixth-stage/)**, created on 20 November 2026 – The sixth stage of the editorial source audit, covering pagination in the print proof, paragraph and poem leading, and specific production corrections.
+* **[Editorial Source Audit: Seventh Stage — Chapter Title and Publication-Note Layout](/amaa/30-editorial-source-audit-seventh-stage/)**, created on 21 November 2026 – The seventh stage of the editorial source audit, documenting chapter-title line balancing, the layout of original-publication labels, and print-build verification.
+
+**Git activity:** 300 commits.
+
+**GitHub issues created:** 2.
+* #62 [Set up an Amazon Kindle Direct Publishing (KDP) account for EDRL II](https://github.com/sunilabrahamindia/sunilabraham/issues/62), created on 15 November 2026
+* #63 [EDRL-II Print edition: heading hierarchy remains inconsistent](https://github.com/sunilabrahamindia/sunilabraham/issues/63), created on 16 November 2026
+
+**Looking ahead**
+
+Version 3.0 is scheduled for completion on Sunday, 29 November 2026. This is also the date of the [30th Death Anniversary Commemoration of Rev. A. M. A. Ayrookuzhiel](/amaa/30/). The next report, marking the completion of Version 3.0, is expected before Wednesday, 2 December 2026.
 
 {% include versions.html %}
