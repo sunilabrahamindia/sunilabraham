@@ -198,7 +198,8 @@ Between 12 April and 15 July 2026, 50 of the 59 pages currently listed under [Ca
           class="amaa-chart-bar"
           style="--bar-width: 76.47%;"
           tabindex="0"
-          aria-label="13 pages created from 16 June to 15 July 2026"        >
+          aria-label="13 pages created from 16 June to 15 July 2026"
+        >
           <span class="amaa-chart-value">13</span>
           <span class="amaa-chart-tooltip" role="tooltip">
             13 pages · 16 June–15 July 2026
@@ -417,6 +418,7 @@ Following our ISBN registration process [described in the fifth bulletin](#isbn-
 This seventh bulletin reports on work towards the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel from 15 September to 15 October 2026. It also records the extension of the dedicated editing, contributing and enhancement phase, announced in the preparatory bulletin of 1 September, until 15 November 2026.
 
 ### Publications and Institutional Resources {#publications-institutional-resources}
+
 During this period, we continued documenting publications associated with the Christian Institute for the Study of Religion and Society (CISRS), its publishing network and the intellectual context of A. M. A. Ayrookuzhiel's work.
 
 We created a page for [*Religion and Society*](/articles/religion-and-society/), the scholarly journal associated with CISRS. The page documents the journal's origins, title changes, editorial history and contribution to the study of religion and society in India.
@@ -446,7 +448,6 @@ The project aims to make selected materials available beyond the website.
 ### ISBN Allocation for *Essays on Dalits, Religion and Liberation II* {#isbn-allocation}
 
 Following the submission of the ISBN application reported in [Bulletin 6](#bulletin-6), we received an ISBN from the Raja Rammohun Roy National Agency for ISBN Registration on 17 September 2026. The ISBN has been allotted to the digital edition of *Essays on Dalits, Religion and Liberation II* by A. M. A. Ayrookuzhiel, with The Sunil Abraham Project recorded as the publisher.
-
 The allocated ISBN is **978-93-345-1180-2**. The ISBN record specifies digital download and online access, with 2026 as the year of publication. A separate ISBN will be required when a paperback edition is ready.
 
 The registration and allocation process is documented in [GitHub Issue #44](https://github.com/sunilabrahamindia/sunilabraham/issues/44).
@@ -703,3 +704,197 @@ The next bulletin is scheduled for Sunday, 15 November 2026, and will report on 
   padding: 0.4rem 0.6rem;
   background: #202122;
   color: #fff;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.3;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, 5px);
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease,
+    visibility 0.18s ease;
+}
+
+.amaa-chart-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -5px;
+  border: 5px solid transparent;
+  border-top-color: #202122;
+}
+
+.amaa-chart-bar:hover .amaa-chart-tooltip,
+.amaa-chart-bar:focus .amaa-chart-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.amaa-chart-caption {
+  margin: 1.35rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid #d8dadd;
+  color: #444;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 600px) {
+  .amaa-chart {
+    padding: 1rem;
+  }
+
+  .amaa-chart-header {
+    gap: 0.75rem;
+  }
+
+  .amaa-chart-total {
+    min-width: 58px;
+  }
+
+  .amaa-chart-row {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+    margin: 1.25rem 0;
+  }
+
+  .amaa-chart-label {
+    text-align: left;
+  }
+
+  .amaa-chart-label strong,
+  .amaa-chart-label span {
+    display: inline;
+  }
+
+  .amaa-chart-label span::before {
+    content: " · ";
+  }
+
+  .amaa-chart-track {
+    height: 2.5rem;
+  }
+
+  .amaa-chart-tooltip {
+    left: auto;
+    right: 0;
+    transform: translateY(5px);
+  }
+
+  .amaa-chart-bar:hover .amaa-chart-tooltip,
+  .amaa-chart-bar:focus .amaa-chart-tooltip {
+    transform: translateY(0);
+  }
+
+  .amaa-chart-tooltip::after {
+    left: auto;
+    right: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .amaa-chart-bar,
+  .amaa-chart-tooltip {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   Active Class Architecture Dark Mode Overrides
+   ========================================================= */
+
+body.tsap-dark-mode .bulletin-image-gallery figcaption {
+  color: var(--text-muted, #cbd5e1) !important;
+}
+
+body.tsap-dark-mode .bulletin-image-gallery img {
+  border-color: var(--border-main, #4b5563) !important;
+  background-color: #ffffff !important;
+}
+
+body.tsap-dark-mode .amaa-chart {
+  background-color: #1e293b !important;
+  border-color: var(--border-main, #374151) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-header {
+  border-bottom-color: var(--border-main, #4b5563) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-header h3,
+body.tsap-dark-mode .amaa-chart-label strong {
+  color: var(--text-main, #f3f4f6) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-header p,
+body.tsap-dark-mode .amaa-chart-label span {
+  color: var(--text-muted, #cbd5e1) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-total {
+  background-color: #1e3a8a !important;
+  border-color: #3b82f6 !important;
+}
+
+body.tsap-dark-mode .amaa-chart-total strong {
+  color: #93c5fd !important;
+}
+
+body.tsap-dark-mode .amaa-chart-total span {
+  color: #e5e7eb !important;
+}
+
+body.tsap-dark-mode .amaa-chart-track {
+  background:
+    linear-gradient(
+      to right,
+      transparent 24.7%,
+      #4b5563 25%,
+      transparent 25.3%,
+      transparent 49.7%,
+      #4b5563 50%,
+      transparent 50.3%,
+      transparent 74.7%,
+      #4b5563 75%,
+      transparent 75.3%
+    ),
+    #0f172a !important;
+}
+
+body.tsap-dark-mode .amaa-chart-bar {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-value {
+  color: #0f172a !important;
+}
+
+body.tsap-dark-mode .amaa-chart-bar:hover,
+body.tsap-dark-mode .amaa-chart-bar:focus-visible {
+  box-shadow: 0 5px 12px rgba(59, 130, 246, 0.4) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-caption {
+  color: var(--text-muted, #cbd5e1) !important;
+  border-top-color: var(--border-main, #4b5563) !important;
+}
+
+body.tsap-dark-mode .amaa-chart-tooltip {
+  background-color: #f3f4f6 !important;
+  color: #0f172a !important;
+}
+
+body.tsap-dark-mode .amaa-chart-tooltip::after {
+  border-top-color: #f3f4f6 !important;
+}
+
+body.tsap-dark-mode .amaa-chart-bar:focus-visible {
+  outline-color: #ffffff !important;
+}
+</style>
