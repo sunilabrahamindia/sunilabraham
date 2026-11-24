@@ -4,7 +4,7 @@ title: "The Ideological Nature of the Emerging Dalit Consciousness"
 description: "A. M. A. Ayrookuzhiel examines Dalit consciousness as an emerging ideological and political force, tracing its roots in historical oppression, caste contradiction, and counter-cultural traditions."
 authors: ["A. M. A. Ayrookuzhiel"]
 permalink: /amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/
-categories: [A. M. A. Ayrookuzhiel, Publications, "Writings not in Essays on Dalits, Religion and Liberation"]
+categories: [A. M. A. Ayrookuzhiel, Publications, "Writings not in Essays on Dalits, Religion and Liberation", "Essays on Dalits, Religion and Liberation II"]
 page_id: TSAP-1210
 created: 2026-08-12
 homepage_featured: true
