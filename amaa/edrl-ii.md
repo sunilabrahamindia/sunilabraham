@@ -7,6 +7,7 @@ categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Essays 
 description: An upcoming posthumous collection of nine essays by A. M. Abraham Ayrookuzhiel on religion, Dalit experience, theology and liberation, scheduled for publication on 29 November 2026.
 page_id: TSAP-1392
 created: 2026-11-23
+homepage_featured: true
 ---
 
 ***Essays on Dalits, Religion and Liberation II*** (2026) is an upcoming posthumous collection of nine essays by Indian theologian and scholar [A. M. Abraham Ayrookuzhiel](/amaa/). The volume brings together writings that were not included in the earlier collection, *Essays on Dalits, Religion and Liberation* (2006). Originally published in journals and other publications between 1977 and 1990, the essays explore questions of religion, popular religious consciousness, caste, Dalit identity, theology and liberation.
