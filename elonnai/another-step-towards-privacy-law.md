@@ -9,6 +9,7 @@ source: "Governance Now"
 permalink: /elonnai/another-step-towards-privacy-law/
 page_id: TSAP-1382
 created: 2026-11-14
+homepage_featured: true
 ---
 
 **"Another Step Towards Privacy Law"** is a column by [Elonnai Hickok](/elonnai/), published in the 15 January 2018 issue of *Governance Now*. The article compares the 2012 Group of Experts' report on privacy with the 2017 White Paper of the Committee of Experts on a Data Protection Framework for India.
