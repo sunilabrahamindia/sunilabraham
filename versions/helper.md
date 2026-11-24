@@ -249,7 +249,7 @@ Generate a report of pages created, Git commits, and GitHub issues for any date 
 }
 
 .page-list a {
-  font-weight: 600;
+  font-weight: 400;
   color: #1f5fbf;
   text-decoration: none;
 }
@@ -909,7 +909,7 @@ body.tsap-dark-mode .warning-msg {
         const title = p.title || 'Untitled';
         const relLink = cleanRelativeUrl(p.permalink || p.url || '#');
         const desc = p.description || '';
-        copyTextContent += `* **[${title}](${relLink})**, created on ${createdStr} – ${desc}\n`;
+        copyTextContent += `* [${title}](${relLink}), created on ${createdStr} – ${desc}\n`;
       }
       copyTextContent += '\n';
     }
