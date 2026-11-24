@@ -4,7 +4,7 @@ title: "Dalit Liberation—Some Reflections on Their Ideological Predicament"
 description: "An article by A. M. A. Ayrookuzhiel examining the ideological divide between Gandhian integration and Ambedkarite independent struggle regarding Dalit liberation."
 authors: ["A. M. A. Ayrookuzhiel"]
 permalink: /amaa/dalit-liberation-some-reflections-on-their-ideological-predicament/
-categories: [A. M. A. Ayrookuzhiel, Publications, "Writings not in Essays on Dalits, Religion and Liberation"]
+categories: [A. M. A. Ayrookuzhiel, Publications, "Writings not in Essays on Dalits, Religion and Liberation", "Essays on Dalits, Religion and Liberation II"]
 page_id: TSAP-1209
 created: 2026-08-12
 homepage_featured: true
