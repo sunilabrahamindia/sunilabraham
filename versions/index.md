@@ -32,6 +32,8 @@ The **Versions** page documents the release history of the Sunil Abraham Project
 17. [Version 2.6](#version-26)
 18. [Version 2.7](#version-27)
 19. [Version 2.8](#version-28)
+20. [Version 2.8.1](#version-281)
+21. [Version 2.9](#version-29)
 
 <div align="center" style="width:75%; margin:auto;">
   <img    src="https://github.com/sunilabrahamindia/sunilabraham/blob/main/assets/images/Every%20Sun%20New%20Version%20banner.png?raw=true" 
@@ -97,8 +99,7 @@ Between 5 July and 11 July 2026, 12 new pages were published.
 - Started work on [*Sacrafanations: Dalit Religion(s): Epistemology, Theology, and Politics*](/amaa/sacrafanations/), edited by Y. T. Vinayaraj.
 
 **A. M. A. Ayrookuzhiel**
-- Started [Unfinished Manuscript of A. M. A. Ayrookuzhiel (Working Document)](/amaa/unfinished-manuscript/), a preparatory project to document and explore the possible reconstruction of an unfinished manuscript by Rev. A. M. A. Ayrookuzhiel, tentatively titled *Dalit and Hindu Religious Identity*. The manuscript remained incomplete at the time of his death in 1996 and was intended to explore questions surrounding caste identity and religious identity in India.
-- Started work on [*The Dalit Deśiyata: The Kerala Experience in Development and Class Struggle*](/amaa/the-dalit-desiyata/), a 1990 volume edited by Rev. A. M. A. Ayrookuzhiel that brings together perspectives on the experiences of Dalit communities in Kerala in relation to development, class struggle, and wider social, economic, and political conditions.
+- Started [Unfinished Manuscript of A. M. A. Ayrookuzhiel (Working Document)](/amaa/unfinished-manuscript/), a preparatory project to document and explore the possible reconstruction of an unfinished manuscript by Rev. A. M. A. Ayrookuzhiel, tentatively titled *Dalit and Hindu Religious Identity*. The manuscript remained incomplete at the time of his death in 1996 and was intended to explore questions surrounding caste identity and religious identity in India.- Started work on [*The Dalit Deśiyata: The Kerala Experience in Development and Class Struggle*](/amaa/the-dalit-desiyata/), a 1990 volume edited by Rev. A. M. A. Ayrookuzhiel that brings together perspectives on the experiences of Dalit communities in Kerala in relation to development, class struggle, and wider social, economic, and political conditions.
 
 **Status** ✅ Done  
 Completion date: 11 July 2026
@@ -197,8 +198,7 @@ Between 9 August and 15 August 2026
 
 - 25 new pages have been published on The Sunil Abraham Project.
 
-**Elonnai Hickok**
-- Continued documenting and archiving the works of [Elonnai Hickok](/elonnai/), including [*An Interview with Dr. Ann Cavoukian, Information and Privacy Commissioner, Ontario, Canada*](/elonnai/interview-with-anne-cavoukian/), [*Privacy Perspectives on the 2012–2013 Goa Beach Shack Policy*](/elonnai/privacy-perspectives-on-the-2012-2013-goa-beach-shack-policy/), and [*SCOSTA and UID Comparison Not Valid, Says Finance Committee*](/elonnai/scosta-uid-comparison-invalid/).
+**Elonnai Hickok**- Continued documenting and archiving the works of [Elonnai Hickok](/elonnai/), including [*An Interview with Dr. Ann Cavoukian, Information and Privacy Commissioner, Ontario, Canada*](/elonnai/interview-with-anne-cavoukian/), [*Privacy Perspectives on the 2012–2013 Goa Beach Shack Policy*](/elonnai/privacy-perspectives-on-the-2012-2013-goa-beach-shack-policy/), and [*SCOSTA and UID Comparison Not Valid, Says Finance Committee*](/elonnai/scosta-uid-comparison-invalid/).
 
 **General Maintenance**
 - Carried out general fixes and maintenance, including removing the Utilities option from the Top Bar and restoring the first version of the Top Bar.
@@ -297,8 +297,7 @@ From Sunday 6 September 2026 to Saturday 12 September 2026, 25 pages were create
 * **[TSPA #0009](/tspa/0009/)**, created on 9 September 2026 – TSPA #0009, a Bangla comic strip about food, gifts and choosing what to accept.
 * **[TSPA #0008](/tspa/0008/)**, created on 9 September 2026 – TSPA #0008, a comic strip about the limitations of sound-based communication.
 * **[TSPA #0007](/tspa/0007/)**, created on 9 September 2026 – TSPA #0007, a comic strip about staying up late after taking a phone to set an alarm.
-* **[TSPA #0006](/tspa/0006/)**, created on 9 September 2026 – TSPA #0006, a Bangla comic strip about overthinking.
-* **[TSPA #0005](/tspa/0005/)**, created on 9 September 2026 – TSPA #0005, the fifth comic strip in the TSPA series.
+* **[TSPA #0006](/tspa/0006/)**, created on 9 September 2026 – TSPA #0006, a Bangla comic strip about overthinking.* **[TSPA #0005](/tspa/0005/)**, created on 9 September 2026 – TSPA #0005, the fifth comic strip in the TSPA series.
 * **[TSPA #0004](/tspa/0004/)**, created on 9 September 2026 – TSPA #0004, the fourth comic strip in the TSPA series.
 * **[TSPA #0010](/tspa/0010/)**, created on 10 September 2026 – TSPA #0010, a Hindi comic strip about Ti replacing solitude with Cha.
 * **[Category:TSPA Hindi](/categories/tspa-hi/)**, created on 10 September 2026 – Hindi-language comic strips published as TSPA.
@@ -398,7 +397,6 @@ From Sunday 27 September 2026 to Saturday 3 October 2026, 7 pages were created.
 
 **GitHub issues created:** 1.
 * #50 [Create IFKI project page](https://github.com/sunilabrahamindia/sunilabraham/issues/50), created on 3 October 2026
-
 **Status** ✅ Done  
 Completion date: 3 October 2026
 
@@ -516,6 +514,46 @@ From Sunday 25 October 2026 to Saturday 31 October 2026, 14 pages were created.
 
 **GitHub issues created:** 1.
 * #57 [Investigate jekyll-redirect-from behaviour on Cloudflare Pages](https://github.com/sunilabrahamindia/sunilabraham/issues/57), created on 31 October 2026
+
+
+
+
+## Version 2.8.1
+
+From Sunday 1 November 2026 to Saturday 7 November 2026, 8 pages were created.
+
+* **[Useful Websites](/tsap/useful-websites/)**, created on 1 November 2026 – An expanding alphabetical directory of useful websites and online tools explored in the course of The Sunil Abraham Project (TSAP).
+* **[Repository Size History](/tsap/repository-size/)**, created on 2 November 2026 – A record of daily GitHub repository size measurements, showing changes over time and the latest available figure.
+* **[Continuity](/tito/continuity/)**, created on 3 November 2026 – A practical guide to sustaining continuity in The Sunil Abraham Project by locating its records, understanding its workflows and identifying work that remains unfinished.
+* **[Platform Capitalism in India](/vibodh/platform-capitalism-in-india/)**, created on 4 November 2026 – A 2020 edited volume exploring platform capitalism in India through digital businesses, media industries, labour, politics and culture.
+* **[Local Development Environment Crash During Wayback Archiving (5 November 2026)](/tsap/local-development-crash-wayback-archiving/)**, created on 5 November 2026 – An account of the local development environment crash during a TSAP Wayback Machine archiving session, the repository checks carried out afterwards and the findings that remain unconfirmed.
+* **[Print Book Production: Essays on Dalits, Religion and Liberation II](/amaa/30-print-book-production/)**, created on 6 November 2026 – Documentation of the production of the A5 paperback edition of *Essays on Dalits, Religion and Liberation II*, covering Typst typesetting, the print-ready interior PDF and the full-wrap cover.
+* **[Category:Vibodh Parthasarathi](/categories/vibodh-parthasarathi/)**, created on 7 November 2026 – A category for articles, publications and notes concerning Vibodh Parthasarathi and his work on media policy, media governance, communication studies, media industries and digital platforms.
+* **[Invitation: A. M. Abraham Ayrookuzhiel 30th Death Anniversary Commemoration](/amaa/invitation.svg)**, created on 7 November 2026 – The invitation and programme for the 30th Death Anniversary Commemoration of Rev. A. M. Abraham Ayrookuzhiel, scheduled for 29 November 2026 in Bengaluru.
+
+**Git activity:** 263 commits.
+
+**GitHub issues created:** 1.
+* #59 [Align last_modified.yml page selection with pages.json](https://github.com/sunilabrahamindia/sunilabraham/issues/59), created on 5 November 2026
+
+
+## Version 2.9
+
+From Sunday 8 November 2026 to Saturday 14 November 2026, 7 pages were created.
+
+* **[Template:Vibodh Parthasarathi](/vibodh/template/)**, created on 8 November 2026 – A navigation template connecting the biography and publications of Vibodh Parthasarathi.
+* **[OmEconomy](/tito/omeconomy/)**, created on 9 November 2026 – An ongoing mind-mapping exercise exploring an imagined economy where contemplative japa is the only source of income.
+* **[TSPA #0030](/tspa/0030/)**, created on 10 November 2026 – A Bengali TSPA comic strip in which Mi looks for Ti in a cluttered study room.
+* **[File Extension Coverage Gap in Page Indexing and Page ID Assignment (11 November 2026)](/tsap/file-extension-coverage-page-index-page-ids/)**, created on 11 November 2026 – Documentation of the file-extension coverage gap in the TSAP Pages Index and Page ID assignment scripts, the addition of SVG pages and the introduction of a repository-wide Page ID audit.
+* **[Here's Why We Need a Lot More Discussion on India's New DNA Profiling Bill](/elonnai/heres-why-we-need-a-lot-more-discussion-on-indias-new-dna-profiling-bill/)**, created on 12 November 2026 – An August 2017 *Hindustan Times* article by Elonnai Hickok reviewing the proposed DNA Profiling Bill 2017, the improvements it made over earlier drafts and the further safeguards required to protect individual rights and privacy.
+* **[Word Frequency Analysis and Subject Index Research: Essays on Dalits, Religion and Liberation II](/amaa/30-print-book-production-index-research/)**, created on 13 November 2026 – Research using word-frequency analysis and manual identification of candidate subjects for the scholarly index of A. M. Abraham Ayrookuzhiel's *Essays on Dalits, Religion and Liberation II*.
+* **[Another Step Towards Privacy Law](/elonnai/another-step-towards-privacy-law/)**, created on 14 November 2026 – A *Governance Now* column by Elonnai Hickok comparing the 2012 Group of Experts' report with the 2017 White Paper on an Indian data protection framework.
+
+**Git activity:** 300 commits.
+
+**GitHub issues created:** 2.
+* #60 [Add and maintain site-wide LaTeX support with MathJax](https://github.com/sunilabrahamindia/sunilabraham/issues/60), created on 9 November 2026
+* #61 [Create TSAP documentation: Displaying a formula](https://github.com/sunilabrahamindia/sunilabraham/issues/61), created on 9 November 2026
 
 
 {% include versions.html %}
