@@ -53,23 +53,13 @@ created: 2025-10-19
 
 {% include featured-article.html %}
 
-{% include back-to-top.html %}
-
 {% include sunil-bio.html %}
-
-{% include back-to-top.html %}
 
 {% include featured-media.html %}
 
-{% include back-to-top.html %}
-
 {% include featured-cartoon.html %}
 
-{% include back-to-top.html %}
-
 {% include newest-section.html %}
-
-{% include back-to-top.html %}
 
 {% comment %}
 {% include dyk.html %}
