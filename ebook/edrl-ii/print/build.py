@@ -69,8 +69,6 @@ COVER_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammed
 COVER = OUT / "edrl-ii-cover.png"
 BACK_COVER_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/edrl-ii-print-book-back-cover-04.png"
 BACK_COVER = OUT / "edrl-ii-back-cover.png"
-FULL_WRAP_COVER_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/edrl-ii-cover-full-03.png"
-FULL_WRAP_COVER = OUT / "edrl-ii-full-wrap-cover.png"
 
 BODY_PAR = "#set par(justify: true, justification-limits: (spacing: (min: 85%, max: 120%), tracking: (min: 0pt, max: 0.01em)), leading: 9pt, first-line-indent: 12.1pt, hanging-indent: 0pt, spacing: 10pt)"
 
@@ -102,10 +100,6 @@ def fetch_cover():
 
 def fetch_back_cover():
     download(BACK_COVER_URL, BACK_COVER, "Back cover",
-             lambda d: d.startswith(bytes.fromhex("89504e470d0a1a0a")))
-
-def fetch_full_wrap_cover():
-    download(FULL_WRAP_COVER_URL, FULL_WRAP_COVER, "Full-wrap cover",
              lambda d: d.startswith(bytes.fromhex("89504e470d0a1a0a")))
 
 def inline_markdown(node):
@@ -945,7 +939,6 @@ if len(essays) != 9:
 fetch_cover()
 fetch_author_photo()
 fetch_back_cover()
-fetch_full_wrap_cover()
 common = r"""
 #set document(
   title: "Essays on Dalits, Religion and Liberation II",
@@ -1548,13 +1541,6 @@ back_cover_source.write_text(r'''#set page(width: 160mm, height: 222mm, margin: 
 back_cover_pdf = OUT / "edrl-ii-back-cover-proof.pdf"
 run([typst, "compile", str(back_cover_source), str(back_cover_pdf)])
 
-full_wrap_cover_source = OUT / "edrl-ii-full-wrap-cover.typ"
-full_wrap_cover_source.write_text(r'''#set page(width: 332mm, height: 222mm, margin: 0mm, fill: rgb("f5ead8"))
-#image("edrl-ii-full-wrap-cover.png", width: 332mm, height: 222mm, fit: "contain")
-''', encoding="utf-8")
-full_wrap_cover_pdf = OUT / "edrl-ii-full-wrap-cover-proof.pdf"
-run([typst, "compile", str(full_wrap_cover_source), str(full_wrap_cover_pdf)])
-
 # A5-sized blank page immediately after the front cover in the combined review PDF.
 # The interior itself remains unchanged.
 blank_page_source = OUT / "edrl-ii-blank-page.typ"
@@ -1581,7 +1567,7 @@ run([typst, "compile", str(review_back_cover_source), str(review_back_cover_pdf)
 run(["pdfunite", str(review_cover_pdf), str(blank_page_pdf), str(interior), str(blank_page_pdf), str(blank_page_pdf), str(review_back_cover_pdf), str(OUT / "edrl-ii-combined-review.pdf")])
 # Extract combined-review page 5 alone for focused half-title review.
 run(["pdfseparate", "-f", "5", "-l", "5", str(OUT / "edrl-ii-combined-review.pdf"), str(OUT / "edrl-ii-page-%d.pdf")])
-for path in (interior, cover_pdf, back_cover_pdf, full_wrap_cover_pdf, review_cover_pdf, review_back_cover_pdf, OUT / "edrl-ii-combined-review.pdf", OUT / "edrl-ii-page-5.pdf"):
+for path in (interior, cover_pdf, back_cover_pdf, review_cover_pdf, review_back_cover_pdf, OUT / "edrl-ii-combined-review.pdf", OUT / "edrl-ii-page-5.pdf"):
     if not path.is_file() or path.stat().st_size < 10000:
         raise SystemExit(f"Expected PDF missing or unexpectedly small: {path}")
 # A valid one-page blank PDF is naturally much smaller than the 10 KB threshold.
@@ -1590,5 +1576,4 @@ if not blank_page_pdf.is_file() or blank_page_pdf.stat().st_size < 500:
 print(f"Interior: {interior} ({interior.stat().st_size:,} bytes)")
 print(f"Front cover proof: {cover_pdf} ({cover_pdf.stat().st_size:,} bytes)")
 print(f"Back cover proof: {back_cover_pdf} ({back_cover_pdf.stat().st_size:,} bytes)")
-print(f"Full-wrap cover proof: {full_wrap_cover_pdf} ({full_wrap_cover_pdf.stat().st_size:,} bytes)")
 print("Combined review PDF created with front cover, one blank page after the cover, unchanged interior, two blank pages before the back cover, and back cover.")
