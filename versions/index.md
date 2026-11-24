@@ -98,8 +98,10 @@ Between 5 July and 11 July 2026, 12 new pages were published.
 **Biographical and Book Articles**
 - Started an article on [Rev. Dr. Y. T. Vinayaraj](/vinayaraj/).
 - Started work on [*Sacrafanations: Dalit Religion(s): Epistemology, Theology, and Politics*](/amaa/sacrafanations/), edited by Y. T. Vinayaraj.
+
 **A. M. A. Ayrookuzhiel**
-- Started [Unfinished Manuscript of A. M. A. Ayrookuzhiel (Working Document)](/amaa/unfinished-manuscript/), a preparatory project to document and explore the possible reconstruction of an unfinished manuscript by Rev. A. M. A. Ayrookuzhiel, tentatively titled *Dalit and Hindu Religious Identity*. The manuscript remained incomplete at the time of his death in 1996 and was intended to explore questions surrounding caste identity and religious identity in India.- Started work on [*The Dalit Deśiyata: The Kerala Experience in Development and Class Struggle*](/amaa/the-dalit-desiyata/), a 1990 volume edited by Rev. A. M. A. Ayrookuzhiel that brings together perspectives on the experiences of Dalit communities in Kerala in relation to development, class struggle, and wider social, economic, and political conditions.
+- Started [Unfinished Manuscript of A. M. A. Ayrookuzhiel (Working Document)](/amaa/unfinished-manuscript/), a preparatory project to document and explore the possible reconstruction of an unfinished manuscript by Rev. A. M. A. Ayrookuzhiel, tentatively titled *Dalit and Hindu Religious Identity*. The manuscript remained incomplete at the time of his death in 1996 and was intended to explore questions surrounding caste identity and religious identity in India.
+- Started work on [*The Dalit Deśiyata: The Kerala Experience in Development and Class Struggle*](/amaa/the-dalit-desiyata/), a 1990 volume edited by Rev. A. M. A. Ayrookuzhiel that brings together perspectives on the experiences of Dalit communities in Kerala in relation to development, class struggle, and wider social, economic, and political conditions.
 
 **Status** ✅ Done  
 Completion date: 11 July 2026
@@ -197,7 +199,9 @@ Completion date: 8 August 2026
 Between 9 August and 15 August 2026
 
 - 25 new pages have been published on The Sunil Abraham Project.
-**Elonnai Hickok**- Continued documenting and archiving the works of [Elonnai Hickok](/elonnai/), including [*An Interview with Dr. Ann Cavoukian, Information and Privacy Commissioner, Ontario, Canada*](/elonnai/interview-with-anne-cavoukian/), [*Privacy Perspectives on the 2012–2013 Goa Beach Shack Policy*](/elonnai/privacy-perspectives-on-the-2012-2013-goa-beach-shack-policy/), and [*SCOSTA and UID Comparison Not Valid, Says Finance Committee*](/elonnai/scosta-uid-comparison-invalid/).
+
+**Elonnai Hickok**
+- Continued documenting and archiving the works of [Elonnai Hickok](/elonnai/), including [*An Interview with Dr. Ann Cavoukian, Information and Privacy Commissioner, Ontario, Canada*](/elonnai/interview-with-anne-cavoukian/), [*Privacy Perspectives on the 2012–2013 Goa Beach Shack Policy*](/elonnai/privacy-perspectives-on-the-2012-2013-goa-beach-shack-policy/), and [*SCOSTA and UID Comparison Not Valid, Says Finance Committee*](/elonnai/scosta-uid-comparison-invalid/).
 
 **General Maintenance**
 - Carried out general fixes and maintenance, including removing the Utilities option from the Top Bar and restoring the first version of the Top Bar.
@@ -296,7 +300,9 @@ From Sunday 6 September 2026 to Saturday 12 September 2026, 25 pages were create
 * **[TSPA #0009](/tspa/0009/)**, created on 9 September 2026 – TSPA #0009, a Bangla comic strip about food, gifts and choosing what to accept.
 * **[TSPA #0008](/tspa/0008/)**, created on 9 September 2026 – TSPA #0008, a comic strip about the limitations of sound-based communication.
 * **[TSPA #0007](/tspa/0007/)**, created on 9 September 2026 – TSPA #0007, a comic strip about staying up late after taking a phone to set an alarm.
-* **[TSPA #0006](/tspa/0006/)**, created on 9 September 2026 – TSPA #0006, a Bangla comic strip about overthinking.* **[TSPA #0005](/tspa/0005/)**, created on 9 September 2026 – TSPA #0005, the fifth comic strip in the TSPA series.* **[TSPA #0004](/tspa/0004/)**, created on 9 September 2026 – TSPA #0004, the fourth comic strip in the TSPA series.
+* **[TSPA #0006](/tspa/0006/)**, created on 9 September 2026 – TSPA #0006, a Bangla comic strip about overthinking.
+* **[TSPA #0005](/tspa/0005/)**, created on 9 September 2026 – TSPA #0005, the fifth comic strip in the TSPA series.
+* **[TSPA #0004](/tspa/0004/)**, created on 9 September 2026 – TSPA #0004, the fourth comic strip in the TSPA series.
 * **[TSPA #0010](/tspa/0010/)**, created on 10 September 2026 – TSPA #0010, a Hindi comic strip about Ti replacing solitude with Cha.
 * **[Category:TSPA Hindi](/categories/tspa-hi/)**, created on 10 September 2026 – Hindi-language comic strips published as TSPA.
 * **[Category:TSPA English](/categories/tspa-en/)**, created on 10 September 2026 – English-language comic strips published as TSPA.
@@ -395,7 +401,8 @@ From Sunday 27 September 2026 to Saturday 3 October 2026, 7 pages were created.
 
 **GitHub issues created:** 1.
 * #50 [Create IFKI project page](https://github.com/sunilabrahamindia/sunilabraham/issues/50), created on 3 October 2026
-**Status** ✅ Done  Completion date: 3 October 2026
+**Status** ✅ Done  
+Completion date: 3 October 2026
 
 
 
@@ -494,7 +501,8 @@ From Sunday 25 October 2026 to Saturday 31 October 2026, 14 pages were created.
 
 * **[Re-imagining Reformation: Essays in Honor of P. G. George](/articles/re-imagining-reformation/)**, created on 25 October 2026 – A collected volume honouring P. G. George, co-edited by Y. T. Vinayaraj, Dexter Maben and Woba James.
 * **[Re-visiting the Other: Discourses on Postmodern Theology](/articles/re-visiting-the-other/)**, created on 26 October 2026 – A book by Y. T. Vinayaraj exploring postmodern theology, the Other and Christian mission.
-* **[Saral Kumar Chatterji](/saral/)**, created on 27 October 2026 – A biography of Saral Kumar Chatterji, theologian and social thinker who directed the Christian Institute for the Study of Religion and Society from 1976 to 2002.* **[K. C. Abraham](/kcabraham/)**, created on 27 October 2026 – A biography of Rev. Dr. Kuruvilla Cherukara Abraham, an Indian theologian, educator and ecumenical leader known for his contributions to liberation theology, mission and social justice.
+* **[Saral Kumar Chatterji](/saral/)**, created on 27 October 2026 – A biography of Saral Kumar Chatterji, theologian and social thinker who directed the Christian Institute for the Study of Religion and Society from 1976 to 2002.
+* **[K. C. Abraham](/kcabraham/)**, created on 27 October 2026 – A biography of Rev. Dr. Kuruvilla Cherukara Abraham, an Indian theologian, educator and ecumenical leader known for his contributions to liberation theology, mission and social justice.
 * **[Religion: A Way of Salvation or an Ideology of Oppression?](/amaa/religion-way-salvation-ideology-oppression/)**, created on 27 October 2026 – An empirical study by A. M. A. Ayrookuzhiel of Hindu village religion in Sarjapura Hobli, examining how land, caste, worship, festivals and rites of passage reproduce social power and exclusion.
 * **[Full Text: Religion: A Way of Salvation or an Ideology of Oppression?](/amaa/religion-way-salvation-ideology-oppression-full-text/)**, created on 27 October 2026 – A full-text transcription of A. M. Abraham Ayrookuzhiel's 'Religion: A Way of Salvation or an Ideology of Oppression? The Power Dimensions of Hindu Village Religion - An Empirical Study', published in *Religion and Society*, Vol. XXXII, No. 1, March 1985.
 * **[The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue](/amaa/living-hindu-popular-religious-consciousness/)**, created on 27 October 2026 – A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, reflecting on Hindu-Christian dialogue, religious experience, moral values, ritual and changing understandings of the sacred.
