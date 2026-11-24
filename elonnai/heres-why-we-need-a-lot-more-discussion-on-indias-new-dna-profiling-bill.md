@@ -9,6 +9,7 @@ source: "Hindustan Times"
 permalink: /elonnai/heres-why-we-need-a-lot-more-discussion-on-indias-new-dna-profiling-bill/
 page_id: TSAP-1380
 created: 2026-11-12
+homepage_featured: true
 ---
 
 **"Here's Why We Need a Lot More Discussion on India's New DNA Profiling Bill"** is an article by [Elonnai Hickok](/elonnai/), published in the *Hindustan Times* on 7 August 2017. The article examines the proposed Use and Regulation of DNA Based Technology Bill 2017, recognising improvements over earlier versions while identifying the safeguards that were still missing. It argues that the implications of creating regional and national DNA databanks need to be fully understood and publicly debated.
