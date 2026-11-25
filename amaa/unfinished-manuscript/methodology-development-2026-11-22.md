@@ -45,7 +45,7 @@ This classification would establish which essays are suitable sources for the su
 
 ## Reconstructing Existing Research Methodologies {#reconstructing-methodologies}
 
-Sunil proposed using an LLM, such as Gemini, to examine the empirical essays and reverse-engineer the methodologies employed in them.
+Sunil proposed to examine the empirical essays and reverse-engineer the methodologies employed in them.
 
 The exercise would seek to reconstruct the research methodology underlying each empirical essay, rather than merely summarise its subject matter or arguments. The output would be a set of methodology documents derived from the existing empirical studies.
 
