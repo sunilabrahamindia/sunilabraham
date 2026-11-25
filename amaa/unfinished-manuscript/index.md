@@ -23,7 +23,7 @@ This working document brings together available manuscript material, related wri
 
 1. [Task List](#tasks)
 2. [Source Document](#source)
-3. [Research Framework and Project Plan](/amaa/unfinished-manuscript/research-framework/)
+3. [Research Framework and Project Plan](#research-framework)
 4. [Mapping](#mapping)
 5. [Meeting and Planning Records](#meeting-planning-records)
 
@@ -65,6 +65,14 @@ This working document brings together available manuscript material, related wri
 <!--We are beginning this work using <a href="https://drive.google.com/file/d/1Xow1xR2axdol7zLanLAZJDpMgKX1TBrA/" rel="nofollow noopener noreferrer">this source document</a> as the primary reference. --> We found a <a href="https://drive.google.com/file/d/1zqqPEEIpy7d6laAxYT57ADIwzNMjxvaK/" rel="nofollow noopener noreferrer">version of the manuscript</a> in Sunil Abraham's personal collection. As the founder of this project, Sunil Abraham owns the copyright to this unfinished work.
 
 The source document consists of 115 pages. The mapping shows that it contains several essays that have already been documented on The Sunil Abraham Project and were subsequently published in the 2006 collected volume [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/), along with additional material that has not yet been studied. As the project progresses, we will identify, transcribe and analyse these remaining materials as part of the preparation of the unfinished manuscript.
+
+
+## Research Framework and Project Plan {#research-framework}
+
+{% include main-article.html link="/amaa/unfinished-manuscript/research-framework/" title="Research Framework and Project Plan" %}
+
+The research framework outlines the overall approach to reconstructing the unfinished manuscript. It brings together the examination of the surviving manuscript material, the study of A. M. A. Ayrookuzhiel's existing writings, and the development of contemporary empirical research. It also considers how these strands can inform the research methodology, the organisation of the material and the eventual editorial development of the manuscript. The framework is intended as an evolving guide to the work, while detailed plans and arrangements are documented separately.
+
 
 ## Mapping {#mapping}
 
