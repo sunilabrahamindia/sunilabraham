@@ -46,7 +46,7 @@ Sunil proposed announcing the project on 29 November 2026. The period between th
 
 The fellowship itself would run for a maximum of nine months. The overall first-year calendar would also include two months for identifying the fellows and a final month for completing the handover, collecting outstanding material and closing the fellowship arrangements. The proposed calendar would therefore extend up to 29 November 2027.
 
-The spelling of Ayrookuzhiel follows the name used consistently in the project's biographical and archival records. The automated transcript renders the surname as 'Kuruil' in one place; this appears to be a transcription error.
+
 
 The timeline discussed was as follows:
 
