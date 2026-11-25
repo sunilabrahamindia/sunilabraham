@@ -69,7 +69,7 @@ The source document consists of 115 pages. The mapping shows that it contains se
 
 ## Research Framework and Project Plan {#research-framework}
 
-{% include main-article.html link="/amaa/unfinished-manuscript/research-framework/" title="Research Framework and Project Plan" %}
+{% include main-article.html link="/amaa/unfinished-manuscript-research-framework/" title="Research Framework and Project Plan" %}
 
 The research framework outlines the overall approach to reconstructing the unfinished manuscript. It brings together the examination of the surviving manuscript material, the study of A. M. A. Ayrookuzhiel's existing writings, and the development of contemporary empirical research. It also considers how these strands can inform the research methodology, the organisation of the material and the eventual editorial development of the manuscript. The framework is intended as an evolving guide to the work, while detailed plans and arrangements are documented separately.
 
