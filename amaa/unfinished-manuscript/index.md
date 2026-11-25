@@ -28,6 +28,8 @@ This working document brings together available manuscript material, related wri
 
 ## Task List {#tasks}
 
+The phases and tasks below provide an indicative sequence for the work. The project timeline is tentative and may change as the research, transcription and reconstruction progress.
+
 ### Phase 1: Source Document
 
 - [x] Identify the source document.
