@@ -9,6 +9,8 @@ redirect_from:
 created: 2026-11-25
 ---
 
+{% include under-construction.html %}
+
 **The Research Framework and Project Plan** sets out the overall research design for the reconstruction of the unfinished manuscript of [Rev. A. M. A. Ayrookuzhiel](/amaa/). It brings together two connected strands of work: the examination and reconstruction of the surviving manuscript material, and the development of contemporary empirical documentation that can inform the research.
 
 The framework considers three principal bodies of material: the surviving fragments of the unfinished manuscript, Ayrookuzhiel's published and unpublished writings, and new research material collected through field documentation. It records the relationship between these strands and the proposed research, fellowship and editorial work. The planning process is documented in the [22 August 2026 meeting record](meeting-2026-08-22.md), the [31 October 2026 fellowship planning record](fellowship-planning-2026-10-31.md) and the [22 November 2026 methodological development record](methodology-development-2026-11-22.md). The arrangements described here remain subject to further development.
