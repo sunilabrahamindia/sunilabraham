@@ -57,7 +57,7 @@ The proposed exercise would cover the empirical essays in EDRL1 and EDRL2. The p
 
 The reconstructed methodologies would provide a basis for examining the methodology already articulated in the surviving manuscript material, particularly the fragmentary discussion in Chapter 2.
 
-Sunil proposed asking an LLM how the existing methodology could be expanded by drawing on the researcher's previous methodological experience. The purpose would be to identify additional methodological components that could strengthen the investigation in relation to its research question.
+Sunil proposed asking an LLM how the existing methodology could be expanded by drawing on Ayrookuzhiel's previous methodological experience. The purpose would be to identify additional methodological components that could strengthen the investigation in relation to its research question.
 
 The discussion emphasised that adding methods should not become an end in itself. Any additional method would need to make an incremental contribution to the findings. If a proposed method did not improve the findings in relation to the research question, it should be discarded.
 
