@@ -36,7 +36,7 @@ He proposed preparing two related documents. The first would be a call for fello
 
 He also asked that the existing methodology document be updated to incorporate the aspects of the project intended for the public domain. The fellowship document would be maintained separately to make it easier to receive comments, suggestions and contributions.
 
-During the discussion, Sunil proposed naming the initiative the **Abraham Kuruil Fellowship**, or possibly the **Abraham Fellowship**. These were suggestions rather than a finalised name.
+During the discussion, Sunil proposed naming the initiative after his father. The name discussed was the **Abraham Ayrookuzhiel Fellowship**, with **Abraham Fellowship** also mentioned as a possible shorter alternative. The name had not been finalised during the discussion.
 
 ## The Fellowship and Project Timeline {#fellowship-timeline}
 
@@ -46,7 +46,7 @@ Sunil proposed announcing the project on 29 November 2026. The period between th
 
 The fellowship itself would run for a maximum of nine months. The overall first-year calendar would also include two months for identifying the fellows and a final month for completing the handover, collecting outstanding material and closing the fellowship arrangements. The proposed calendar would therefore extend up to 29 November 2027.
 
-Sunil also proposed naming the initiative after his father, suggesting the name Abraham Ayrookuzhiel Fellowship. He also mentioned Abraham Fellowship as a possible alternative. The name had not been finalised during the discussion. The spelling of Ayrookuzhiel follows the name used consistently in the project's biographical and archival records; the automated transcript renders this name as 'Kuruil', which appears to be a transcription error.
+The spelling of Ayrookuzhiel follows the name used consistently in the project's biographical and archival records. The automated transcript renders the surname as 'Kuruil' in one place; this appears to be a transcription error.
 
 The timeline discussed was as follows:
 
