@@ -7,6 +7,7 @@ permalink: /amaa/unfinished-manuscript-research-framework/
 redirect_from:
   - /amaa/unfinished-manuscript/research-framework/
 created: 2026-11-25
+homepage_featured: true
 ---
 
 {% include under-construction.html %}
