@@ -46,6 +46,8 @@ Sunil proposed announcing the project on 29 November 2026. The period between th
 
 The fellowship itself would run for a maximum of nine months. The overall first-year calendar would also include two months for identifying the fellows and a final month for completing the handover, collecting outstanding material and closing the fellowship arrangements. The proposed calendar would therefore extend up to 29 November 2027.
 
+Sunil also proposed naming the initiative after his father, suggesting the name Abraham Kuruil Fellowship. He also mentioned Abraham Fellowship as a possible alternative. The name had not been finalised during the discussion.
+
 The timeline discussed was as follows:
 
 - 29 November 2026: Proposed announcement of the project and fellowship.
