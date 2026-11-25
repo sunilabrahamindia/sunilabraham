@@ -29,8 +29,6 @@ This working document brings together available manuscript material, related wri
 
 ## Task List {#tasks}
 
-The phases and tasks below provide an indicative sequence for the work. The project timeline is tentative and may change as the research, transcription and reconstruction progress.
-
 ### Phase 1: Source Document
 
 - [x] Identify the source document.
@@ -95,13 +93,7 @@ The research will examine relationships between Dalit and upper-caste religious 
 
 ### Sources for Reconstruction and Analysis {#sources-analysis}
 
-The project brings together three principal bodies of material:
-
-1. The surviving fragments and documents associated with the unfinished manuscript.
-2. The writings and books of A. M. A. Ayrookuzhiel, including published essays and other relevant material.
-3. Contemporary empirical material collected through field documentation in Kottarakkara Taluk.
-
-The surviving fragments need to be examined to establish their completeness, identify missing or duplicate pages, distinguish separate documents and determine how the material relates to the proposed manuscript. Existing published versions of essays will also need to be compared with the versions found in the source document, with textual differences and additional material documented rather than silently harmonised. The reconstruction should take account of Ayrookuzhiel's existing writings and his approach to the subject, while contemporary documentation will provide an additional empirical basis for examining the questions raised by the unfinished work.
+The three bodies of material identified above will need to be examined in relation to one another. The surviving fragments must be checked for completeness, missing or duplicate pages, and the presence of separate documents that may not belong to the unfinished manuscript. Published versions of essays should be compared with the versions found in the source document, with textual differences and additional material recorded rather than silently harmonised. Ayrookuzhiel's wider writings will help establish the intellectual and research context of the fragments, while contemporary field documentation will provide new empirical material through which relevant questions can be examined.
 
 ### Examination of Existing Research Methodologies {#existing-methodologies}
 
@@ -117,7 +109,9 @@ The methodological corpus may subsequently be extended to include *Sacred in Pop
 
 The project is envisaged as a two-year initiative. The first year will primarily support contemporary field documentation, while the subsequent phase will focus more directly on the preparation, development and review of the manuscript. The fellowship arrangements are set out in greater detail in the [31 October 2026 fellowship planning record](fellowship-planning-2026-10-31.md).
 
-The proposed first-year arrangement envisages engaging 10 fellows to document religious and cultural life in Kottarakkara Taluk. This develops the initial research design for 10 researchers working for at least 10 months into a more specific fellowship structure. The fellowship is proposed for a maximum period of nine months within a broader first-year calendar that also allows time for selection and final handover. The possibility that the entire geographical area may not be documented within the available period is acknowledged.
+The initial research design, recorded in August, envisaged 10 researchers working for at least 10 months. The subsequent fellowship planning developed this into a proposal for 10 fellows, each undertaking a fellowship of up to nine months within a twelve-month first-year calendar that also allows time for selection and final handover. These are successive planning formulations rather than settled staffing and duration commitments; the final arrangement will need to be confirmed. The possibility that the entire geographical area may not be documented within the available period is acknowledged.
+
+**Timeline note:** The dates and milestones below are tentative. They represent the current working schedule and may change as the project develops; they should not be treated as confirmed or final.
 
 The provisional timeline is:
 
@@ -127,9 +121,7 @@ The provisional timeline is:
 - February to October 2027: Proposed period of field documentation and monthly reviews.
 - November 2027: Final handover, collection of materials and closure of fellowship arrangements.
 
-**Timeline note:** The dates and milestones outlined above are tentative and subject to change as the project develops. They represent the current working schedule and should not be treated as a confirmed or final timeline.
-
-These dates and arrangements remain provisional. The suggested academic backgrounds for candidates include anthropology, sociology, theology, religious studies and history. The ability to use a mobile phone for photography and audio and video recording will be important, while experience with open-source initiatives, Wikipedia, OpenStreetMap, citizen science or collective documentation will be an advantage. The expected commitment is approximately one day a week, or four to eight hours per week, although this expectation will need to be refined to ensure that it is realistic for the work required.
+The suggested academic backgrounds for candidates include anthropology, sociology, theology, religious studies and history. The ability to use a mobile phone for photography and audio and video recording will be important, while experience with open-source initiatives, Wikipedia, OpenStreetMap, citizen science or collective documentation will be an advantage. The expected commitment is approximately one day a week, or four to eight hours per week, although this expectation will need to be refined to ensure that it is realistic for the work required.
 
 ### Training, Review and Continuation {#training-review}
 
@@ -139,9 +131,9 @@ The research process may also include monthly half-day online meetings with rese
 
 ### Open Knowledge and Preservation {#open-knowledge}
 
-The contemporary documentation is intended to be useful beyond the preparation of the manuscript. The collected information should also be organised and preserved so that it can contribute to open knowledge projects and commons-based initiatives. Relevant platforms and projects include Wikipedia, Wikidata, OpenStreetMap, Mapillary and Nextdoor, alongside other initiatives that support open documentation, mapping and collective knowledge creation. The project will also explore opportunities to contribute material to other relevant initiatives, including Shiju Alex's project, once its details have been established.
+The contemporary documentation is intended to be useful beyond the preparation of the manuscript. The collected information should also be organised and preserved so that it can contribute to open knowledge projects and commons-based initiatives. Relevant open knowledge and mapping platforms include Wikipedia, Wikidata, OpenStreetMap and Mapillary. Other community-facing platforms, including Nextdoor, may offer different possibilities for sharing information or engaging local communities, but should be considered separately from open knowledge repositories. The project will also explore opportunities to contribute material to other relevant initiatives, including Shiju Alex's project, once its details have been established.
 
-The collected material should be openly licensed. Appropriate platforms, documentation formats, licensing arrangements and contribution processes will need to be identified and incorporated into the training and practical guidance for the fellows.
+The collected material should be openly licensed wherever permissions and the nature of the material allow. Appropriate platforms, documentation formats, licensing arrangements and contribution processes will need to be identified and incorporated into the training and practical guidance for the fellows.
 
 ### Proposed Structure and Editorial Development {#editorial-development}
 
@@ -176,6 +168,8 @@ This mapping follows the source document described above. Page numbers mentioned
 
 ### August 2026 remapping {#august-remap}
 
+The August remapping records the page order in the version of the 115-page source document found in Sunil Abraham's personal collection. It supersedes neither the historical July working-copy mapping nor the need to verify the relationship between the individual documents and the unfinished manuscript.
+
 {% include notice.html message="We found a <a href='https://drive.google.com/file/d/1zqqPEEIpy7d6laAxYT57ADIwzNMjxvaK/' rel='nofollow noopener noreferrer'>version of the manuscript</a> in Sunil Abraham's personal collection. This August 2026 remapping follows the original order of the 115-page source document." %}
 
 - Pages 1–2: *Chapter II, Dewaswom Board Temples*. Please read this [here](/amaa/unfinished-manuscript/chapter-2-devaswom-board-temples/).
@@ -191,6 +185,9 @@ This mapping follows the source document described above. Page numbers mentioned
 
 
 ### July 2026 mapping {#july-mapping}
+
+The July mapping is retained as a historical record of the reordered working copy used during the initial OCR and transcription work. Its page numbers should not be read as the page order of the 115-page source document mapped in August.
+
 {% include notice.html message="For this project, we reordered some of the pages and created an OCR version of the manuscript using the VFlat app, which embeds recognised text directly into the image layer. The following mapping used this reordered working copy and is retained here for historical record. The reordered working copy is available <a href='https://drive.google.com/file/d/1Xow1xR2axdol7zLanLAZJDpMgKX1TBrA/' rel='nofollow noopener noreferrer'>here</a>." %}
 
 - Pages 1–12: *A Proposal For The Study Of The Religious Heritage Of The Dalits: Some Methodological Considerations*. This essay has already been documented on The Sunil Abraham Project and may be accessed [here](/amaa/proposal-study-religious-heritage-dalits/).
