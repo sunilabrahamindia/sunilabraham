@@ -24,7 +24,7 @@ This working document brings together available manuscript material, related wri
 1. [Task List](#tasks)
 2. [Source Document](#source)
 3. [Mapping](#mapping)
-4. [22 August 2026 Meeting](#22-august-2026-meeting)
+4. [Meeting and Planning Records](#meeting-planning-records)
 
 ## Task List {#tasks}
 
@@ -109,11 +109,25 @@ This mapping follows the source document described above. Page numbers mentioned
 - Pages 106–114: *Chinna Pulayan: The Dalit Teacher of Sankaracharya*. This is another entry for the *Chinna Pulayan* essay. Please see the entry for Pages 51–67 above.
 - Pages 114–115: *Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS*. Please read [here](/amaa/indian-religious-heritage-social-transformation/).
 
-## 22 August 2026 Meeting
+## Meeting and Planning Records {#meeting-planning-records}
+
+### 22 August 2026: Methodology and Vision
 
 {% include main-article.html link="/amaa/unfinished-manuscript-meeting-2026-08-22/" title="22 August 2026 Meeting: Methodology and Vision for the Unfinished Manuscript" %}
 
-The meeting records discussions about the proposed methodology, reconstruction process and possible future development of the unfinished manuscript project.
+This meeting record documents the initial discussion of the research vision, proposed methodology and reconstruction process.
+
+### 31 October 2026: Fellowship Structure and Research Planning
+
+{% include main-article.html link="/amaa/unfinished-manuscript-fellowship-planning-2026-10-31/" title="31 October 2026: Fellowship Structure and Research Planning" %}
+
+This record documents proposals concerning the fellowship structure, field documentation, research scope and project planning.
+
+### 22 November 2026: Further Methodological Development
+
+{% include main-article.html link="/amaa/unfinished-manuscript-methodology-development-2026-11-22/" title="22 November 2026: Further Methodological Development" %}
+
+This record documents the proposed examination of Ayrookuzhiel's empirical essays, reconstruction of their research methodologies and consideration of further methodological development.
 
 {% include navbox-amaa.html %}
 
