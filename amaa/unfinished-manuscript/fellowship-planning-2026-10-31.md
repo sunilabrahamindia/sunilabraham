@@ -58,6 +58,8 @@ The timeline discussed was as follows:
 
 This was a proposed twelve-month calendar, including the selection and closing periods, with a maximum nine-month fellowship.
 
+**Timeline note:** The dates and sequence above are provisional and may be revised. The selection and fellowship process may also begin later than currently proposed, depending on the project's preparations and circumstances.
+
 ## Proposed Scope of Research and Documentation {#scope}
 
 The central responsibility of the fellows would be to undertake comprehensive documentation of religious and cultural life in Kottarakkara Taluk, Kerala.
