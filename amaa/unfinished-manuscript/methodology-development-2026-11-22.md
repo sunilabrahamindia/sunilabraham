@@ -29,7 +29,7 @@ The discussion focused on distinguishing empirical studies from theoretical essa
 
 ## Purpose of the Discussion {#purpose}
 
-Sunil Abraham proposed examining the essays in *Essays on Dalits, Religion and Liberation 1* (EDRL1) and *Essays on Dalits, Religion and Liberation 2* (EDRL2) to identify the research methodologies that had informed the empirical studies.
+Sunil Abraham proposed examining the essays in *Essays on Dalits, Religion and Liberation 1* and *Essays on Dalits, Religion and Liberation 2* to identify the research methodologies that had informed the empirical studies.
 
 The intention was to go beyond simply reproducing the existing essays. Their research methods could be examined and reconstructed to identify the methodological approaches already used in the earlier work. This could then provide a basis for developing the methodology for the unfinished manuscript and for taking the research agenda forward.
 
@@ -37,7 +37,7 @@ The discussion also considered the pedagogical value of presenting these methodo
 
 ## Identifying Empirical and Theoretical Essays {#identifying-essays}
 
-The first step would be to examine the essays in EDRL1 and EDRL2 and distinguish between empirical research and essays that are primarily theoretical arguments.
+The first step would be to examine the essays in *Essays on Dalits, Religion and Liberation 1* and *Essays on Dalits, Religion and Liberation 2* and distinguish between empirical research and essays that are primarily theoretical arguments.
 
 Sunil proposed that essays which are not empirical studies, but are primarily theoretical arguments, should be excluded from this particular methodological exercise. The focus would be on essays based on empirical research, from which the underlying research methodology could be reconstructed.
 
@@ -51,7 +51,7 @@ The exercise would seek to reconstruct the research methodology underlying each 
 
 This would help establish the range of research approaches that Ayrookuzhiel had previously employed and provide a clearer basis for examining the methodology of the unfinished manuscript.
 
-The proposed exercise would cover the empirical essays in EDRL1 and EDRL2. The possibility of including *Sacred in Popular Hinduism* was also discussed, subject to the availability of suitable digitised source material.
+The proposed exercise would cover the empirical essays in *Essays on Dalits, Religion and Liberation 1* and *Essays on Dalits, Religion and Liberation 2*. The possibility of including *Sacred in Popular Hinduism* was also discussed, subject to the availability of suitable digitised source material.
 
 ## Evaluating and Developing the Methodology {#methodological-development}
 
@@ -71,7 +71,7 @@ He noted that the use and analysis of such information could raise questions abo
 
 ## Additional Sources for Methodological Analysis {#additional-sources}
 
-Sunil mentioned *Sacred in Popular Hinduism* as another empirical study whose methodology could potentially be reconstructed using an LLM. He suggested that it might be considered after the essays in EDRL1 and EDRL2.
+Sunil mentioned *Sacred in Popular Hinduism* as another empirical study whose methodology could potentially be reconstructed using an LLM. He suggested that it might be considered after the essays in *Essays on Dalits, Religion and Liberation 1* and *Essays on Dalits, Religion and Liberation 2*.
 
 However, the book was not digitised at the time of the discussion. Its approximately 160 pages would require scanning and OCR before it could be used in the proposed exercise. It was therefore kept outside the immediate LLM-based analysis.
 
@@ -93,7 +93,7 @@ These discussions address related but distinct aspects of the project. The propo
   <p>Tentative: The following possible action points are derived from the discussion of 22 November 2026. They are not a finalised methodology or an approved implementation plan.</p>
 
   <ul>
-    <li>Essay classification: Examine the essays in EDRL1 and EDRL2 and distinguish empirical studies from primarily theoretical arguments.</li>
+    <li>Essay classification: Examine the essays in *Essays on Dalits, Religion and Liberation 1* and *Essays on Dalits, Religion and Liberation 2* and distinguish empirical studies from primarily theoretical arguments.</li>
     <li>Methodology reconstruction: Use an LLM to reverse-engineer and document the methodologies employed in the empirical essays.</li>
     <li>Methodological assessment: Compare the reconstructed methodologies with the methodology available in the unfinished manuscript fragments.</li>
     <li>Methodological development: Examine whether additional methods could improve the findings in relation to the research question. Retain only those that make a demonstrable contribution.</li>
@@ -106,7 +106,7 @@ These discussions address related but distinct aspects of the project. The propo
 
 The discussion of 22 November 2026 introduced a proposed process for reconstructing and critically evaluating the methodologies used in Ayrookuzhiel's empirical writings.
 
-The immediate exercise would begin with the empirical essays in EDRL1 and EDRL2. Its outputs could inform the further development of the methodology for the unfinished manuscript. The inclusion of additional sources and the adoption of any new methodological components would require further examination.
+The immediate exercise would begin with the empirical essays in *Essays on Dalits, Religion and Liberation 1* and *Essays on Dalits, Religion and Liberation 2*. Its outputs could inform the further development of the methodology for the unfinished manuscript. The inclusion of additional sources and the adoption of any new methodological components would require further examination.
 
 The earlier [working document](/amaa/unfinished-manuscript/) continues to record the surviving source material, its mapping and the preparatory work towards reconstruction.
 
