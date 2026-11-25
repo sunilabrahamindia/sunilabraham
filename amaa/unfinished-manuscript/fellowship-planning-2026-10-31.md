@@ -36,6 +36,8 @@ He proposed preparing two related documents. The first would be a call for fello
 
 He also asked that the existing methodology document be updated to incorporate the aspects of the project intended for the public domain. The fellowship document would be maintained separately to make it easier to receive comments, suggestions and contributions.
 
+During the discussion, Sunil proposed naming the initiative the **Abraham Kuruil Fellowship**, or possibly the **Abraham Fellowship**. These were suggestions rather than a finalised name.
+
 ## The Fellowship and Project Timeline {#fellowship-timeline}
 
 The broader project is envisaged as a two-year initiative to complete the unfinished manuscript. The fellowship component would take place during the first year, with the primary purpose of collecting and documenting contemporary research material.
@@ -79,11 +81,11 @@ The proposed geographical scope is ambitious. Sunil acknowledged that it might n
 
 ## Open Knowledge and Documentation Platforms {#open-knowledge}
 
-Sunil proposed drawing on practices and tools associated with Wikipedia and Wikidata, as well as other open projects. He specifically referred to OpenStreetMap and Mapillary, alongside other platforms and tools that could support the documentation.
+Sunil proposed drawing on practices and tools associated with Wikipedia and Wikidata, as well as other open projects. He specifically referred to OpenStreetMap, Mapillary and Nextdoor, alongside other platforms and tools that could support the documentation.
 
 The intention is not limited to collecting material for the manuscript. The collected information should also be organised and preserved in ways that make it useful to open knowledge projects and other commons-based initiatives on the internet.
 
-Sunil stated that the collected material should be openly licensed. The project would explore ways of contributing the material to relevant existing initiatives, including projects working on open documentation and mapping.
+Sunil stated that the collected material should be openly licensed. The project would explore ways of contributing the material to relevant existing initiatives, including Shiju Alex's project (whose name was not specified in the discussion) and other projects working on open documentation and mapping.
 
 The use of these platforms and practices would need to be considered when preparing the detailed instructions and training material for the fellows.
 
