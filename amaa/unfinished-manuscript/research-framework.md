@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Research Framework and Project Plan"
+title: "Research Framework and Project Plan (Unfinished Manuscript of A. M. A. Ayrookuzhiel)"
 description: "The research framework for reconstructing the unfinished manuscript of A. M. A. Ayrookuzhiel, bringing together manuscript study, existing writings and contemporary empirical documentation."
 categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration]
 permalink: /amaa/unfinished-manuscript/research-framework/
