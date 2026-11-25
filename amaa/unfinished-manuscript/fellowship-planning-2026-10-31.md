@@ -46,9 +46,9 @@ Sunil proposed announcing the project on 29 November 2026. The period between th
 
 The fellowship itself would run for a maximum of nine months. The overall first-year calendar would also include two months for identifying the fellows and a final month for completing the handover, collecting outstanding material and closing the fellowship arrangements. The proposed calendar would therefore extend up to 29 November 2027.
 
-
-
 The timeline discussed was as follows:
+
+***Timeline note:** The dates and sequence are provisional and may be revised. The selection and fellowship process may also begin later than currently proposed, depending on the project's preparations and circumstances.*
 
 - 29 November 2026: Proposed announcement of the project and fellowship.
 - November 2026 to January 2027: Identification and shortlisting of 10 fellows.
@@ -57,8 +57,6 @@ The timeline discussed was as follows:
 - November 2027: Final handover, collection of materials and closure of fellowship arrangements.
 
 This was a proposed twelve-month calendar, including the selection and closing periods, with a maximum nine-month fellowship.
-
-**Timeline note:** The dates and sequence above are provisional and may be revised. The selection and fellowship process may also begin later than currently proposed, depending on the project's preparations and circumstances.
 
 ## Proposed Scope of Research and Documentation {#scope}
 
