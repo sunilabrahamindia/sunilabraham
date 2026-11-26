@@ -59,6 +59,17 @@ The essays are listed below in the same order as they appear in the contents of 
 
 1. [Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS](/amaa/indian-religious-heritage-social-transformation/) ([Full text](/amaa/indian-religious-heritage-social-transformation-full-text/))
 
+   
+   The author explicitly describes this paper as a personal reflection on the changing perspective of the CISRS, rather than a historical survey of the studies it conducted. It traces a shift from theological analysis of Hindu traditions towards the study of religion in relation to social power, people's struggles and the humanisation of Dalits, tribals and women. The discussion draws on published historical and scholarly works, CISRS reports, earlier studies in Chirakkal and Anekal Taluk, accounts from action groups, newspaper reports and examples of religious practices and institutions.
+
+   The essay does not report a single original empirical study with a defined sample or research design. It refers to earlier empirical work but provides little information about its sampling, data collection or analysis. Its main methodological contribution is the proposal that the study of Dalit religious heritage should involve reconstructing history, recording struggles and movements, documenting biographies, and studying religious symbols and resources. It also identifies myths, songs, proverbs, rituals and festivals as material for reconstructing Dalit history.
+
+   **Preliminary classification:** Reflective, historical and analytical essay, drawing on documentary and secondary sources and referring to earlier empirical studies. It also contains a significant methodological proposal.
+
+   **Methodological significance:** The essay provides a conceptual foundation for the unfinished manuscript, particularly its emphasis on documenting community histories, struggles, religious symbols and cultural resources. The Chirakkal and Anekal studies mentioned in the essay should be examined separately for their actual research methods.
+
+   **Further examination required:** Locate the original reports or papers on the Chirakkal and Anekal studies, and the relevant CISRS reports, to establish their research designs and methods. The present essay alone does not provide enough information to reconstruct those methods.
+
 2. [A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations](/amaa/proposal-study-religious-heritage-dalits/) ([Full text](/amaa/proposal-study-religious-heritage-dalits-full-text/))
 
    The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
