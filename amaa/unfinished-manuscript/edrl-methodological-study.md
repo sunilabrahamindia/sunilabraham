@@ -59,6 +59,12 @@ The following six essays have been examined as the initial selection. The observ
 
 **A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations (1995)**
 
+***A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations***
+
+**Description:** A. M. A. Ayrookuzhiel's 1995 essay examining the religious heritage of Dalits, the historical relationship between Dalit traditions and Brahmanical Hinduism, and methodological questions surrounding caste, religion, and Dalit identity.
+
+**Year:** 1995
+
 [Read the full text](/amaa/proposal-study-religious-heritage-dalits-full-text/).
 
 The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
@@ -69,7 +75,13 @@ The essay therefore contains empirical observations and references to survey wor
 
 **Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
 
-**Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective**
+**Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective (1993)**
+
+***Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
+
+**Description:** A. M. A. Ayrookuzhiel's essay examining how caste relations of power were religiously legitimated and delegitimated in Indian civilisation, with particular attention to Dalit historical experience.
+
+**Year:** 1993
 
 [Read the full text](/amaa/religious-legitimation-delegitimations-social-relations-power-full-text/).
 
@@ -81,7 +93,13 @@ The presence of references to social incidents and historical evidence does not,
 
 **Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
 
-**Dalits' Challenges and Religious Systems — A People Ignored by Church History**
+**Dalits' Challenges to Religious Systems — A People Ignored by Church History (1989)**
+
+***Dalits' Challenges to Religious Systems — A People Ignored by Church History***
+
+**Description:** A. M. A. Ayrookuzhiel's 1989 essay examining the Dalit movement, caste contradiction, anti-Brahminical cultural resistance, the limitations of Gandhian and Left approaches, and the challenges posed to Christianity and Church history by Dalit struggles for liberation.
+
+**Year:** 1989
 
 [Read the full text](/amaa/dalits-challenges-religious-systems-full-text/).
 
@@ -97,6 +115,12 @@ The essay therefore contains references to empirical research, but much of the e
 
 **Religion, Spirituality and Aspirations of the People (1978)**
 
+***Religion, Spirituality and Aspirations of the People***
+
+**Description:** A. M. A. Ayrookuzhiel's 1978 essay examining people's aspirations for freedom, equality, and social justice, the perceived role of religion in relation to those aspirations, and the implications for the study of Hinduism and inter-religious dialogue.
+
+**Year:** 1978
+
 [Read the full text](/amaa/religion-spirituality-and-aspirations-of-the-people-full-text/).
 
 The essay explicitly describes a small empirical exercise undertaken to understand people's aspirations and their perceptions of the role of religion in their lives. Ayrookuzhiel states that, with the help of Mr. Venugopal Kokken, he collected accounts of personal conversations with a selected group of 16 people in Cannanore District, Kerala. The group included people from different occupations and social backgrounds, such as a slum dweller, factory watchman, tailor, weaver, merchant, housewife, nurse, teachers, an RSS member, a freedom fighter, political representatives, a rationalist and a writer.
@@ -110,6 +134,12 @@ The paper is based on these personal accounts and on the author's impressions fr
 **Further examination required:** Establish the selection process, conversation structure, recording and documentation procedures, treatment of the accounts and the relationship between the empirical material and the author's analysis.
 
 **The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue (1979)**
+
+***The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue***
+
+**Description:** A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, and reflections on Hindu-Christian dialogue, religious experience, moral values, ritual, and changing understandings of the sacred.
+
+**Year:** 1979
 
 [Read the full text](/amaa/living-hindu-popular-religious-consciousness-full-text/).
 
@@ -125,7 +155,13 @@ The essay repeatedly refers to empirical evidence from Chirakkal and uses the co
 
 **Further examination required:** Establish the geographical and population coverage, selection of interviewees, data collection procedures, organisation of responses and analytical framework.
 
-**The State of Hinduism in 2000 A.D. — Some Emerging Trends (1977)**
+**The State of Hinduism in 2000 A.D.—Some Emerging Trends (1977)**
+
+***The State of Hinduism in 2000 A.D.—Some Emerging Trends***
+
+**Description:** A. M. A. Ayrookuzhiel's 1977 essay examining secularisation, religious belief, and possible future trends in Hinduism as India entered an increasingly scientific and modern age.
+
+**Year:** 1977
 
 [Read the full text](/amaa/state-of-hinduism-in-2000-ad-full-text/).
 
