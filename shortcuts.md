@@ -32,19 +32,19 @@ They follow the same accessibility and redirect principles as single-letter shor
 
 | Shortcut | Redirects to | Description |
 |-----------|---------------|--------------|
-| [`/free/`](https://sunilabraham.in/free/) | [`/articles/free/`](https://sunilabraham.in/articles/free/) | Article: Free |
+| [`/30/`](https://sunilabraham.in/30/) | [`/amaa/30/`](https://sunilabraham.in/amaa/30/) | A. M. A. Ayrookuzhiel 30th anniversary |
 | [`/ais/`](https://sunilabraham.in/ais/) | [`/events/india-ai-impact-summit-2026/`](https://sunilabraham.in/events/india-ai-impact-summit-2026/) | India AI Impact Summit 2026 main page |
 | [`/aisd/`](https://sunilabraham.in/aisd/) | [`/events/india-ai-impact-summit-2026/#outcome-documents`](https://sunilabraham.in/events/india-ai-impact-summit-2026/#outcome-documents) | India AI Impact Summit 2026 outcome documents section |
 | [`/edrl/`](https://sunilabraham.in/edrl/) | [`/amaa/edrl/`](https://sunilabraham.in/amaa/edrl/) | Essays on Dalits, Religion and Liberation |
 | [`/edrl-ii/`](https://sunilabraham.in/edrl-ii/) | [`/amaa/edrl-ii/`](https://sunilabraham.in/amaa/edrl-ii/) | Book: Essays on Dalits, Religion and Liberation, Volume II |
-| [`/mm/`](https://sunilabraham.in/mm/) | [`/media/`](https://sunilabraham.in/media/) | Media Mentions |
-| [`/witness/`](https://sunilabraham.in/witness/) | [`/tito/witness/`](https://sunilabraham.in/tito/witness/) | The Witness |
-| [`/priorities/`](https://sunilabraham.in/priorities/) | [`/tsap/priorities/`](https://sunilabraham.in/tsap/priorities/) | TSAP Priorities |
-| [`/preservation/`](https://sunilabraham.in/preservation/) | [`/tsap/preservation/`](https://sunilabraham.in/tsap/preservation/) | TSAP Preservation |
-| [`/swami/`](https://sunilabraham.in/swami/) | [`/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/`](https://sunilabraham.in/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/) | Swami Anand Thirth article |
 | [`/fp/`](https://sunilabraham.in/fp/) | [`/tsap/foundational-principles/`](https://sunilabraham.in/tsap/foundational-principles/) | TSAP Foundational Principles |
 | [`/foundational-principles/`](https://sunilabraham.in/foundational-principles/) | [`/tsap/foundational-principles/`](https://sunilabraham.in/tsap/foundational-principles/) | TSAP Foundational Principles |
-| [`/30/`](https://sunilabraham.in/30/) | [`/amaa/30/`](https://sunilabraham.in/amaa/30/) | A. M. A. Ayrookuzhiel 30th anniversary |
+| [`/free/`](https://sunilabraham.in/free/) | [`/articles/free/`](https://sunilabraham.in/articles/free/) | Article: Free |
+| [`/mm/`](https://sunilabraham.in/mm/) | [`/media/`](https://sunilabraham.in/media/) | Media Mentions |
+| [`/preservation/`](https://sunilabraham.in/preservation/) | [`/tsap/preservation/`](https://sunilabraham.in/tsap/preservation/) | TSAP Preservation |
+| [`/priorities/`](https://sunilabraham.in/priorities/) | [`/tsap/priorities/`](https://sunilabraham.in/tsap/priorities/) | TSAP Priorities |
+| [`/swami/`](https://sunilabraham.in/swami/) | [`/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/`](https://sunilabraham.in/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/) | Swami Anand Thirth article |
+| [`/witness/`](https://sunilabraham.in/witness/) | [`/tito/witness/`](https://sunilabraham.in/tito/witness/) | The Witness |
 
 ## Keyboard Shortcuts
 
