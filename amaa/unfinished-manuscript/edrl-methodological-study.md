@@ -57,7 +57,7 @@ The following six essays have been examined as the initial selection. The observ
 
 ### *Essays on Dalits, Religion and Liberation*
 
-**A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations (1995)**
+**A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations**
 
 ***A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations***
 
@@ -75,7 +75,7 @@ The essay therefore contains empirical observations and references to survey wor
 
 **Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
 
-**Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective (1993)**
+**Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective**
 
 ***Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
 
@@ -93,7 +93,7 @@ The presence of references to social incidents and historical evidence does not,
 
 **Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
 
-**Dalits' Challenges to Religious Systems — A People Ignored by Church History (1989)**
+**Dalits' Challenges to Religious Systems — A People Ignored by Church History**
 
 ***Dalits' Challenges to Religious Systems — A People Ignored by Church History***
 
@@ -113,7 +113,7 @@ The essay therefore contains references to empirical research, but much of the e
 
 ### *Essays on Dalits, Religion and Liberation II*
 
-**Religion, Spirituality and Aspirations of the People (1978)**
+**Religion, Spirituality and Aspirations of the People**
 
 ***Religion, Spirituality and Aspirations of the People***
 
@@ -133,7 +133,7 @@ The paper is based on these personal accounts and on the author's impressions fr
 
 **Further examination required:** Establish the selection process, conversation structure, recording and documentation procedures, treatment of the accounts and the relationship between the empirical material and the author's analysis.
 
-**The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue (1979)**
+**The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue**
 
 ***The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue***
 
@@ -155,7 +155,7 @@ The essay repeatedly refers to empirical evidence from Chirakkal and uses the co
 
 **Further examination required:** Establish the geographical and population coverage, selection of interviewees, data collection procedures, organisation of responses and analytical framework.
 
-**The State of Hinduism in 2000 A.D.—Some Emerging Trends (1977)**
+**The State of Hinduism in 2000 A.D.—Some Emerging Trends**
 
 ***The State of Hinduism in 2000 A.D.—Some Emerging Trends***
 
@@ -180,7 +180,7 @@ The following essays are included in the inventory. Their metadata is recorded i
 
 ### *Essays on Dalits, Religion and Liberation*
 
-**Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS (1993)**
+**Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS**
 
 ***Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS***
 
@@ -190,7 +190,7 @@ Year: 1993
 
 [Read the full text](/amaa/indian-religious-heritage-social-transformation-full-text/).
 
-**Religion and Culture in Dalits' Struggle for Liberation (1986)**
+**Religion and Culture in Dalits' Struggle for Liberation**
 
 ***Religion and Culture in Dalits' Struggle for Liberation***
 
@@ -200,7 +200,7 @@ Year: 1986
 
 [Read the full text](/amaa/religion-culture-dalits-struggle-liberation-full-text/).
 
-**The Religious Factor in Dalit Liberation: Some Reflections (1996)**
+**The Religious Factor in Dalit Liberation: Some Reflections**
 
 ***The Religious Factor in Dalit Liberation: Some Reflections***
 
@@ -210,7 +210,7 @@ Year: 1996
 
 [Read the full text](/amaa/religious-factor-dalit-liberation-full-text/).
 
-**Chinna Pulayan: The Dalit Teacher of Sankaracharya (1996)**
+**Chinna Pulayan: The Dalit Teacher of Sankaracharya**
 
 ***Chinna Pulayan: The Dalit Teacher of Sankaracharya***
 
@@ -220,7 +220,7 @@ Year: 1996
 
 [Read the full text](/amaa/chinnapulayan-full-text/).
 
-**The Dalits, Religions and Interfaith Dialogue (1994)**
+**The Dalits, Religions and Interfaith Dialogue**
 
 ***The Dalits, Religions and Interfaith Dialogue***
 
@@ -230,7 +230,7 @@ Year: 1994
 
 [Read the full text](/amaa/dalits-religions-inter-faith-dialogue-full-text/).
 
-**The Role of Religion in Dalit Liberation: Some Reflections (1994)**
+**The Role of Religion in Dalit Liberation: Some Reflections**
 
 ***The Role of Religion in Dalit Liberation: Some Reflections***
 
@@ -240,7 +240,7 @@ Year: 1994
 
 [Read the full text](/amaa/role-of-religion-dalit-liberation-full-text/).
 
-**The Dalit Church's Mission — A Dalit Response (1996)**
+**The Dalit Church's Mission — A Dalit Response**
 
 ***The Dalit Church's Mission — A Dalit Response***
 
@@ -250,7 +250,7 @@ Year: 1996
 
 [Read the full text](/amaa/dalit-church-mission-dalit-response-full-text/).
 
-**Christian Dalits in Revolt (1993)**
+**Christian Dalits in Revolt**
 
 ***Christian Dalits in Revolt***
 
@@ -262,7 +262,7 @@ Year: 1993
 
 ### *Essays on Dalits, Religion and Liberation II*
 
-**The Church and the Study of Religion (1981)**
+**The Church and the Study of Religion**
 
 ***The Church and the Study of Religion***
 
@@ -272,7 +272,7 @@ Year: 1981
 
 [Read the article](/amaa/the-church-and-the-study-of-religion/).
 
-**Religions and the Aspirations of the People (1983)**
+**Religions and the Aspirations of the People**
 
 ***Religions and the Aspirations of the People***
 
@@ -282,7 +282,7 @@ Year: 1983
 
 [Read the article](/amaa/religions-and-the-aspirations-of-the-people/).
 
-**Religion: A Way of Salvation or an Ideology of Oppression? (1985)**
+**Religion: A Way of Salvation or an Ideology of Oppression?**
 
 ***Religion: A Way of Salvation or an Ideology of Oppression?***
 
@@ -292,7 +292,7 @@ Year: 1985
 
 [Read the article](/amaa/religion-way-salvation-ideology-oppression/).
 
-**Dalit Theology: A Movement of Counter-Culture (1988)**
+**Dalit Theology: A Movement of Counter-Culture**
 
 ***Dalit Theology: A Movement of Counter-Culture***
 
@@ -302,7 +302,7 @@ Year: 1988
 
 [Read the full text](/amaa/dalit-theology-movement-counter-culture-full-text/).
 
-**Dalit Liberation—Some Reflections on Their Ideological Predicament (1988)**
+**Dalit Liberation—Some Reflections on Their Ideological Predicament**
 
 ***Dalit Liberation—Some Reflections on Their Ideological Predicament***
 
@@ -312,7 +312,7 @@ Year: 1988
 
 [Read the article](/amaa/dalit-liberation-some-reflections-on-their-ideological-predicament/).
 
-**The Ideological Nature of the Emerging Dalit Consciousness (1990)**
+**The Ideological Nature of the Emerging Dalit Consciousness**
 
 ***The Ideological Nature of the Emerging Dalit Consciousness***
 
