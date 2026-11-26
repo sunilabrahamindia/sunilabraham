@@ -53,7 +53,7 @@ The selection is not intended to represent all the essays or to establish their 
 
 ## Initial Essay Examination {#initial-examination}
 
-The essays below are arranged in the same sequence as the contents pages of the two published volumes. The separate work *Swami Anand Thirth: Untouchability, Gandhian Solution on Trial* is excluded from this methodological inventory, as specified for this exercise.
+The essays are listed below in the order in which they appear in the contents of each volume. Each essay appears once. The separate work *Swami Anand Thirth: Untouchability, Gandhian Solution on Trial* is excluded from this methodological inventory.
 
 ### *Essays on Dalits, Religion and Liberation*
 
@@ -69,7 +69,7 @@ Year: 1993
 
 **A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations**
 
-***A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations***
+***A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations***
 
 Description: A. M. A. Ayrookuzhiel's 1995 essay examining the religious heritage of Dalits, the historical relationship between Dalit traditions and Brahmanical Hinduism, and methodological questions surrounding caste, religion, and Dalit identity.
 
@@ -87,7 +87,7 @@ The essay therefore contains empirical observations and references to survey wor
 
 **Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective**
 
-***Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
+***Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
 
 Description: A. M. A. Ayrookuzhiel's essay examining how caste relations of power were religiously legitimated and delegitimated in Indian civilisation, with particular attention to Dalit historical experience.
 
@@ -105,7 +105,7 @@ The presence of references to social incidents and historical evidence does not,
 
 **Religions and Culture in Dalits' Struggle for Liberation**
 
-***Religion and Culture in Dalits' Struggle for Liberation***
+***Religions and Culture in Dalits' Struggle for Liberation***
 
 Description: A. M. A. Ayrookuzhiel's 1986 essay examining the relationship between religion, caste hierarchy, Dalit oppression, cultural subordination, protest movements, and debates surrounding Gandhi, Ambedkar, and Dalit liberation.
 
@@ -135,7 +135,7 @@ Year: 1996
 
 **The Dalits, Religions and Inter-faith Dialogue**
 
-***The Dalits, Religions and Interfaith Dialogue***
+***The Dalits, Religions and Inter-faith Dialogue***
 
 Description: A. M. A. Ayrookuzhiel's 1994 essay examining Dalit liberation, caste, religion, anti-Brahmanical traditions, and the implications of Dalit struggles for interreligious dialogue in India.
 
@@ -145,7 +145,7 @@ Year: 1994
 
 **The Role of Religions in Dalit Liberation: Some Reflections**
 
-***The Role of Religion in Dalit Liberation: Some Reflections***
+***The Role of Religions in Dalit Liberation: Some Reflections***
 
 Description: A. M. A. Ayrookuzhiel's essay examining the role of religion, caste, and political structures in Dalit liberation through a series of ten theses.
 
@@ -155,7 +155,7 @@ Year: 1994
 
 **Dalits' Challenges and Religious Systems — A People Ignored by Church History**
 
-***Dalits' Challenges to Religious Systems — A People Ignored by Church History***
+***Dalits' Challenges and Religious Systems — A People Ignored by Church History***
 
 Description: A. M. A. Ayrookuzhiel's 1989 essay examining the Dalit movement, caste contradiction, anti-Brahminical cultural resistance, the limitations of Gandhian and Left approaches, and the challenges posed to Christianity and Church history by Dalit struggles for liberation.
 
@@ -192,6 +192,8 @@ Description: A. M. A. Ayrookuzhiel's analysis of the condition of Dalits within 
 Year: 1993
 
 [Read the full text](/amaa/christian-dalits-in-revolt-full-text/).
+
+### *Essays on Dalits, Religion and Liberation II*
 
 ### *Essays on Dalits, Religion and Liberation II*
 
