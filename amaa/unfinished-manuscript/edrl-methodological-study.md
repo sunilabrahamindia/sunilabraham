@@ -53,130 +53,7 @@ The selection is not intended to represent all the essays or to establish their 
 
 ## Initial Essay Examination {#initial-examination}
 
-The following six essays have been examined as the initial selection. The observations below are based on their available full texts.
-
-### *Essays on Dalits, Religion and Liberation*
-
-**A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations**
-
-***A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations***
-
-Description: A. M. A. Ayrookuzhiel's 1995 essay examining the religious heritage of Dalits, the historical relationship between Dalit traditions and Brahmanical Hinduism, and methodological questions surrounding caste, religion, and Dalit identity.
-
-**Year:** 1995
-
-[Read the full text](/amaa/proposal-study-religious-heritage-dalits-full-text/).
-
-The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
-
-The essay therefore contains empirical observations and references to survey work, alongside historical interpretation and methodological proposals. It is particularly relevant because it discusses how the religious heritage of Dalits should be studied and identifies areas of investigation such as religious places, objects of worship, offerings, priestly roles and forms of worship.
-
-**Preliminary classification:** Mixed — empirical observations, historical interpretation and methodological proposal.
-
-**Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
-
-**Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective**
-
-***Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
-
-Description: A. M. A. Ayrookuzhiel's essay examining how caste relations of power were religiously legitimated and delegitimated in Indian civilisation, with particular attention to Dalit historical experience.
-
-**Year:** 1993
-
-[Read the full text](/amaa/religious-legitimation-delegitimations-social-relations-power-full-text/).
-
-The essay is primarily concerned with historical and conceptual analysis of the relationship between caste, religious authority and social power. It draws on religious texts, historical arguments, myths, rituals and published accounts to examine how social relations of power have been legitimised or challenged through religious traditions. It also refers to contemporary incidents and published reports, including an account of a village conflict over caste-based ritual roles.
-
-The presence of references to social incidents and historical evidence does not, by itself, establish that the essay reports original empirical field research conducted by the author.
-
-**Preliminary classification:** Primarily historical and theoretical analysis, drawing on documentary and secondary evidence.
-
-**Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
-
-**Dalits' Challenges to Religious Systems — A People Ignored by Church History**
-
-***Dalits' Challenges to Religious Systems — A People Ignored by Church History***
-
-Description: A. M. A. Ayrookuzhiel's 1989 essay examining the Dalit movement, caste contradiction, anti-Brahminical cultural resistance, the limitations of Gandhian and Left approaches, and the challenges posed to Christianity and Church history by Dalit struggles for liberation.
-
-**Year:** 1989
-
-[Read the full text](/amaa/dalits-challenges-religious-systems-full-text/).
-
-The essay examines the historical and institutional relationship between Dalits, religious systems and the Church. It draws on historical arguments, contemporary cultural-anthropological studies and published evidence. It refers, for example, to a 1985 survey in Kerala by A. K. Vakil concerning access to village temples. Ayrookuzhiel also refers to his own limited experience with bishops and clergy in connection with the study of Christian Dalits and the Wayanad tribal land struggle.
-
-The essay therefore contains references to empirical research, but much of the evidence cited is drawn from other studies and published sources. The author's reference to personal experience should not automatically be treated as a systematic empirical study.
-
-**Preliminary classification:** Primarily historical and analytical, with references to secondary empirical research and limited personal observations.
-
-**Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
-
-### *Essays on Dalits, Religion and Liberation II*
-
-**Religion, Spirituality and Aspirations of the People**
-
-***Religion, Spirituality and Aspirations of the People***
-
-Description: A. M. A. Ayrookuzhiel's 1978 essay examining people's aspirations for freedom, equality, and social justice, the perceived role of religion in relation to those aspirations, and the implications for the study of Hinduism and inter-religious dialogue.
-
-**Year:** 1978
-
-[Read the full text](/amaa/religion-spirituality-and-aspirations-of-the-people-full-text/).
-
-The essay explicitly describes a small empirical exercise undertaken to understand people's aspirations and their perceptions of the role of religion in their lives. Ayrookuzhiel states that, with the help of Mr. Venugopal Kokken, he collected accounts of personal conversations with a selected group of 16 people in Cannanore District, Kerala. The group included people from different occupations and social backgrounds, such as a slum dweller, factory watchman, tailor, weaver, merchant, housewife, nurse, teachers, an RSS member, a freedom fighter, political representatives, a rationalist and a writer.
-
-The paper is based on these personal accounts and on the author's impressions from studying the meanings of religious symbols such as Iswar, Karma and Dharma. The author also distinguishes between the accounts collected from people and the subsequent analytical discussion of their aspirations and the role of religion.
-
-**Preliminary classification:** Empirical study combined with conceptual and analytical reflection.
-
-**Methodological significance:** This essay provides an identifiable research approach based on selected personal conversations with 16 people. It is a strong candidate for detailed methodological reconstruction.
-
-**Further examination required:** Establish the selection process, conversation structure, recording and documentation procedures, treatment of the accounts and the relationship between the empirical material and the author's analysis.
-
-**The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue**
-
-***The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue***
-
-Description: A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, and reflections on Hindu-Christian dialogue, religious experience, moral values, ritual, and changing understandings of the sacred.
-
-**Year:** 1979
-
-[Read the full text](/amaa/living-hindu-popular-religious-consciousness-full-text/).
-
-The essay explicitly refers to a study conducted in Chirakkal and presents empirical evidence concerning popular religious consciousness. It examines people's understanding of religious symbols, places of worship, divine power, ritual practices, morality, purity and pollution. The text includes accounts and statements from interviewees, observations about religious practices and comparisons between different understandings of religious concepts.
-
-For example, the author reports that two thirds of the people in Chirakkal believed that temples, kavus, mandapams and taras were places where divine power was made present. The essay also records people's responses to questions about sin, merit, religious practices and the presence of divine power in places of worship.
-
-The essay repeatedly refers to empirical evidence from Chirakkal and uses the collected material as the basis for subsequent reflection on popular Hindu religious consciousness and Hindu-Christian dialogue.
-
-**Preliminary classification:** Empirical study combined with conceptual and theological analysis.
-
-**Methodological significance:** This is a strong candidate for detailed methodological reconstruction because it contains identifiable field-based evidence, interview material and analysis of people's understandings and practices.
-
-**Further examination required:** Establish the geographical and population coverage, selection of interviewees, data collection procedures, organisation of responses and analytical framework.
-
-**The State of Hinduism in 2000 A.D.—Some Emerging Trends**
-
-***The State of Hinduism in 2000 A.D.—Some Emerging Trends***
-
-Description: A. M. A. Ayrookuzhiel's 1977 essay examining secularisation, religious belief, and possible future trends in Hinduism as India entered an increasingly scientific and modern age.
-
-**Year:** 1977
-
-[Read the full text](/amaa/state-of-hinduism-in-2000-ad-full-text/).
-
-The essay states that its discussion of emerging trends is based on the results of a study of current patterns of thinking among ordinary people in villages and cities. It refers to changes in religious attitudes, the interpretation of religious symbols and the relationship between scientific knowledge and religious belief.
-
-However, the essay does not, in the passages examined so far, provide a clear account of the research design, geographical coverage, number of people studied or the procedures used to collect and analyse the evidence.
-
-**Preliminary classification:** Analytical essay referring to empirical research, with the underlying study and its methods not yet established.
-
-**Further examination required:** Identify the empirical study referred to by the author, determine whether its findings are presented in the essay and establish whether its methodology can be reconstructed from the available text.
-
-
-#### Additional Essays in the Inventory
-
-The following essays are included in the inventory. Their metadata is recorded in the same format, irrespective of whether their methodological examination has begun. The absence of a methodological assessment here does not indicate that an essay has been studied or classified.
+The essays below are arranged in the same sequence as the contents pages of the two published volumes. The separate work *Swami Anand Thirth: Untouchability, Gandhian Solution on Trial* is excluded from this methodological inventory, as specified for this exercise.
 
 ### *Essays on Dalits, Religion and Liberation*
 
@@ -190,7 +67,43 @@ Year: 1993
 
 [Read the full text](/amaa/indian-religious-heritage-social-transformation-full-text/).
 
-**Religion and Culture in Dalits' Struggle for Liberation**
+**A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations**
+
+***A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations***
+
+Description: A. M. A. Ayrookuzhiel's 1995 essay examining the religious heritage of Dalits, the historical relationship between Dalit traditions and Brahmanical Hinduism, and methodological questions surrounding caste, religion, and Dalit identity.
+
+Year: 1995
+
+[Read the full text](/amaa/proposal-study-religious-heritage-dalits-full-text/).
+
+The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
+
+The essay therefore contains empirical observations and references to survey work, alongside historical interpretation and methodological proposals. It is particularly relevant because it discusses how the religious heritage of Dalits should be studied and identifies areas of investigation such as religious places, objects of worship, offerings, priestly roles and forms of worship.
+
+**Preliminary classification:** Mixed — empirical observations, historical interpretation and methodological proposal.
+
+**Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
+
+**Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective**
+
+***Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
+
+Description: A. M. A. Ayrookuzhiel's essay examining how caste relations of power were religiously legitimated and delegitimated in Indian civilisation, with particular attention to Dalit historical experience.
+
+Year: 1993
+
+[Read the full text](/amaa/religious-legitimation-delegitimations-social-relations-power-full-text/).
+
+The essay is primarily concerned with historical and conceptual analysis of the relationship between caste, religious authority and social power. It draws on religious texts, historical arguments, myths, rituals and published accounts to examine how social relations of power have been legitimised or challenged through religious traditions. It also refers to contemporary incidents and published reports, including an account of a village conflict over caste-based ritual roles.
+
+The presence of references to social incidents and historical evidence does not, by itself, establish that the essay reports original empirical field research conducted by the author.
+
+**Preliminary classification:** Primarily historical and theoretical analysis, drawing on documentary and secondary evidence.
+
+**Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
+
+**Religions and Culture in Dalits' Struggle for Liberation**
 
 ***Religion and Culture in Dalits' Struggle for Liberation***
 
@@ -220,7 +133,7 @@ Year: 1996
 
 [Read the full text](/amaa/chinnapulayan-full-text/).
 
-**The Dalits, Religions and Interfaith Dialogue**
+**The Dalits, Religions and Inter-faith Dialogue**
 
 ***The Dalits, Religions and Interfaith Dialogue***
 
@@ -230,7 +143,7 @@ Year: 1994
 
 [Read the full text](/amaa/dalits-religions-inter-faith-dialogue-full-text/).
 
-**The Role of Religion in Dalit Liberation: Some Reflections**
+**The Role of Religions in Dalit Liberation: Some Reflections**
 
 ***The Role of Religion in Dalit Liberation: Some Reflections***
 
@@ -239,6 +152,26 @@ Description: A. M. A. Ayrookuzhiel's essay examining the role of religion, caste
 Year: 1994
 
 [Read the full text](/amaa/role-of-religion-dalit-liberation-full-text/).
+
+**Dalits' Challenges and Religious Systems — A People Ignored by Church History**
+
+***Dalits' Challenges to Religious Systems — A People Ignored by Church History***
+
+Description: A. M. A. Ayrookuzhiel's 1989 essay examining the Dalit movement, caste contradiction, anti-Brahminical cultural resistance, the limitations of Gandhian and Left approaches, and the challenges posed to Christianity and Church history by Dalit struggles for liberation.
+
+Year: 1989
+
+[Read the full text](/amaa/dalits-challenges-religious-systems-full-text/).
+
+The essay examines the historical and institutional relationship between Dalits, religious systems and the Church. It draws on historical arguments, contemporary cultural-anthropological studies and published evidence. It refers, for example, to a 1985 survey in Kerala by A. K. Vakil concerning access to village temples. Ayrookuzhiel also refers to his own limited experience with bishops and clergy in connection with the study of Christian Dalits and the Wayanad tribal land struggle.
+
+The essay therefore contains references to empirical research, but much of the evidence cited is drawn from other studies and published sources. The author's reference to personal experience should not automatically be treated as a systematic empirical study.
+
+**Preliminary classification:** Primarily historical and analytical, with references to secondary empirical research and limited personal observations.
+
+**Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
+
+### *Essays on Dalits, Religion and Liberation II*
 
 **The Dalit Church's Mission — A Dalit Response**
 
@@ -261,6 +194,75 @@ Year: 1993
 [Read the full text](/amaa/christian-dalits-in-revolt-full-text/).
 
 ### *Essays on Dalits, Religion and Liberation II*
+
+### *Essays on Dalits, Religion and Liberation II*
+
+**The State of Hinduism in 2000 A.D.—Some Emerging Trends**
+
+***The State of Hinduism in 2000 A.D.—Some Emerging Trends***
+
+Description: A. M. A. Ayrookuzhiel's 1977 essay examining secularisation, religious belief, and possible future trends in Hinduism as India entered an increasingly scientific and modern age.
+
+Year: 1977
+
+[Read the full text](/amaa/state-of-hinduism-in-2000-ad-full-text/).
+
+The essay states that its discussion of emerging trends is based on the results of a study of current patterns of thinking among ordinary people in villages and cities. It refers to changes in religious attitudes, the interpretation of religious symbols and the relationship between scientific knowledge and religious belief.
+
+However, the essay does not, in the passages examined so far, provide a clear account of the research design, geographical coverage, number of people studied or the procedures used to collect and analyse the evidence.
+
+**Preliminary classification:** Analytical essay referring to empirical research, with the underlying study and its methods not yet established.
+
+**Further examination required:** Identify the empirical study referred to by the author, determine whether its findings are presented in the essay and establish whether its methodology can be reconstructed from the available text.
+
+
+#### Additional Essays in the Inventory
+
+The following essays are included in the inventory. Their metadata is recorded in the same format, irrespective of whether their methodological examination has begun. The absence of a methodological assessment here does not indicate that an essay has been studied or classified.
+
+### *Essays on Dalits, Religion and Liberation*
+
+**Religion, Spirituality and Aspirations of the People**
+
+***Religion, Spirituality and Aspirations of the People***
+
+Description: A. M. A. Ayrookuzhiel's 1978 essay examining people's aspirations for freedom, equality, and social justice, the perceived role of religion in relation to those aspirations, and the implications for the study of Hinduism and inter-religious dialogue.
+
+Year: 1978
+
+[Read the full text](/amaa/religion-spirituality-and-aspirations-of-the-people-full-text/).
+
+The essay explicitly describes a small empirical exercise undertaken to understand people's aspirations and their perceptions of the role of religion in their lives. Ayrookuzhiel states that, with the help of Mr. Venugopal Kokken, he collected accounts of personal conversations with a selected group of 16 people in Cannanore District, Kerala. The group included people from different occupations and social backgrounds, such as a slum dweller, factory watchman, tailor, weaver, merchant, housewife, nurse, teachers, an RSS member, a freedom fighter, political representatives, a rationalist and a writer.
+
+The paper is based on these personal accounts and on the author's impressions from studying the meanings of religious symbols such as Iswar, Karma and Dharma. The author also distinguishes between the accounts collected from people and the subsequent analytical discussion of their aspirations and the role of religion.
+
+**Preliminary classification:** Empirical study combined with conceptual and analytical reflection.
+
+**Methodological significance:** This essay provides an identifiable research approach based on selected personal conversations with 16 people. It is a strong candidate for detailed methodological reconstruction.
+
+**Further examination required:** Establish the selection process, conversation structure, recording and documentation procedures, treatment of the accounts and the relationship between the empirical material and the author's analysis.
+
+**The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue**
+
+***The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue***
+
+Description: A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, and reflections on Hindu-Christian dialogue, religious experience, moral values, ritual, and changing understandings of the sacred.
+
+Year: 1979
+
+[Read the full text](/amaa/living-hindu-popular-religious-consciousness-full-text/).
+
+The essay explicitly refers to a study conducted in Chirakkal and presents empirical evidence concerning popular religious consciousness. It examines people's understanding of religious symbols, places of worship, divine power, ritual practices, morality, purity and pollution. The text includes accounts and statements from interviewees, observations about religious practices and comparisons between different understandings of religious concepts.
+
+For example, the author reports that two thirds of the people in Chirakkal believed that temples, kavus, mandapams and taras were places where divine power was made present. The essay also records people's responses to questions about sin, merit, religious practices and the presence of divine power in places of worship.
+
+The essay repeatedly refers to empirical evidence from Chirakkal and uses the collected material as the basis for subsequent reflection on popular Hindu religious consciousness and Hindu-Christian dialogue.
+
+**Preliminary classification:** Empirical study combined with conceptual and theological analysis.
+
+**Methodological significance:** This is a strong candidate for detailed methodological reconstruction because it contains identifiable field-based evidence, interview material and analysis of people's understandings and practices.
+
+**Further examination required:** Establish the geographical and population coverage, selection of interviewees, data collection procedures, organisation of responses and analytical framework.
 
 **The Church and the Study of Religion**
 
