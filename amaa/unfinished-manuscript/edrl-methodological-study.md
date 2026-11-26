@@ -57,9 +57,9 @@ The essays are listed below in the same order as they appear in the contents of 
 
 ### *Essays on Dalits, Religion and Liberation*
 
-1. [Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS](/amaa/indian-religious-heritage-social-transformation/)
+1. [Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS](/amaa/indian-religious-heritage-social-transformation-full-text/)
 
-2. [A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations](/amaa/proposal-study-religious-heritage-dalits/)
+2. [A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations](/amaa/proposal-study-religious-heritage-dalits-full-text/)
 
    The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
    
@@ -69,7 +69,7 @@ The essays are listed below in the same order as they appear in the contents of 
    
    **Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
 
-3. [Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective](/amaa/religious-legitimation-delegitimations-social-relations-power/)
+3. [Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective](/amaa/religious-legitimation-delegitimations-social-relations-power-full-text/)
 
    The essay is primarily concerned with historical and conceptual analysis of the relationship between caste, religious authority and social power. It draws on religious texts, historical arguments, myths, rituals and published accounts to examine how social relations of power have been legitimised or challenged through religious traditions. It also refers to contemporary incidents and published reports, including an account of a village conflict over caste-based ritual roles.
    
@@ -79,17 +79,17 @@ The essays are listed below in the same order as they appear in the contents of 
    
    **Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
 
-4. [Religions and Culture in Dalits' Struggle for Liberation](/amaa/religion-culture-dalits-struggle-liberation/)
+4. [Religions and Culture in Dalits' Struggle for Liberation](/amaa/religion-culture-dalits-struggle-liberation-full-text/)
 
-5. [The Religious Factor in Dalit Liberation: Some Reflections](/amaa/religious-factor-dalit-liberation/)
+5. [The Religious Factor in Dalit Liberation: Some Reflections](/amaa/religious-factor-dalit-liberation-full-text/)
 
-6. [Chinna Pulayan: The Dalit Teacher of Sankaracharya](/amaa/chinnapulayan-the-dalit-teacher-of-sankaracharya/)
+6. [Chinna Pulayan: The Dalit Teacher of Sankaracharya](/amaa/chinnapulayan-full-text/)
 
-7. [The Dalits, Religions and Inter-faith Dialogue](/amaa/dalits-religions-inter-faith-dialogue/)
+7. [The Dalits, Religions and Inter-faith Dialogue](/amaa/dalits-religions-inter-faith-dialogue-full-text/)
 
-8. [The Role of Religions in Dalit Liberation: Some Reflections](/amaa/role-of-religion-dalit-liberation/)
+8. [The Role of Religions in Dalit Liberation: Some Reflections](/amaa/role-of-religion-dalit-liberation-full-text/)
 
-9. [Dalits' Challenges and Religious Systems — A People Ignored by Church History](/amaa/dalits-challenges-religious-systems/)
+9. [Dalits' Challenges and Religious Systems — A People Ignored by Church History](/amaa/dalits-challenges-religious-systems-full-text/)
 
    The essay examines the historical and institutional relationship between Dalits, religious systems and the Church. It draws on historical arguments, contemporary cultural-anthropological studies and published evidence. It refers, for example, to a 1985 survey in Kerala by A. K. Vakil concerning access to village temples. Ayrookuzhiel also refers to his own limited experience with bishops and clergy in connection with the study of Christian Dalits and the Wayanad tribal land struggle.
    
@@ -99,13 +99,13 @@ The essays are listed below in the same order as they appear in the contents of 
    
    **Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
 
-10. [The Dalit Church's Mission — A Dalit Response](/amaa/dalit-church-mission-dalit-response/)
+10. [The Dalit Church's Mission — A Dalit Response](/amaa/dalit-church-mission-dalit-response-full-text/)
 
-11. [Christian Dalits in Revolt](/amaa/christian-dalits-in-revolt/)
+11. [Christian Dalits in Revolt](/amaa/christian-dalits-in-revolt-full-text/)
 
 ### *Essays on Dalits, Religion and Liberation II*
 
-1. [The State of Hinduism in 2000 A.D.—Some Emerging Trends](/amaa/state-of-hinduism-in-2000-ad/)
+1. [The State of Hinduism in 2000 A.D.—Some Emerging Trends](/amaa/state-of-hinduism-in-2000-ad-full-text/)
 
    The essay states that its discussion of emerging trends is based on the results of a study of current patterns of thinking among ordinary people in villages and cities. It refers to changes in religious attitudes, the interpretation of religious symbols and the relationship between scientific knowledge and religious belief.
    
@@ -115,7 +115,7 @@ The essays are listed below in the same order as they appear in the contents of 
    
    **Further examination required:** Identify the empirical study referred to by the author, determine whether its findings are presented in the essay and establish whether its methodology can be reconstructed from the available text.
 
-2. [Religion, Spirituality and Aspirations of the People](/amaa/religion-spirituality-and-aspirations-of-the-people/)
+2. [Religion, Spirituality and Aspirations of the People](/amaa/religion-spirituality-and-aspirations-of-the-people-full-text/)
 
    The essay explicitly describes a small empirical exercise undertaken to understand people's aspirations and their perceptions of the role of religion in their lives. Ayrookuzhiel states that, with the help of Mr. Venugopal Kokken, he collected accounts of personal conversations with a selected group of 16 people in Cannanore District, Kerala. The group included people from different occupations and social backgrounds, such as a slum dweller, factory watchman, tailor, weaver, merchant, housewife, nurse, teachers, an RSS member, a freedom fighter, political representatives, a rationalist and a writer.
    
@@ -145,9 +145,9 @@ The essays are listed below in the same order as they appear in the contents of 
 
 5. [Religions and the Aspirations of the People](/amaa/religions-and-the-aspirations-of-the-people/)
 
-6. [Religion: A Way of Salvation or an Ideology of Oppression?](/amaa/religion-way-salvation-ideology-oppression/)
+6. [Religion: A Way of Salvation or an Ideology of Oppression?](/amaa/religion-way-salvation-ideology-oppression-full-text/)
 
-7. [Dalit Theology: A Movement of Counter-Culture](/amaa/dalit-theology-movement-counter-culture/)
+7. [Dalit Theology: A Movement of Counter-Culture](/amaa/dalit-theology-movement-counter-culture-full-text/)
 
 8. [Dalit Liberation—Some Reflections on Their Ideological Predicament](/amaa/dalit-liberation-some-reflections-on-their-ideological-predicament/)
 
