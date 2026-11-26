@@ -190,7 +190,7 @@ The essays are listed below in the same order as they appear in the contents of 
    **Further examination required:** Locate the original memoranda, resolutions and records of the organisations and conventions mentioned in the essay to establish their chronology, demands and activities more fully.
 
 
-### Consolidated Methodological Assessment of EDRL I
+### Consolidated Methodological Assessment of *Essays on Dalits, Religion and Liberation*
 
 This assessment draws together the eleven individual essay examinations above. It considers what the essays themselves establish about research purpose, geographical and social scope, units of study, sources, evidence collection, sampling, analysis, findings and limitations. It distinguishes Ayrookuzhiel's own empirical material from empirical studies cited by him and from methodological proposals. Where the essays do not provide sufficient information, the gap is recorded rather than filled by inference.
 
@@ -226,7 +226,7 @@ The essays provide limited information about research limitations. In several ca
 
 **Overall preliminary classification**
 
-EDRL I is methodologically mixed. It contains:
+*Essays on Dalits, Religion and Liberation* is methodologically mixed. It contains:
 - essays reporting or referring to Ayrookuzhiel's own empirical observations or studies, most clearly essays 2 and 4;
 - essays containing limited field-derived or personal observational material, notably essays 3 and 9;
 - an essay analysing oral-traditional material whose collection history is not established, essay 6;
@@ -236,11 +236,11 @@ These categories describe the evidence reported in the available texts. They are
 
 **Methodological significance for further research**
 
-EDRL I offers a broad set of potential sources and subjects for studying Dalit religious life: sites of worship, deities and objects, offerings, ritual specialists, practices, oral traditions, historical memory, religious institutions, organisational records and community movements. Its most direct empirical precedents for reconstructing field methodology are the Kerala survey discussed in essay 2 and the Anekal study in essay 4. Their original records or fuller publications would be needed before their procedures could be described with confidence.
+*Essays on Dalits, Religion and Liberation* offers a broad set of potential sources and subjects for studying Dalit religious life: sites of worship, deities and objects, offerings, ritual specialists, practices, oral traditions, historical memory, religious institutions, organisational records and community movements. Its most direct empirical precedents for reconstructing field methodology are the Kerala survey discussed in essay 2 and the Anekal study in essay 4. Their original records or fuller publications would be needed before their procedures could be described with confidence.
 
-Further examination should therefore prioritise locating the underlying survey and field-study materials; identifying the sources and provenance of the oral versions in essay 6; tracing the field-study reference in essay 3 and the personal observations in essay 9; and verifying the documentary and secondary sources used throughout the volume. Only after this source recovery should the methods be compared in detail with the surviving methodology fragment and considered for adaptation or extension. Additional methods such as interviews, structured observation, mapping, photography or audio-visual documentation may be assessed for a future study, but EDRL I alone does not establish that every such method is necessary.
+Further examination should therefore prioritise locating the underlying survey and field-study materials; identifying the sources and provenance of the oral versions in essay 6; tracing the field-study reference in essay 3 and the personal observations in essay 9; and verifying the documentary and secondary sources used throughout the volume. Only after this source recovery should the methods be compared in detail with the surviving methodology fragment and considered for adaptation or extension. Additional methods such as interviews, structured observation, mapping, photography or audio-visual documentation may be assessed for a future study, but *Essays on Dalits, Religion and Liberation* alone does not establish that every such method is necessary.
 
-**Consolidated preliminary conclusion:** EDRL I contains identifiable empirical work, but the methodological detail available in the essays is uneven. Essays 2 and 4 provide the clearest evidence of the author's own field-based research; essays 3, 6 and 9 contain more limited forms of field-derived, observational or oral-traditional material; and the other essays are predominantly analytical and documentary. The volume is therefore a valuable source of methodological questions, research subjects and possible evidence types, but a complete reconstruction of its empirical methods depends on recovering sources beyond the essays themselves.
+**Consolidated preliminary conclusion:** *Essays on Dalits, Religion and Liberation* contains identifiable empirical work, but the methodological detail available in the essays is uneven. Essays 2 and 4 provide the clearest evidence of the author's own field-based research; essays 3, 6 and 9 contain more limited forms of field-derived, observational or oral-traditional material; and the other essays are predominantly analytical and documentary. The volume is therefore a valuable source of methodological questions, research subjects and possible evidence types, but a complete reconstruction of its empirical methods depends on recovering sources beyond the essays themselves.
 
 ### *Essays on Dalits, Religion and Liberation II*
 
