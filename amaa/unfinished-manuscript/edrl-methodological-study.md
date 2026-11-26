@@ -53,7 +53,7 @@ The selection is not intended to represent all the essays or to establish their 
 
 ## Initial Essay Examination {#initial-examination}
 
-The essays are listed below in the same order as they appear in the contents of each volume. Each essay appears once. The methodological observations are retained beneath the relevant essay entries for the six essays examined so far.
+The essays are listed below in the same order as they appear in the contents of each volume. Each essay appears once. The methodological observations already prepared are retained beneath the relevant entries.
 
 ### *Essays on Dalits, Religion and Liberation*
 
@@ -98,18 +98,10 @@ The essays are listed below in the same order as they appear in the contents of 
    **Preliminary classification:** Primarily historical and analytical, with references to secondary empirical research and limited personal observations.
    
    **Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
-   
-   ### *Essays on Dalits, Religion and Liberation II*
 
 10. [The Dalit Church's Mission — A Dalit Response](/amaa/dalit-church-mission-dalit-response/)
 
 11. [Christian Dalits in Revolt](/amaa/christian-dalits-in-revolt/)
-
-   ### *Essays on Dalits, Religion and Liberation II*
-   
-   ### *Essays on Dalits, Religion and Liberation II*
-   
-   ### *Essays on Dalits, Religion and Liberation II*
 
 ### *Essays on Dalits, Religion and Liberation II*
 
@@ -122,6 +114,11 @@ The essays are listed below in the same order as they appear in the contents of 
    **Preliminary classification:** Analytical essay referring to empirical research, with the underlying study and its methods not yet established.
    
    **Further examination required:** Identify the empirical study referred to by the author, determine whether its findings are presented in the essay and establish whether its methodology can be reconstructed from the available text.
+   
+   
+   #### Additional Essays in the Inventory
+   
+   The following essays are included in the inventory. Their metadata is recorded in the same format, irrespective of whether their methodological examination has begun. The absence of a methodological assessment here does not indicate that an essay has been studied or classified.
 
 2. [Religion, Spirituality and Aspirations of the People](/amaa/religion-spirituality-and-aspirations-of-the-people/)
 
