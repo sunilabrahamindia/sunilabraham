@@ -36,6 +36,7 @@ They follow the same accessibility and redirect principles as single-letter shor
 | [`/ais/`](https://sunilabraham.in/ais/) | [`/events/india-ai-impact-summit-2026/`](https://sunilabraham.in/events/india-ai-impact-summit-2026/) | India AI Impact Summit 2026 main page |
 | [`/aisd/`](https://sunilabraham.in/aisd/) | [`/events/india-ai-impact-summit-2026/#outcome-documents`](https://sunilabraham.in/events/india-ai-impact-summit-2026/#outcome-documents) | India AI Impact Summit 2026 outcome documents section |
 | [`/edrl/`](https://sunilabraham.in/edrl/) | [`/amaa/edrl/`](https://sunilabraham.in/amaa/edrl/) | Essays on Dalits, Religion and Liberation |
+| [`/edrl-ii/`](https://sunilabraham.in/edrl-ii/) | [`/amaa/edrl-ii/`](https://sunilabraham.in/amaa/edrl-ii/) | Book: Essays on Dalits, Religion and Liberation, Volume II |
 | [`/mm/`](https://sunilabraham.in/mm/) | [`/media/`](https://sunilabraham.in/media/) | Media Mentions |
 | [`/witness/`](https://sunilabraham.in/witness/) | [`/tito/witness/`](https://sunilabraham.in/tito/witness/) | The Witness |
 | [`/priorities/`](https://sunilabraham.in/priorities/) | [`/tsap/priorities/`](https://sunilabraham.in/tsap/priorities/) | TSAP Priorities |
