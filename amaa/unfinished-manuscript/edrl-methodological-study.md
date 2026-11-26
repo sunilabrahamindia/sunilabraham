@@ -55,7 +55,7 @@ The selection is not intended to represent all the essays or to establish their 
 
 The following six essays have been examined as the initial selection. The observations below are based on their available full texts.
 
-### Essays in *Essays on Dalits, Religion and Liberation*
+### *Essays on Dalits, Religion and Liberation*
 
 **A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations (1995)**
 
@@ -93,7 +93,7 @@ The essay therefore contains references to empirical research, but much of the e
 
 **Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
 
-### Essays in *Essays on Dalits, Religion and Liberation II*
+### *Essays on Dalits, Religion and Liberation II*
 
 **Religion, Spirituality and Aspirations of the People (1978)**
 
