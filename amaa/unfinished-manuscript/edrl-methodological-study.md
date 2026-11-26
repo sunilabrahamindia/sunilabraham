@@ -21,70 +21,97 @@ created: 2026-11-26
 4. [Initial Essay Examination](#initial-examination)
 5. [Preliminary Findings](#preliminary-findings)
 6. [Essay Classification](#classification)
-
-
-   The essay examines the Pulaya version of the Tottam of Pottan Teyyam and its Brahminised counterpart in which Chinnapulayan becomes Chandala Siva and Chovar is replaced by Sankaracharya. Its principal source is the orally transmitted song, presented in both versions and interpreted through its language, characters, ritual setting and changes in content. Ayrookuzhiel also draws on historical and scholarly literature, Tamil and Malayalam literary traditions, and modern Dalit poetry. He acknowledges that the song's earlier form and the extent of changes over time cannot be established with certainty. The essay does not report interviews, a systematic survey or a defined sample; the oral song is a cultural text, not evidence of fieldwork conducted for this paper.
-
-   **Preliminary classification:** Historical, textual and cultural analysis, using an oral-tradition text as its primary material.
-
-   **Methodological significance:** Shows how oral songs, ritual performance, variant versions and changes in narrative can be examined as evidence of cultural memory and social relations.
-
-   **Further examination required:** Establish the provenance, performers, locations and documentation history of the two song versions, and compare them with other recorded variants.
-
 7. [Methodological Reconstruction](#methodological-reconstruction)
-
-
-   The essay asks what Dalit struggles across religious communities mean for inter-faith dialogue. It draws on Dalit liberation literature, poems and fiction, historical arguments about religious absorption, examples of conversion and protest movements, and a reported account of discussions at international interreligious conferences. It also cites Ambedkar and other writers. The essay does not present an original empirical study or specify interviews, a survey, sampling or systematic observation. The geographical scope is India, with references to international dialogue conferences in Nairobi and Melbourne. The literary extracts and reported conference incident are cited material, not data collected through a research exercise described in the essay.
-
-   **Preliminary classification:** Reflective and analytical essay drawing on literary, historical and documentary sources.
-
-   **Methodological significance:** Treats Dalit experience across religious communities as a necessary starting point for evaluating inter-faith dialogue, and demonstrates the use of literary testimony and public records in conceptual analysis.
-
-   **Further examination required:** Trace the original sources of the conference account and the literary extracts; no fieldwork methodology can be reconstructed from this essay alone.
-
 8. [Comparative Analysis](#comparative-analysis)
-
-
-   Organised as ten theses, the essay reflects on the relationship between religion, caste, politics and Dalit liberation. It discusses historical processes, Dalit religious movements, folk traditions, saints, literature and the changing political situation. It refers to empirical studies when discussing how religious ideas are shaped by material, cultural and educational conditions, but does not identify those studies or present a specific original field investigation. The argument is supported mainly by historical interpretation, conceptual reasoning and examples of movements and traditions from different parts of India. The source edition notes that references could not be included because the book from which the article was taken could not be traced.
-
-   **Preliminary classification:** Theoretical and reflective essay drawing on historical and secondary material.
-
-   **Methodological significance:** Its proposal to reconstruct Dalit history, document movements and biographies, and study religious symbols is relevant to the wider project, but this essay does not supply a fieldwork design.
-
-   **Further examination required:** Identify the empirical studies referred to in the second thesis and recover the original publication details and references, if possible.
-
 9. [Relationship with the Unfinished Manuscript](#manuscript-relationship)
-
-
-   The author states that his brief from the Church History Association of India was to reflect on how church historians might contribute to the Dalit movement. He explicitly says that he is not presenting a historical paper; the essay first outlines the movement's ideology and challenges to the Church, then raises questions about Dalits' treatment in church history. It draws on published writings, Dalit poetry, reports of organisations and political activity, historical material, and contemporary cultural-anthropological studies. It cites A. K. Vakil's 1985 survey of 68 village temples in Kerala, none of which were accessible to Dalits. This is a secondary study cited by Ayrookuzhiel, not his own survey. He does not describe an original sample or systematic fieldwork for this essay.
-
-   **Preliminary classification:** Analytical and interpretive essay drawing on historical, literary, organisational and secondary empirical sources.
-
-   **Methodological significance:** Highlights the need to recover Dalit histories and interpret church history in relation to caste, movements and lived exclusion.
-
-   **Further examination required:** Trace the cited studies and organisational reports, and establish the underlying evidence for the author's broader claims about the Dalit movement.
-
 10. [Assessment of Additional Methods](#additional-methods)
-
-
-   The essay examines the Church's role and policies towards Dalit and tribal Christians, and the responses of Christian Dalit organisations. Ayrookuzhiel explains that he will first examine Church policy as an exercise in self-criticism and then describe recent Dalit responses. The discussion draws on historical accounts of conversion, church policies, constitutional and political developments, organisational statements, memorandums, conventions, campaigns and demands for representation and institutional reform. It gives specific examples, including the 1985 national convention of the Christian Dalit Liberation Movement and subsequent church and organisational initiatives. These are reported events and documents; the essay does not specify interviews, a survey, a sampling process or systematic field observations.
-
-   **Preliminary classification:** Historical and institutional analysis drawing on documentary evidence and reported organisational developments.
-
-   **Methodological significance:** Demonstrates the value of organisational records, policy documents, resolutions and public campaigns for studying institutional responses and collective mobilisation.
-
-   **Further examination required:** Locate the cited position papers, memorandums and organisational records; verify the chronology and details of the initiatives described.
-
 11. [Forward-looking Methodology](#forward-looking-methodology)
+12. [Working Records](#working-records)
+13. [Research Principles](#research-principles)
+14. [Immediate Work Plan](#work-plan)
 
+## Purpose and Research Question {#purpose}
 
-   The essay examines the causes of discontent among Christian Dalits, the historical development of Church policies, their effects and the forms of Dalit response. Ayrookuzhiel describes the paper as an examination of Church policy and a short account of recent Dalit responses. It draws on historical and constitutional developments, the Church's institutional arrangements, published accounts, organisational demands, memorandums, conventions and campaigns. It identifies examples of mobilisation, including the Christian Dalit Liberation Movement's 1985 national convention, regional conventions and subsequent initiatives. However, the essay does not present a defined sample of Christian Dalits, interviews or a systematic survey; the reported developments are documentary and descriptive evidence.
+The purpose of this exercise is to examine the research methodologies underlying the essays in the two volumes and establish what methodological learning can be drawn from them. The central question is: **Do the two books contain empirical studies? If so, which essays are empirical studies, and which are not?** This is the starting point. We should establish the presence and nature of empirical research before proceeding to a detailed reconstruction of the methodologies.
 
-   **Preliminary classification:** Historical, institutional and analytical essay based on documentary sources and reported organisational activity.
+## Scope and Sources {#scope}
 
-   **Methodological significance:** Offers a documentary approach to studying institutional policy, representation, collective demands and movement responses within churches.
+The study will cover the essays in:
 
-   **Further examination required:** Trace the organisational records and position papers cited, and locate any underlying studies or first-hand records that could substantiate the reported experiences.
+- [*Essays on Dalits, Religion and Liberation* (EDRL I)](/amaa/edrl/)
+- [*Essays on Dalits, Religion and Liberation II* (EDRL II)](/amaa/edrl-ii/)
+
+The linked article pages below identify all 20 essays in the order in which they appear in the two volumes. Where a separate full-text page exists, it is linked in brackets after the essay title. The study will focus primarily on these full-text pages wherever they are available. Some shorter essays do not have separate full-text pages; in those cases, the linked article page is the available working source. A main article page and its corresponding full-text page represent one essay, not two separate entries.
+
+The separate work *Swami Anand Thirth: Untouchability, Gandhian Solution on Trial*, included in the EDRL I volume, is not counted as an essay for this exercise.
+
+## Preliminary Examination {#preliminary-examination}
+
+The first stage will examine three essays from each volume, giving us an initial selection of six essays. This is a preliminary examination intended to establish whether the books contain empirical research and to identify the kinds of empirical material available for further methodological analysis.
+
+The selection is not intended to represent all the essays or to establish their final classification. If the initial six essays do not provide sufficient evidence, the examination will be extended to additional essays. The full inventory will be retained so that no essay is excluded from consideration merely because it was not part of the initial selection.
+
+## Initial Essay Examination {#initial-examination}
+
+The essays are listed below in the same order as they appear in the contents of each volume. Each essay appears once. The methodological observations already prepared are retained beneath the relevant entries.
+
+### *Essays on Dalits, Religion and Liberation*
+
+1. [Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS](/amaa/indian-religious-heritage-social-transformation/) ([Full text](/amaa/indian-religious-heritage-social-transformation-full-text/))
+
+   The author explicitly describes this paper as a personal reflection on the changing perspective of the CISRS, rather than a historical survey of the studies it conducted. It traces a shift from theological analysis of Hindu traditions towards studying religion in relation to social power, people's struggles and the humanisation of Dalits, tribals and women. The discussion draws on published historical and scholarly works, CISRS reports, earlier studies in Chirakkal and Anekal Taluk, accounts from action groups, newspaper reports and examples of religious practices and institutions.
+
+   The essay does not report an original empirical study with a defined research design, sample or data-collection procedure. It refers to earlier empirical work but provides little information about its sampling, data collection or analysis. Its main methodological contribution is the proposal to reconstruct Dalit history, record struggles and movements, document biographies, and study religious symbols and resources. It also identifies myths, songs, proverbs, rituals and festivals as material for reconstructing Dalit history.
+
+   **Preliminary classification:** Reflective, historical and analytical essay, drawing on documentary and secondary sources and referring to earlier empirical studies. It also contains a significant methodological proposal.
+
+   **Methodological significance:** The essay provides a conceptual and methodological foundation for the unfinished manuscript, particularly its emphasis on documenting community histories, struggles, religious symbols and cultural resources. It does not itself provide a fieldwork methodology that can be directly replicated.
+
+   **Further examination required:** Locate the original reports or papers on the Chirakkal and Anekal studies, particularly "Religion, Spirituality and Aspirations of the People" (1978) and "Religion, Culture and Power" (1985), as well as the relevant CISRS reports, to establish their actual research designs and methods.
+
+2. [A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations](/amaa/proposal-study-religious-heritage-dalits/) ([Full text](/amaa/proposal-study-religious-heritage-dalits-full-text/))
+
+   The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
+   
+   The essay therefore contains empirical observations and references to survey work, alongside historical interpretation and methodological proposals. It is particularly relevant because it discusses how the religious heritage of Dalits should be studied and identifies areas of investigation such as religious places, objects of worship, offerings, priestly roles and forms of worship.
+   
+   **Preliminary classification:** Mixed — empirical observations, historical interpretation and methodological proposal.
+   
+   **Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
+
+3. [Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective](/amaa/religious-legitimation-delegitimations-social-relations-power/) ([Full text](/amaa/religious-legitimation-delegitimations-social-relations-power-full-text/))
+
+   The essay is primarily concerned with historical and conceptual analysis of the relationship between caste, religious authority and social power. It draws on religious texts, historical arguments, myths, rituals and published accounts to examine how social relations of power have been legitimised or challenged through religious traditions. It also refers to contemporary incidents and published reports, including an account of a village conflict over caste-based ritual roles.
+   
+   The presence of references to social incidents and historical evidence does not, by itself, establish that the essay reports original empirical field research conducted by the author.
+   
+   **Preliminary classification:** Primarily historical and theoretical analysis, drawing on documentary and secondary evidence.
+   
+   **Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
+
+4. [Religions and Culture in Dalits' Struggle for Liberation](/amaa/religion-culture-dalits-struggle-liberation/) ([Full text](/amaa/religion-culture-dalits-struggle-liberation-full-text/))
+
+5. [The Religious Factor in Dalit Liberation: Some Reflections](/amaa/religious-factor-dalit-liberation/) ([Full text](/amaa/religious-factor-dalit-liberation-full-text/))
+
+6. [Chinna Pulayan: The Dalit Teacher of Sankaracharya](/amaa/chinnapulayan-the-dalit-teacher-of-sankaracharya/) ([Full text](/amaa/chinnapulayan-full-text/))
+
+7. [The Dalits, Religions and Inter-faith Dialogue](/amaa/dalits-religions-interfaith-dialogue/) ([Full text](/amaa/dalits-religions-inter-faith-dialogue-full-text/))
+
+8. [The Role of Religions in Dalit Liberation: Some Reflections](/amaa/role-of-religion-dalit-liberation/) ([Full text](/amaa/role-of-religion-dalit-liberation-full-text/))
+
+9. [Dalits' Challenges and Religious Systems — A People Ignored by Church History](/amaa/dalits-challenges-religious-systems/) ([Full text](/amaa/dalits-challenges-religious-systems-full-text/))
+
+   The essay examines the historical and institutional relationship between Dalits, religious systems and the Church. It draws on historical arguments, contemporary cultural-anthropological studies and published evidence. It refers, for example, to a 1985 survey in Kerala by A. K. Vakil concerning access to village temples. Ayrookuzhiel also refers to his own limited experience with bishops and clergy in connection with the study of Christian Dalits and the Wayanad tribal land struggle.
+   
+   The essay therefore contains references to empirical research, but much of the evidence cited is drawn from other studies and published sources. The author's reference to personal experience should not automatically be treated as a systematic empirical study.
+   
+   **Preliminary classification:** Primarily historical and analytical, with references to secondary empirical research and limited personal observations.
+   
+   **Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
+
+10. [The Dalit Church's Mission — A Dalit Response](/amaa/dalit-church-mission-dalit-response/) ([Full text](/amaa/dalit-church-mission-dalit-response-full-text/))
+
+11. [Christian Dalits in Revolt](/amaa/christian-dalits-in-revolt/) ([Full text](/amaa/christian-dalits-in-revolt-full-text/))
 
 ### *Essays on Dalits, Religion and Liberation II*
 
