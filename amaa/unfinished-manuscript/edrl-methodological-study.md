@@ -53,45 +53,69 @@ The selection is not intended to represent all the essays or to establish their 
 
 ## Initial Essay Examination {#initial-examination}
 
-The essays are listed below in the same order as they appear in the contents of each volume. Each essay appears once. The methodological observations already prepared are retained beneath the relevant entries.
+The essays are listed below in the same order as they appear in the contents of each volume. Each essay appears once. The observations below are based on examination of the complete full-text pages linked for these five essays. Where the author does not specify a research procedure, it is recorded as such rather than inferred.
 
 ### *Essays on Dalits, Religion and Liberation*
 
 1. [Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS](/amaa/indian-religious-heritage-social-transformation/) ([Full text](/amaa/indian-religious-heritage-social-transformation-full-text/))
 
-   The author explicitly describes this paper as a personal reflection on the changing perspective of the CISRS, rather than a historical survey of the studies it conducted. It traces a shift from theological analysis of Hindu traditions towards studying religion in relation to social power, people's struggles and the humanisation of Dalits, tribals and women. The discussion draws on published historical and scholarly works, CISRS reports, earlier studies in Chirakkal and Anekal Taluk, accounts from action groups, newspaper reports and examples of religious practices and institutions.
+   The author explicitly presents this paper as a personal reflection on the changing perspective of the CISRS, not as a historical survey of the studies it conducted. Its purpose is to trace the shift from theological analysis of Hindu traditions towards examining religion in relation to social power, people's struggles and the humanisation of Dalits, tribals and women. It draws on published historical and scholarly works, CISRS reports, accounts of action groups, newspaper reports and references to earlier studies in Chirakkal and Anekal Taluk.
 
-   The essay does not report an original empirical study with a defined research design, sample or data-collection procedure. It refers to earlier empirical work but provides little information about its sampling, data collection or analysis. Its main methodological contribution is the proposal to reconstruct Dalit history, record struggles and movements, document biographies, and study religious symbols and resources. It also identifies myths, songs, proverbs, rituals and festivals as material for reconstructing Dalit history.
+   The paper does not report an original empirical study. It gives no research design, defined population or sample, data-collection procedure or analysis for the studies it mentions. Its methodological contribution is its proposal to reconstruct Dalit history through accounts of struggles and movements, biographies, religious symbols, myths, songs, proverbs, rituals and festivals.
 
-   **Preliminary classification:** Reflective, historical and analytical essay, drawing on documentary and secondary sources and referring to earlier empirical studies. It also contains a significant methodological proposal.
+   **Preliminary classification:** Reflective, historical and analytical essay based on documentary and secondary sources, with references to earlier empirical studies and a methodological proposal.
 
-   **Methodological significance:** The essay provides a conceptual and methodological foundation for the unfinished manuscript, particularly its emphasis on documenting community histories, struggles, religious symbols and cultural resources. It does not itself provide a fieldwork methodology that can be directly replicated.
+   **Methodological significance:** Establishes the importance of community histories, struggles and cultural resources as evidence for the unfinished manuscript, but does not provide a directly replicable fieldwork design.
 
-   **Further examination required:** Locate the original reports or papers on the Chirakkal and Anekal studies, particularly "Religion, Spirituality and Aspirations of the People" (1978) and "Religion, Culture and Power" (1985), as well as the relevant CISRS reports, to establish their actual research designs and methods.
+   **Further examination required:** Locate the original Chirakkal and Anekal studies and relevant CISRS reports to establish their geographical coverage, populations, research procedures and findings.
 
 2. [A Proposal for the Study of Religious Heritage of the Dalits: Some Methodological Considerations](/amaa/proposal-study-religious-heritage-dalits/) ([Full text](/amaa/proposal-study-religious-heritage-dalits-full-text/))
 
-   The essay contains first-person references to Ayrookuzhiel's survey of the religious situation in Kerala. He describes observations concerning caste-specific places of worship, the relationship between different caste communities and the distribution of particular forms of worship. For example, he writes that his survey found that each caste had its own temple or shrine and that there was little rapport across caste communities. He also refers to findings concerning centres of Naga worship, tree worship and Chattan Seva around certain Nambudiri illams.
-   
-   The essay therefore contains empirical observations and references to survey work, alongside historical interpretation and methodological proposals. It is particularly relevant because it discusses how the religious heritage of Dalits should be studied and identifies areas of investigation such as religious places, objects of worship, offerings, priestly roles and forms of worship.
-   
-   **Preliminary classification:** Mixed — empirical observations, historical interpretation and methodological proposal.
-   
-   **Further examination required:** The available text does not provide a complete account of the survey design, geographical coverage, number of sites examined, data collection procedures or analysis. These details must not be inferred without further evidence.
+   This paper sets out how the religious heritage of Dalits should be studied, with the stated aim of strengthening their religious identity. It also reports the author's own survey and observations in Kerala. He describes caste-specific places of worship, deities and objects of worship, offerings, priestly roles, ritual practices and the relationship between Dalit shrines and caste-Hindu institutions. He refers, for example, to his survey findings on Naga worship, tree worship and Chattan Seva around certain Nambudiri illams. The geographical setting is Kerala, but the precise survey area and coverage are not stated.
+
+   The evidence therefore includes first-person empirical observations, alongside historical interpretation, published sources and a proposed research programme. The essay does not specify the number or selection of sites, the people consulted, data-collection instruments, dates of fieldwork or procedures for analysing the material. Its discussion of folk songs, myths, ritual rights and historical evidence is principally a proposal for further investigation, not a description of a completed systematic study.
+
+   **Preliminary classification:** Mixed — empirical survey observations, historical and interpretive analysis, and an explicit methodological proposal.
+
+   **Methodological significance:** Directly relevant to the unfinished manuscript's study of religious places, objects, offerings, ritual specialists, worship practices and the historical relationship between communities.
+
+   **Further examination required:** Recover the underlying survey records or related publications to establish its geographical coverage, site selection, evidence collection and analysis.
 
 3. [Religious Legitimation and Delegitimation of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective](/amaa/religious-legitimation-delegitimations-social-relations-power/) ([Full text](/amaa/religious-legitimation-delegitimations-social-relations-power-full-text/))
 
-   The essay is primarily concerned with historical and conceptual analysis of the relationship between caste, religious authority and social power. It draws on religious texts, historical arguments, myths, rituals and published accounts to examine how social relations of power have been legitimised or challenged through religious traditions. It also refers to contemporary incidents and published reports, including an account of a village conflict over caste-based ritual roles.
-   
-   The presence of references to social incidents and historical evidence does not, by itself, establish that the essay reports original empirical field research conducted by the author.
-   
-   **Preliminary classification:** Primarily historical and theoretical analysis, drawing on documentary and secondary evidence.
-   
-   **Further examination required:** Establish whether any parts of the argument are based on original field observations or research not explicitly described in the essay.
+   The essay examines how religious texts, doctrines, myths and ritual practices have legitimised caste relations of power, and how counter-traditions have challenged them. Its scope is primarily historical and conceptual, drawing on religious and philosophical texts, published scholarship, accounts of Buddhist and other anti-caste traditions, folk narratives and ritual practices. It also uses contemporary examples, including a newspaper report about a caste-based ritual boycott in Karnataka. The author separately recounts an incident involving a Dalit postman which he says he learnt of during his field study in the Malabar region.
+
+   The Malabar incident is a first-person reference to field-based knowledge, but the essay does not describe a research design, a defined population, systematic data collection or sampling. The geographical and community references vary across the historical discussion and illustrative cases; no single study population is defined. The argument is developed through historical, textual and interpretive comparison rather than a reported analysis of a systematically collected dataset.
+
+   **Preliminary classification:** Historical and theoretical analysis using documentary, literary and secondary sources, with limited field-based and contemporary illustrative material.
+
+   **Methodological significance:** Shows how religious texts, myths, rituals, reported conflicts and lived incidents can be brought together to examine the religious legitimation and contestation of social power.
+
+   **Further examination required:** Identify the Malabar field study and establish whether it generated further observations or records. Trace the original sources behind the reported incidents and historical examples.
 
 4. [Religions and Culture in Dalits' Struggle for Liberation](/amaa/religion-culture-dalits-struggle-liberation/) ([Full text](/amaa/religion-culture-dalits-struggle-liberation-full-text/))
 
+   The essay analyses the religio-cultural dimensions of Dalit oppression and liberation, combining historical discussion with an examination of changes in social relations and religious practice. Its geographical argument is broad, drawing on examples and published studies from different parts of India. Importantly, the author explicitly refers to his own study of the power dimensions of Hindu village religion in 20 villages in Anekal Taluk, Karnataka, where Dalits constituted more than 35 per cent of the population. He reports observations concerning different categories of gods, priests and offerings, precedence in religious processions, and Dalit roles in death and funeral ceremonies. The essay also draws on published work by Stephen Fuchs, Louis Dumont, David Pocock and others, as well as historical sources and folk traditions.
+
+   The Anekal study is an identifiable empirical component, but the essay does not specify how the 20 villages were selected, the people or sites examined within them, the data-collection methods, the period of fieldwork or the analytical procedure. Other village examples are drawn from cited studies and must not be attributed to the author's own fieldwork.
+
+   **Preliminary classification:** Historical and analytical essay incorporating the author's own village study and secondary empirical research.
+
+   **Methodological significance:** Particularly relevant for examining village-level religious organisation, ritual roles, caste relations and the relationship between religious practices and social power.
+
+   **Further examination required:** Locate the original Anekal study, especially the paper cited in the notes as "Religion: A Way of Salvation or an Ideology of Oppression", to reconstruct its research design and verify the findings from the 20 villages.
+
 5. [The Religious Factor in Dalit Liberation: Some Reflections](/amaa/religious-factor-dalit-liberation/) ([Full text](/amaa/religious-factor-dalit-liberation-full-text/))
+
+   This essay considers the role and limits of religion in Dalit liberation, the relationship between religious consciousness and material conditions, the need for Dalit solidarity, and anti-caste resources within Indian religious traditions. It uses Dalit poetry and literature, historical accounts, examples of religious movements and saints, and references to published scholarship. It also refers generally to empirical studies concerning the social meanings of concepts such as Karma, rebirth, Swadharma and Swadhikara, but does not identify or describe those studies in sufficient detail to reconstruct them.
+
+   The essay does not report original fieldwork, interviews, a survey or a defined study population. Its geographical scope is broadly India, and its unit of analysis is the relationship between religious ideas, cultural consciousness and Dalit social and political conditions rather than a sampled community or set of sites. No data-collection or sampling procedure is specified.
+
+   **Preliminary classification:** Reflective and conceptual analysis drawing on Dalit literature, historical material and secondary scholarship, with references to empirical research not described in the essay.
+
+   **Methodological significance:** Highlights the need to analyse religious ideas alongside material, educational and political conditions, and to consider Dalit experiences across religious traditions.
+
+   **Further examination required:** Identify the empirical studies referred to in the essay and trace the sources of its literary and historical examples.
 
 6. [Chinna Pulayan: The Dalit Teacher of Sankaracharya](/amaa/chinnapulayan-the-dalit-teacher-of-sankaracharya/) ([Full text](/amaa/chinnapulayan-full-text/))
 
@@ -100,14 +124,6 @@ The essays are listed below in the same order as they appear in the contents of 
 8. [The Role of Religions in Dalit Liberation: Some Reflections](/amaa/role-of-religion-dalit-liberation/) ([Full text](/amaa/role-of-religion-dalit-liberation-full-text/))
 
 9. [Dalits' Challenges and Religious Systems — A People Ignored by Church History](/amaa/dalits-challenges-religious-systems/) ([Full text](/amaa/dalits-challenges-religious-systems-full-text/))
-
-   The essay examines the historical and institutional relationship between Dalits, religious systems and the Church. It draws on historical arguments, contemporary cultural-anthropological studies and published evidence. It refers, for example, to a 1985 survey in Kerala by A. K. Vakil concerning access to village temples. Ayrookuzhiel also refers to his own limited experience with bishops and clergy in connection with the study of Christian Dalits and the Wayanad tribal land struggle.
-   
-   The essay therefore contains references to empirical research, but much of the evidence cited is drawn from other studies and published sources. The author's reference to personal experience should not automatically be treated as a systematic empirical study.
-   
-   **Preliminary classification:** Primarily historical and analytical, with references to secondary empirical research and limited personal observations.
-   
-   **Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
 
 10. [The Dalit Church's Mission — A Dalit Response](/amaa/dalit-church-mission-dalit-response/) ([Full text](/amaa/dalit-church-mission-dalit-response-full-text/))
 
@@ -118,37 +134,37 @@ The essays are listed below in the same order as they appear in the contents of 
 1. [The State of Hinduism in 2000 A.D.—Some Emerging Trends](/amaa/state-of-hinduism-in-2000-ad/) ([Full text](/amaa/state-of-hinduism-in-2000-ad-full-text/))
 
    The essay states that its discussion of emerging trends is based on the results of a study of current patterns of thinking among ordinary people in villages and cities. It refers to changes in religious attitudes, the interpretation of religious symbols and the relationship between scientific knowledge and religious belief.
-   
+
    However, the essay does not, in the passages examined so far, provide a clear account of the research design, geographical coverage, number of people studied or the procedures used to collect and analyse the evidence.
-   
+
    **Preliminary classification:** Analytical essay referring to empirical research, with the underlying study and its methods not yet established.
-   
+
    **Further examination required:** Identify the empirical study referred to by the author, determine whether its findings are presented in the essay and establish whether its methodology can be reconstructed from the available text.
 
 2. [Religion, Spirituality and Aspirations of the People](/amaa/religion-spirituality-and-aspirations-of-the-people/) ([Full text](/amaa/religion-spirituality-and-aspirations-of-the-people-full-text/))
 
    The essay explicitly describes a small empirical exercise undertaken to understand people's aspirations and their perceptions of the role of religion in their lives. Ayrookuzhiel states that, with the help of Mr. Venugopal Kokken, he collected accounts of personal conversations with a selected group of 16 people in Cannanore District, Kerala. The group included people from different occupations and social backgrounds, such as a slum dweller, factory watchman, tailor, weaver, merchant, housewife, nurse, teachers, an RSS member, a freedom fighter, political representatives, a rationalist and a writer.
-   
+
    The paper is based on these personal accounts and on the author's impressions from studying the meanings of religious symbols such as Iswar, Karma and Dharma. The author also distinguishes between the accounts collected from people and the subsequent analytical discussion of their aspirations and the role of religion.
-   
+
    **Preliminary classification:** Empirical study combined with conceptual and analytical reflection.
-   
+
    **Methodological significance:** This essay provides an identifiable research approach based on selected personal conversations with 16 people. It is a strong candidate for detailed methodological reconstruction.
-   
+
    **Further examination required:** Establish the selection process, conversation structure, recording and documentation procedures, treatment of the accounts and the relationship between the empirical material and the author's analysis.
 
 3. [The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue](/amaa/living-hindu-popular-religious-consciousness/) ([Full text](/amaa/living-hindu-popular-religious-consciousness-full-text/))
 
    The essay explicitly refers to a study conducted in Chirakkal and presents empirical evidence concerning popular religious consciousness. It examines people's understanding of religious symbols, places of worship, divine power, ritual practices, morality, purity and pollution. The text includes accounts and statements from interviewees, observations about religious practices and comparisons between different understandings of religious concepts.
-   
+
    For example, the author reports that two thirds of the people in Chirakkal believed that temples, kavus, mandapams and taras were places where divine power was made present. The essay also records people's responses to questions about sin, merit, religious practices and the presence of divine power in places of worship.
-   
+
    The essay repeatedly refers to empirical evidence from Chirakkal and uses the collected material as the basis for subsequent reflection on popular Hindu religious consciousness and Hindu-Christian dialogue.
-   
+
    **Preliminary classification:** Empirical study combined with conceptual and theological analysis.
-   
+
    **Methodological significance:** This is a strong candidate for detailed methodological reconstruction because it contains identifiable field-based evidence, interview material and analysis of people's understandings and practices.
-   
+
    **Further examination required:** Establish the geographical and population coverage, selection of interviewees, data collection procedures, organisation of responses and analytical framework.
 
 4. [The Church and the Study of Religion](/amaa/the-church-and-the-study-of-religion/)
