@@ -173,6 +173,155 @@ However, the essay does not, in the passages examined so far, provide a clear ac
 
 **Further examination required:** Identify the empirical study referred to by the author, determine whether its findings are presented in the essay and establish whether its methodology can be reconstructed from the available text.
 
+
+#### Additional Essays in the Inventory
+
+The following essays are included in the inventory. Their metadata is recorded in the same format, irrespective of whether their methodological examination has begun. The absence of a methodological assessment here does not indicate that an essay has been studied or classified.
+
+### *Essays on Dalits, Religion and Liberation*
+
+**Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS (1993)**
+
+***Indian Religious Heritage and Social Transformation: Change of Perspective within the CISRS***
+
+Description: A. M. A. Ayrookuzhiel's essay examining changing approaches within the CISRS towards Indian religious traditions, social transformation, caste, and Dalit perspectives.
+
+Year: 1993
+
+[Read the full text](/amaa/indian-religious-heritage-social-transformation-full-text/).
+
+**Religion and Culture in Dalits' Struggle for Liberation (1986)**
+
+***Religion and Culture in Dalits' Struggle for Liberation***
+
+Description: A. M. A. Ayrookuzhiel's 1986 essay examining the relationship between religion, caste hierarchy, Dalit oppression, cultural subordination, protest movements, and debates surrounding Gandhi, Ambedkar, and Dalit liberation.
+
+Year: 1986
+
+[Read the full text](/amaa/religion-culture-dalits-struggle-liberation-full-text/).
+
+**The Religious Factor in Dalit Liberation: Some Reflections (1996)**
+
+***The Religious Factor in Dalit Liberation: Some Reflections***
+
+Description: A. M. A. Ayrookuzhiel's essay examining the relationship between religion, caste, and social change in Dalit liberation, arguing for the limits of religious reform and the need for political transformation.
+
+Year: 1996
+
+[Read the full text](/amaa/religious-factor-dalit-liberation-full-text/).
+
+**Chinna Pulayan: The Dalit Teacher of Sankaracharya (1996)**
+
+***Chinna Pulayan: The Dalit Teacher of Sankaracharya***
+
+Description: A. M. A. Ayrookuzhiel's study of the Pulaya Tottam of Pottan Teyyam and its Brahminised Sankaracharya variant, examining how the two versions frame caste, ritual memory, and argument.
+
+Year: 1996
+
+[Read the full text](/amaa/chinnapulayan-full-text/).
+
+**The Dalits, Religions and Interfaith Dialogue (1994)**
+
+***The Dalits, Religions and Interfaith Dialogue***
+
+Description: A. M. A. Ayrookuzhiel's 1994 essay examining Dalit liberation, caste, religion, anti-Brahmanical traditions, and the implications of Dalit struggles for interreligious dialogue in India.
+
+Year: 1994
+
+[Read the full text](/amaa/dalits-religions-inter-faith-dialogue-full-text/).
+
+**The Role of Religion in Dalit Liberation: Some Reflections (1994)**
+
+***The Role of Religion in Dalit Liberation: Some Reflections***
+
+Description: A. M. A. Ayrookuzhiel's essay examining the role of religion, caste, and political structures in Dalit liberation through a series of ten theses.
+
+Year: 1994
+
+[Read the full text](/amaa/role-of-religion-dalit-liberation-full-text/).
+
+**The Dalit Church's Mission — A Dalit Response (1996)**
+
+***The Dalit Church's Mission — A Dalit Response***
+
+Description: A. M. A. Ayrookuzhiel's 1996 essay examining the relationship between Christian mission and Dalit liberation, the role of churches in economic, political, and religious empowerment, and debates concerning caste, conversion, Hindu reform, and Dalit dignity.
+
+Year: 1996
+
+[Read the full text](/amaa/dalit-church-mission-dalit-response-full-text/).
+
+**Christian Dalits in Revolt (1993)**
+
+***Christian Dalits in Revolt***
+
+Description: A. M. A. Ayrookuzhiel's analysis of the condition of Dalits within Indian Christianity, examining church policy, caste structures, political developments, and emerging Dalit responses.
+
+Year: 1993
+
+[Read the full text](/amaa/christian-dalits-in-revolt-full-text/).
+
+### *Essays on Dalits, Religion and Liberation II*
+
+**The Church and the Study of Religion (1981)**
+
+***The Church and the Study of Religion***
+
+Description: An article by A. M. A. Ayrookuzhiel examining how religion should be studied from the perspective of the poor, with particular reference to the Hindu religious tradition.
+
+Year: 1981
+
+[Read the article](/amaa/the-church-and-the-study-of-religion/).
+
+**Religions and the Aspirations of the People (1983)**
+
+***Religions and the Aspirations of the People***
+
+Description: An article by A. M. A. Ayrookuzhiel examining how religions can serve established power or the aspirations of poor, marginalised and oppressed people.
+
+Year: 1983
+
+[Read the article](/amaa/religions-and-the-aspirations-of-the-people/).
+
+**Religion: A Way of Salvation or an Ideology of Oppression? (1985)**
+
+***Religion: A Way of Salvation or an Ideology of Oppression?***
+
+Description: A. M. A. Ayrookuzhiel's empirical study of Hindu village religion in Sarjapura Hobli, examining how land, caste, worship, festivals and rites of passage reproduce social power and exclusion.
+
+Year: 1985
+
+[Read the article](/amaa/religion-way-salvation-ideology-oppression/).
+
+**Dalit Theology: A Movement of Counter-Culture (1988)**
+
+***Dalit Theology: A Movement of Counter-Culture***
+
+Description: A. M. A. Ayrookuzhiel's essay examining Dalit theology as a counter-cultural movement shaped by experiences of dependency, exclusion, resistance, and the recovery of Dalit identity.
+
+Year: 1988
+
+[Read the full text](/amaa/dalit-theology-movement-counter-culture-full-text/).
+
+**Dalit Liberation—Some Reflections on Their Ideological Predicament (1988)**
+
+***Dalit Liberation—Some Reflections on Their Ideological Predicament***
+
+Description: An article by A. M. A. Ayrookuzhiel examining the ideological divide between Gandhian integration and Ambedkarite independent struggle regarding Dalit liberation.
+
+Year: 1988
+
+[Read the article](/amaa/dalit-liberation-some-reflections-on-their-ideological-predicament/).
+
+**The Ideological Nature of the Emerging Dalit Consciousness (1990)**
+
+***The Ideological Nature of the Emerging Dalit Consciousness***
+
+Description: A. M. A. Ayrookuzhiel examines Dalit consciousness as an emerging ideological and political force, tracing its roots in historical oppression, caste contradiction, and counter-cultural traditions.
+
+Year: 1990
+
+[Read the article](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/).
+
 ## Preliminary Findings {#preliminary-findings}
 
 The initial examination establishes that both volumes contain material relevant to empirical research, although the nature and extent of that material differ between essays.
