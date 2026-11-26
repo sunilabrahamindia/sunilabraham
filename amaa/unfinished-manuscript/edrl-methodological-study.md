@@ -356,6 +356,79 @@ Further examination should therefore prioritise locating the underlying survey a
    **Methodological significance:** Illustrates how official records, socio-economic research, movement documents, slogans, poetry and folk traditions can be analysed together to understand the emergence of political consciousness. It also points to the importance of reconstructing Dalit history through community traditions and material evidence, while showing the limits of making broad claims from selectively cited secondary sources.
 
    **Further examination required:** Identify and examine the contemporary cultural-anthropological studies to which the author refers. Trace the original government reports, census and crime statistics, Sivanandan's Kerala research, the report quoted from *Voice of the Weak*, and the cited poetry and movement documents. Establish their original methods and contexts, and distinguish the evidence directly presented in this essay from the author's broader historical and ideological interpretation.
+
+### Consolidated Methodological Assessment of *Essays on Dalits, Religion and Liberation II*
+
+This assessment draws together the nine individual essay examinations above. It considers what the essays establish about research purpose, geographical and social scope, units of study, sources, evidence collection, sampling, analysis, findings and limitations. It distinguishes Ayrookuzhiel's own empirical work from studies cited by him, reported events and methodological proposals. Where the essays do not provide sufficient information, the gap is recorded rather than filled by inference.
+
+**Research purposes and questions**
+
+The essays address related but distinct questions concerning popular religious consciousness, people's aspirations, the relationship between religion and social power, the Church's approach to the study of religion, Dalit liberation and the emergence of Dalit political and cultural consciousness. Some examine how ordinary people understand religious beliefs, symbols and practices; others consider how religious institutions and traditions relate to caste, inequality and the aspirations of oppressed communities.
+
+These are not all empirical research reports. Essays 2, 3 and 6 present identifiable empirical material, while essay 1 refers to studies whose details are not supplied. Essay 4 advances a methodological and theological argument about how religion should be studied. Essay 5 explicitly describes its own discussion as impressionistic in the absence of systematic research. Essays 7, 8 and 9 are primarily historical, documentary, theological or ideological analyses drawing on published evidence. Their arguments should not retrospectively be treated as findings from a common empirical research programme.
+
+**Geographical and social scope**
+
+The geographical scope ranges from specific local studies to national discussions. The most clearly identified empirical settings are Cannanore District, including Chirakkal, in Kerala, and Sarjapura Hobli in Anekal Taluk, Bangalore district, Karnataka. Essay 1 refers broadly to villages and cities, with examples from different parts of India, but does not identify the locations of the study or surveys it mentions. The remaining essays draw on examples and sources from Kerala and other parts of India without defining a single study area.
+
+The social groups and units examined vary. Essay 2 presents accounts of personal conversations with 16 selected people from different occupations and social positions in Cannanore District. Essay 3 examines popular Hindu religious consciousness in Chirakkal. Essay 6 studies households and caste groups in five villages and religious and cultural life across 20 villages. Other essays consider religious institutions, movements, Dalit communities, cultural traditions, political organisations and documentary records. The essays do not consistently define a research population or explain how people, households, villages, institutions or documents were selected.
+
+**Sources and empirical material**
+
+The volume draws on personal conversations, respondents' statements, survey tables, descriptions of religious practices, village-level observations, official statistics, government reports, historical and scholarly publications, newspapers, movement documents, poetry, folk traditions and religious texts.
+
+The clearest accounts of Ayrookuzhiel's own empirical work occur in essays 2, 3 and 6. Essay 2 reports accounts of personal conversations with a selected group of 16 people in Cannanore District. Essay 3 describes a study of popular Hindu religious consciousness in Chirakkal and presents respondents' statements, thematic discussions and proportions. Essay 6 reports an economic survey of five randomly selected villages, with tables covering 425 families, and a separate religio-cultural study based on observations in 20 villages.
+
+Essay 1 states that the author is drawing on a study of current patterns of thinking among ordinary people in villages and cities. It also refers to surveys suggesting that about 80 per cent of people in some areas no longer believe in evil spirits, and to a study of villagers' religious attitudes. However, the underlying studies are not identified sufficiently to establish their relationship to the examples or to reconstruct their methods.
+
+Essay 5 uses the 1983 Dalit pilgrimage march from Trivandrum to Guruvayur and historical examples, but explicitly says that there was no systematic study of the social interests served by religions and characterises its own discussion as impressionistic. Essays 7, 8 and 9 rely substantially on published empirical research, official records, historical material, cultural sources and movement documents. For example, essay 8 cites A. K. Vakil's 1985 survey of 68 Kerala village temples and research by P. Sivanandan. These are studies by other researchers, not Ayrookuzhiel's own fieldwork.
+
+**Collection, sampling and analysis**
+
+The descriptions of evidence collection are uneven.
+
+Essay 2 identifies 16 people and describes the material as accounts of personal conversations. It does not explain how the participants were selected, when or under what conditions the conversations took place, whether common prompts were used, how the accounts were recorded or translated, or how they were compared and interpreted. The separate 90 per cent claim concerning belief in religious concepts and symbolic techniques is not methodologically linked to this group and should not be treated as a finding from those 16 conversations.
+
+Essay 3 identifies Chirakkal as the study area and presents respondents' statements and thematic groupings. It reports that two thirds of the people considered certain worship places to be places where divine power is made present, while one third regarded them as symbols that help worshippers focus on a formless power. The essay does not provide the number of respondents, the denominator for these proportions, participant selection, fieldwork dates or a detailed account of how responses were collected and analysed. It refers readers to a forthcoming book on popular religion in Chirakkal for a fuller account.
+
+Essay 6 gives the most detailed research design in the volume. It distinguishes an economic profile of five randomly selected villages from a religio-cultural profile based on observations in 20 villages in the same area. The economic tables cover 425 families. The second component describes caste settlement patterns, places of worship, religious institutions, festivals, ritual roles and other practices, including specific village accounts. The essay does not, however, explain the sampling frame or random selection procedure for the five villages, the survey dates or instrument, the composition of the research team, or the procedures for recording and analysing the survey data. Nor does it fully describe the observation protocol, duration or selection of particular sites and events in the 20-village component. The two components should not be conflated or assumed to have identical coverage.
+
+The other essays do not describe a systematic original interview, survey or sampling procedure. Their analytical approaches include historical interpretation, examination of religious and cultural material, analysis of official and institutional documents, and comparison of social and political arguments. The procedures by which sources were selected and claims tested are generally not set out in a reproducible form.
+
+**Findings, limitations and contribution**
+
+The essays collectively examine the relationship between religious consciousness, social power and people's aspirations. They demonstrate the importance of studying religion beyond formal doctrine and institutional accounts, through ordinary people's explanations, symbols, rituals, sacred places and experiences. They also consider the role of religious institutions and cultural traditions in reproducing or challenging caste relations.
+
+The empirical material makes different contributions. Essay 2 brings together accounts of people's aspirations and their own understandings of religion from a socially varied group. Essay 3 explores popular religious consciousness through beliefs, sacred places, ritual, moral values and purity. Essay 6 connects economic relations and caste structure with religious institutions, festivals, ritual participation and village-level practices. Essay 4 provides a framework for linking structural relations of power with the meanings and symbols through which people understand their world.
+
+The principal limitation for methodological reconstruction is the lack of procedural detail. In essays 2 and 3, participant selection, fieldwork arrangements and analysis are insufficiently described. In essay 3, the reported proportions cannot be assessed without their denominators and underlying records. In essay 6, the broad design and coverage are visible, but important details of sampling, survey administration and observation remain unavailable. Essay 1's underlying studies and figures also require verification. These gaps constrain reconstruction; they do not establish that the research was not conducted.
+
+**Overall preliminary classification**
+
+*Essays on Dalits, Religion and Liberation II* is methodologically mixed. It contains:
+
+- an identifiable qualitative exercise based on accounts of personal conversations with 16 people, essay 2;
+- an empirical study of popular Hindu religious consciousness in Chirakkal, essay 3;
+- an empirical field study combining an economic survey of five randomly selected villages with religio-cultural observations across 20 villages, essay 6;
+- an essay referring to an underlying study and other surveys whose sources and procedures are not sufficiently identified, essay 1;
+- an impressionistic assessment based on a contemporary event and historical examples, essay 5;
+- a methodological and theoretical argument proposing how religion should be studied, essay 4;
+- essays relying mainly on secondary empirical research, official documents, historical and cultural material, and theological or ideological analysis, essays 7, 8 and 9.
+
+These categories describe what the available essays report. They do not imply that the analytical essays lack empirical relevance. Several draw on research conducted by others or discuss social practices through published records. The distinction is whether an essay reports an identifiable research exercise conducted by the author and provides enough information to establish its scope and procedures.
+
+**Methodological significance for further research**
+
+*Essays on Dalits, Religion and Liberation II* offers useful precedents for studying popular religious life. The conversations in essay 2 and the Chirakkal study in essay 3 foreground people's own accounts, beliefs, interpretations and practices. The Anekal study in essay 6 provides the most developed example in this volume of combining household economic information with observations of religious institutions, sacred spaces, festivals, ritual roles and caste relations.
+
+Essay 4 offers a broader framework that connects structural relations of power with the symbolic and experiential dimensions of religion. The other essays identify additional materials for research, including institutional records, social movements, official documents, poetry, folk traditions and historical accounts.
+
+Further examination should prioritise recovering the underlying records or fuller publications for the 16 conversations in essay 2, the Chirakkal study in essay 3, and the Anekal survey and observations in essay 6. The study and surveys mentioned in essay 1 should also be identified and verified. The sources used in the other essays should be traced where they may contribute to the reconstruction of Dalit religious history and social experience.
+
+Only after this source recovery should the methods be compared in detail with the surviving methodology fragment and considered for adaptation or extension. Additional methods may be assessed for a future study, but the essays alone do not establish that every possible method is necessary.
+
+**Consolidated preliminary conclusion:** *Essays on Dalits, Religion and Liberation II* contains three clearly identifiable accounts of Ayrookuzhiel's empirical work: the conversations with 16 people in essay 2, the study of popular religious consciousness in Chirakkal in essay 3, and the combined economic survey and religio-cultural observations in essay 6. Essay 1 refers to empirical research whose underlying sources and procedures remain unidentified. The other essays are primarily methodological, impressionistic, historical, documentary, theological or ideological in character, or rely on empirical studies conducted by others. The volume is therefore an important source for reconstructing Ayrookuzhiel's approach to studying popular religion, but a fuller account of the empirical methods depends on recovering the underlying studies and field records.
+
 ## Preliminary Findings {#preliminary-findings}
 
 The initial examination establishes that both volumes contain material relevant to empirical research, although the nature and extent of that material differ between essays.
