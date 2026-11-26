@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Methodological Study of Essays in Essays on Dalits I and II"
-description: "An examination of the empirical research and methodological approaches in Essays on Dalits, Religion and Liberation and its second volume, to inform the research methodology for the unfinished manuscript of A. M. A. Ayrookuzhiel."
+title: "Methodological Study of Essays in Essays on Dalits, Religion and Liberation and Essays on Dalits, Religion and Liberation II"
+description: "An examination of the empirical research and methodological approaches in Essays on Dalits, Religion and Liberation and Essays on Dalits, Religion and Liberation II, to inform the research methodology for the unfinished manuscript of A. M. A. Ayrookuzhiel."
 categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, Books]
 permalink: /amaa/unfinished-manuscript-edrl-methodological-study/
 created: 2026-11-26
@@ -9,7 +9,7 @@ created: 2026-11-26
 
 {% include under-construction.html %}
 
-**Methodological Study of Essays in Essays on Dalits I and II** documents an examination of the essays published in *Essays on Dalits, Religion and Liberation* (EDRL I) and *Essays on Dalits, Religion and Liberation II* (EDRL II). The exercise will establish which essays contain empirical research, reconstruct the methodologies employed in those studies and assess what methodological learning can contribute to the unfinished manuscript of [Rev. A. M. A. Ayrookuzhiel](/amaa/). It will also consider whether additional research methods could strengthen the findings of the proposed study.
+**Methodological Study of Essays in *Essays on Dalits, Religion and Liberation* and *Essays on Dalits, Religion and Liberation II*** documents an examination of the essays published in these two volumes. The exercise will establish which essays contain empirical research, reconstruct the methodologies employed in those studies and assess what methodological learning can contribute to the unfinished manuscript of [Rev. A. M. A. Ayrookuzhiel](/amaa/). It will also consider whether additional research methods could strengthen the findings of the proposed study.
 
 **Disclaimer:** This is a working document. The classifications and observations recorded here are preliminary and will be revised as the complete texts are examined. Methodological conclusions will be based on the original essays, distinguishing between methods explicitly described by the author and those that may be inferred from the available evidence.
 
@@ -55,7 +55,7 @@ The selection is not intended to represent all the essays or to establish their 
 
 The following six essays have been examined as the initial selection. The observations below are based on their available full texts.
 
-### EDRL I
+### Essays in *Essays on Dalits, Religion and Liberation*
 
 **A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations (1995)**
 
@@ -93,7 +93,7 @@ The essay therefore contains references to empirical research, but much of the e
 
 **Further examination required:** Identify the sources of the empirical claims and establish whether the essay contains original research material that can be methodologically reconstructed.
 
-### EDRL II
+### Essays in *Essays on Dalits, Religion and Liberation II*
 
 **Religion, Spirituality and Aspirations of the People (1978)**
 
