@@ -93,7 +93,7 @@ The essays are listed below in the same order as they appear in the contents of 
 
    **Further examination required:** Identify the Malabar field study and establish whether it generated further observations or records. Trace the original sources behind the reported incidents and historical examples.
 
-4. [Religions and Culture in Dalits' Struggle for Liberation](/amaa/religion-culture-dalits-struggle-liberation/) ([Full text](/amaa/religion-culture-dalits-struggle-liberation-full-text/))
+4. [Religion and Culture in Dalits' Struggle for Liberation](/amaa/religion-culture-dalits-struggle-liberation/) ([Full text](/amaa/religion-culture-dalits-struggle-liberation-full-text/))
 
    The essay analyses the religio-cultural dimensions of Dalit oppression and liberation, combining historical discussion with an examination of changes in social relations and religious practice. Its geographical argument is broad, drawing on examples and published studies from different parts of India. Importantly, the author explicitly refers to his own study of the power dimensions of Hindu village religion in 20 villages in Anekal Taluk, Karnataka, where Dalits constituted more than 35 per cent of the population. He reports observations concerning different categories of gods, priests and offerings, precedence in religious processions, and Dalit roles in death and funeral ceremonies. The essay also draws on published work by Stephen Fuchs, Louis Dumont, David Pocock and others, as well as historical sources and folk traditions.
 
