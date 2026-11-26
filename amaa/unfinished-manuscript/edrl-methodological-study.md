@@ -61,7 +61,7 @@ The following six essays have been examined as the initial selection. The observ
 
 ***A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations***
 
-**Description:** A. M. A. Ayrookuzhiel's 1995 essay examining the religious heritage of Dalits, the historical relationship between Dalit traditions and Brahmanical Hinduism, and methodological questions surrounding caste, religion, and Dalit identity.
+Description: A. M. A. Ayrookuzhiel's 1995 essay examining the religious heritage of Dalits, the historical relationship between Dalit traditions and Brahmanical Hinduism, and methodological questions surrounding caste, religion, and Dalit identity.
 
 **Year:** 1995
 
@@ -79,7 +79,7 @@ The essay therefore contains empirical observations and references to survey wor
 
 ***Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective***
 
-**Description:** A. M. A. Ayrookuzhiel's essay examining how caste relations of power were religiously legitimated and delegitimated in Indian civilisation, with particular attention to Dalit historical experience.
+Description: A. M. A. Ayrookuzhiel's essay examining how caste relations of power were religiously legitimated and delegitimated in Indian civilisation, with particular attention to Dalit historical experience.
 
 **Year:** 1993
 
@@ -97,7 +97,7 @@ The presence of references to social incidents and historical evidence does not,
 
 ***Dalits' Challenges to Religious Systems — A People Ignored by Church History***
 
-**Description:** A. M. A. Ayrookuzhiel's 1989 essay examining the Dalit movement, caste contradiction, anti-Brahminical cultural resistance, the limitations of Gandhian and Left approaches, and the challenges posed to Christianity and Church history by Dalit struggles for liberation.
+Description: A. M. A. Ayrookuzhiel's 1989 essay examining the Dalit movement, caste contradiction, anti-Brahminical cultural resistance, the limitations of Gandhian and Left approaches, and the challenges posed to Christianity and Church history by Dalit struggles for liberation.
 
 **Year:** 1989
 
@@ -117,7 +117,7 @@ The essay therefore contains references to empirical research, but much of the e
 
 ***Religion, Spirituality and Aspirations of the People***
 
-**Description:** A. M. A. Ayrookuzhiel's 1978 essay examining people's aspirations for freedom, equality, and social justice, the perceived role of religion in relation to those aspirations, and the implications for the study of Hinduism and inter-religious dialogue.
+Description: A. M. A. Ayrookuzhiel's 1978 essay examining people's aspirations for freedom, equality, and social justice, the perceived role of religion in relation to those aspirations, and the implications for the study of Hinduism and inter-religious dialogue.
 
 **Year:** 1978
 
@@ -137,7 +137,7 @@ The paper is based on these personal accounts and on the author's impressions fr
 
 ***The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue***
 
-**Description:** A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, and reflections on Hindu-Christian dialogue, religious experience, moral values, ritual, and changing understandings of the sacred.
+Description: A. M. A. Ayrookuzhiel's study of popular Hindu religious consciousness in Chirakkal, Kerala, and reflections on Hindu-Christian dialogue, religious experience, moral values, ritual, and changing understandings of the sacred.
 
 **Year:** 1979
 
@@ -159,7 +159,7 @@ The essay repeatedly refers to empirical evidence from Chirakkal and uses the co
 
 ***The State of Hinduism in 2000 A.D.—Some Emerging Trends***
 
-**Description:** A. M. A. Ayrookuzhiel's 1977 essay examining secularisation, religious belief, and possible future trends in Hinduism as India entered an increasingly scientific and modern age.
+Description: A. M. A. Ayrookuzhiel's 1977 essay examining secularisation, religious belief, and possible future trends in Hinduism as India entered an increasingly scientific and modern age.
 
 **Year:** 1977
 
