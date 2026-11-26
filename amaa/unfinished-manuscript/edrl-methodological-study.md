@@ -127,7 +127,7 @@ The essays are listed below in the same order as they appear in the contents of 
    
    **Further examination required:** Establish the selection process, conversation structure, recording and documentation procedures, treatment of the accounts and the relationship between the empirical material and the author's analysis.
 
-3. [The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue](/amaa/living-hindu-popular-religious-consciousness/)
+3. [The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue](/amaa/living-hindu-popular-religious-consciousness-full-text/)
 
    The essay explicitly refers to a study conducted in Chirakkal and presents empirical evidence concerning popular religious consciousness. It examines people's understanding of religious symbols, places of worship, divine power, ritual practices, morality, purity and pollution. The text includes accounts and statements from interviewees, observations about religious practices and comparisons between different understandings of religious concepts.
    
