@@ -119,15 +119,75 @@ The essays are listed below in the same order as they appear in the contents of 
 
 6. [Chinna Pulayan: The Dalit Teacher of Sankaracharya](/amaa/chinnapulayan-the-dalit-teacher-of-sankaracharya/) ([Full text](/amaa/chinnapulayan-full-text/))
 
+   The essay presents the *Tottam of Pottan Teyyam* in its Pulaya version and compares it with the Brahminised version in which Chovar is replaced by Sankaracharya. It analyses the song's arguments against caste and untouchability, its references to common humanity and shared religious destiny, and the changes associated with the absorption of local traditions into Brahmanical worship. The author locates the tradition among the Pulayas of North Malabar and discusses its relationship with other regional forms of ritual performance. He also considers the song's place in modern Dalit literature and movements.
+
+   The principal evidence is the two versions of an orally transmitted song, together with historical, literary and religious references. The author interprets differences in language, characters and religious ideas, but acknowledges that the song's changes over time cannot be established with certainty. The essay does not describe how the versions were collected, the performers consulted, fieldwork procedures or a systematic comparison of multiple performances.
+
+   **Preliminary classification:** Historical, textual and comparative analysis of oral tradition, with an interpretation of its social and religious significance.
+
+   **Methodological significance:** Demonstrates the value of recording oral songs and comparing variants to investigate community memory, caste relations, religious change and the appropriation or reinterpretation of local traditions.
+
+   **Further examination required:** Establish the provenance and date of the two versions, identify the performers and locations from which they were recorded, and examine whether other versions or performance records survive.
+
 7. [The Dalits, Religions and Inter-faith Dialogue](/amaa/dalits-religions-interfaith-dialogue/) ([Full text](/amaa/dalits-religions-inter-faith-dialogue-full-text/))
+
+   The essay considers inter-religious dialogue from the perspective of Dalit liberation and argues that dialogue must address caste, untouchability and the humanisation of society rather than avoid these issues. It discusses Dalit relationships with Hinduism and other religious traditions, and draws on examples of religious protest, the writings and songs of anti-caste saints, and statements about the World Conference on Religion and Peace assemblies in Nairobi in 1984 and Melbourne in 1989.
+
+   Its geographical scope is India, with international conference examples. The evidence consists of published literature, religious and literary texts, historical accounts, poetry and reported conference statements. The essay uses documentary and comparative interpretation; it does not report an original survey, interview study, defined field population or sampling procedure. The conference accounts and quoted statements are presented as documentary material rather than as data collected through a research design described in the essay.
+
+   **Preliminary classification:** Documentary, historical and theological analysis drawing on published sources, religious literature, poetry and accounts of inter-faith dialogue.
+
+   **Methodological significance:** Shows how religious texts, oral and literary traditions, public statements and conference records can be examined to understand the treatment of caste within religious institutions and inter-faith engagement.
+
+   **Further examination required:** Locate the original conference declarations and proceedings, and verify the quoted statements and their context against the cited publications.
 
 8. [The Role of Religions in Dalit Liberation: Some Reflections](/amaa/role-of-religion-dalit-liberation/) ([Full text](/amaa/role-of-religion-dalit-liberation-full-text/))
 
+   Organised as ten theses, the essay examines the relationship between religion, caste and Dalit liberation. It discusses religious imperialism and cultural subordination, the limits of religious preaching in changing social consciousness, Dalit religious heritage, folk traditions, protest movements and the reconstruction of Dalit history. The author argues that this reconstruction should include the recording of struggles and movements, biographies of leaders and the study of traditional religious symbols.
+
+   The essay's scope is broadly India. Its evidence consists of historical examples, religious traditions, Dalit literature and references to scholarship. It mentions empirical studies concerning the influence of material, cultural and educational conditions on the meanings of concepts such as Karma, rebirth, Svadharma and Svadhikar, but does not identify or describe those studies. No original fieldwork, interviews, survey, defined study population, sampling or data-analysis procedure is reported. The source edition also states that its references could not be included because the book from which the article was taken could not be traced.
+
+   **Preliminary classification:** Conceptual, historical and theological analysis drawing on literary and historical material, with general references to empirical studies that are not identified.
+
+   **Methodological significance:** Provides a clear research agenda for reconstructing Dalit history through struggles, movements, biographies and traditional religious symbols, and for analysing religious life alongside material and political conditions.
+
+   **Further examination required:** Identify the empirical studies mentioned in the second thesis and locate the original publication or book containing the essay, if possible, to recover its missing references.
+
 9. [Dalits' Challenges and Religious Systems — A People Ignored by Church History](/amaa/dalits-challenges-religious-systems/) ([Full text](/amaa/dalits-challenges-religious-systems-full-text/))
+
+   Written in response to a request from the Church History Association of India, the essay asks what contribution church historians could make to the Dalit movement. The author explicitly says that he was not presenting a historical paper; his purpose was to explain the Dalit movement and its challenges to the Church, and to raise questions about the treatment of Dalits in church history. The discussion has an all-India scope, with examples from Kerala and other states.
+
+   The essay draws on government reports, published studies, political and church documents, newspapers, Dalit poetry, movement statements and historical literature. It also refers to the author's own limited experiences with church leaders and the Wayanad tribal land struggle. A 1985 survey of 68 village temples in Kerala by A.K. Vakil is cited as another source; it is not presented as a survey conducted by Ayrookuzhiel for this essay. The paper combines documentary analysis, historical interpretation and personal observation, but gives no defined research population, sampling design or systematic data-collection procedure.
+
+   **Preliminary classification:** Historical, political and sociological analysis based on documentary sources, published studies, movement literature and personal observations.
+
+   **Methodological significance:** Explicitly identifies folk songs, stories, myths, religious symbols and practices, alongside material evidence and historical literature, as sources for reconstructing Dalit history. It also highlights the consequences of excluding Dalit perspectives from institutional histories.
+
+   **Further examination required:** Locate Vakil's original survey and the government and church records cited in the essay. Clarify the context and documentary basis of the author's personal observations before treating them as empirical evidence.
 
 10. [The Dalit Church's Mission — A Dalit Response](/amaa/dalit-church-mission-dalit-response/) ([Full text](/amaa/dalit-church-mission-dalit-response-full-text/))
 
+   The essay examines Christian mission among Dalits historically and considers the changing relationship between Dalit communities and church institutions before and after Independence. It analyses church leadership, caste discrimination, the distribution of institutional resources, political representation and the churches' responses to Dalit demands. It also discusses economic, political and religious empowerment, conversion, Dalit protest movements and possible forms of Christian engagement with anti-caste religious movements.
+
+   The geographical scope is India, with examples from Kerala and other regions. The essay draws on historical accounts, church and political documents, Ambedkar's writings, organisational developments and published sources. It uses historical reconstruction and documentary interpretation, including discussion of institutional arrangements and reported movements. It does not describe an original field survey, interview programme, sampling procedure or systematic collection of data from churches or communities.
+
+   **Preliminary classification:** Historical, institutional and theological analysis based primarily on documentary sources and accounts of social and political movements.
+
+   **Methodological significance:** Identifies church policies, leadership, representation, institutional resources and community mobilisation as subjects for examining the relationship between religious institutions and marginalised communities.
+
+   **Further examination required:** Verify the historical and institutional examples against the original church records, organisational documents and political sources cited in the essay. The essay does not provide systematic comparative data on the institutions discussed.
+
 11. [Christian Dalits in Revolt](/amaa/christian-dalits-in-revolt/) ([Full text](/amaa/christian-dalits-in-revolt-full-text/))
+
+   The essay examines the discontent and mobilisation of Christian Dalits within Indian churches. It traces this discontent to church policies, the dominance of non-Dalit leadership, caste discrimination, inadequate representation and the failure to support Christian Dalits' political and economic demands. It then discusses different responses, including participation in political movements, conversion, the formation of separate groups, national and regional mobilisation, and demands for justice within church institutions.
+
+   Its geographical scope is India, with examples from Kerala and references to national church bodies and organisations. The evidence includes historical accounts, church policy positions, parliamentary developments, memoranda, organisational statements, convention records and demands made by Christian Dalit organisations. The essay analyses these documents and developments to interpret the relationship between church policy and Dalit mobilisation. It does not report original interviews, a survey, a defined sample or systematic fieldwork.
+
+   **Preliminary classification:** Historical and institutional analysis of Christian Dalit mobilisation, based primarily on documentary evidence and organisational records.
+
+   **Methodological significance:** Identifies organisational records, policy decisions, representation, resource allocation and community mobilisation as important sources for studying religious institutions and their relationship with marginalised communities.
+
+   **Further examination required:** Locate the original memoranda, resolutions and records of the organisations and conventions mentioned in the essay to establish their chronology, demands and activities more fully.
 
 ### *Essays on Dalits, Religion and Liberation II*
 
