@@ -15,20 +15,20 @@ created: 2026-11-26
 
 ## Contents
 
-- [Purpose and Research Question](#purpose)
-- [Scope and Sources](#scope)
-- [Preliminary Examination](#preliminary-examination)
-- [Initial Essay Examination](#initial-examination)
-- [Preliminary Findings](#preliminary-findings)
-- [Essay Classification](#classification)
-- [Methodological Reconstruction](#methodological-reconstruction)
-- [Comparative Analysis](#comparative-analysis)
-- [Relationship with the Unfinished Manuscript](#manuscript-relationship)
-- [Assessment of Additional Methods](#additional-methods)
-- [Forward-looking Methodology](#forward-looking-methodology)
-- [Working Records](#working-records)
-- [Research Principles](#research-principles)
-- [Immediate Work Plan](#work-plan)
+1. [Purpose and Research Question](#purpose)
+2. [Scope and Sources](#scope)
+3. [Preliminary Examination](#preliminary-examination)
+4. [Initial Essay Examination](#initial-examination)
+5. [Preliminary Findings](#preliminary-findings)
+6. [Essay Classification](#classification)
+7. [Methodological Reconstruction](#methodological-reconstruction)
+8. [Comparative Analysis](#comparative-analysis)
+9. [Relationship with the Unfinished Manuscript](#manuscript-relationship)
+10. [Assessment of Additional Methods](#additional-methods)
+11. [Forward-looking Methodology](#forward-looking-methodology)
+12. [Working Records](#working-records)
+13. [Research Principles](#research-principles)
+14. [Immediate Work Plan](#work-plan)
 
 ## Purpose and Research Question {#purpose}
 
