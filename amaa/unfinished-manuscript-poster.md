@@ -531,4 +531,131 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
     font-size: 7pt;
   }
 }
+
+/*
+   A4 portrait print composition.
+   The page size remains under the printer's control; these rules apply
+   when the printable page width is close to A4 portrait.
+*/
+@media print and (max-width: 220mm) {
+  .amaa-research-poster {
+    padding: 10mm !important;
+    font-size: 10pt !important;
+    line-height: 1.38 !important;
+  }
+
+  .amaa-poster-header {
+    grid-template-columns: minmax(0, 1fr) 35mm;
+    gap: 5mm;
+    padding-bottom: 4mm;
+  }
+
+  .amaa-poster-title {
+    font-size: 23pt !important;
+  }
+
+  .amaa-poster-subtitle {
+    font-size: 11pt !important;
+    line-height: 1.3 !important;
+  }
+
+  .amaa-poster-cover img {
+    max-height: 42mm;
+  }
+
+  .amaa-poster-intro {
+    margin: 4mm 0;
+    padding: 3mm 4mm;
+    font-size: 9.5pt !important;
+  }
+
+  .amaa-poster-section-title {
+    margin: 5mm 0 2.5mm;
+    padding-bottom: 1.5mm;
+    font-size: 11pt !important;
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  .amaa-poster-strands,
+  .amaa-poster-two-column {
+    display: block !important;
+    margin-top: 2mm;
+  }
+
+  .amaa-poster-strand,
+  .amaa-poster-panel,
+  .amaa-poster-proposal,
+  .amaa-poster-process {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  .amaa-poster-strand {
+    margin: 0 0 3mm;
+    padding: 3mm 4mm;
+  }
+
+  .amaa-poster-strand h3,
+  .amaa-poster-panel h3 {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  .amaa-poster-strand p,
+  .amaa-poster-panel p,
+  .amaa-poster-list {
+    font-size: 9pt !important;
+  }
+
+  .amaa-poster-panel {
+    margin: 0 0 5mm;
+  }
+
+  .amaa-poster-panel h3 {
+    font-size: 11pt;
+  }
+
+  .amaa-poster-list li {
+    margin-bottom: 1mm;
+  }
+
+  .amaa-poster-proposal {
+    margin-top: 2mm;
+    padding: 3mm 4mm;
+  }
+
+  .amaa-poster-process {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    margin: 3mm 0 4mm;
+  }
+
+  .amaa-poster-process-step {
+    padding: 2.5mm;
+    font-size: 8.5pt;
+  }
+
+  .amaa-poster-process-step:nth-child(2) {
+    border-right: 0;
+  }
+
+  .amaa-poster-process-step:nth-child(-n+2) {
+    border-bottom: 1px solid var(--poster-line);
+  }
+
+  .amaa-poster-footer {
+    display: block;
+    padding-top: 3mm;
+  }
+
+  .amaa-poster-footer p + p {
+    margin-top: 2mm;
+  }
+
+  .amaa-poster-status {
+    margin-top: 3mm;
+    font-size: 8pt;
+  }
+}
 </style>
