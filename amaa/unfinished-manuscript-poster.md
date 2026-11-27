@@ -23,67 +23,63 @@ created: 2026-11-27
   </header>
 
   <div class="amaa-poster-intro">
-    <p>Rev. A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. This initiative brings together surviving manuscript material, his published writings and contemporary field documentation to examine and reconstruct the work. The surviving 115-page source document is a collection of fragments, essays and other materials; it is not the completed manuscript.</p>
+    <p>Rev. A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. Its reconstruction brings together surviving manuscript fragments, his published empirical research and new documentation of religious and cultural life. The surviving 115-page source document is a collection of fragments, essays and other materials, not the completed manuscript.</p>
   </div>
 
   <div class="amaa-poster-section-title">Three connected bodies of evidence</div>
-
   <div class="amaa-poster-strands">
     <section class="amaa-poster-strand">
       <p class="amaa-poster-strand-number">01 · Manuscript</p>
-      <h3>Surviving fragments</h3>
-      <p>Identify, map, transcribe and verify the surviving material. Establish which documents belong to the unfinished work, compare versions, and record missing, duplicate or additional material. A surviving methodology fragment and a proposed contents page provide important points of reference.</p>
+      <h3>Recover the surviving work</h3>
+      <p>Map, transcribe and verify fragments; identify their relationship to the proposed contents, locate gaps and variants, and distinguish manuscript material from other documents.</p>
     </section>
-
     <section class="amaa-poster-strand">
-      <p class="amaa-poster-strand-number">02 · Published work</p>
-      <h3>Existing writings</h3>
-      <p>Examine the published essays and books, including <em>Essays on Dalits, Religion and Liberation</em>, volumes I and II. Reconstruct the methods underlying the empirical studies and compare them with the surviving methodology fragment and the questions of the unfinished work.</p>
+      <p class="amaa-poster-strand-number">02 · Published research</p>
+      <h3>Reconstruct earlier methods</h3>
+      <p>Identify empirical essays in <em>Essays on Dalits, Religion and Liberation</em>, volumes I and II; distinguish them from theoretical essays and reconstruct the methods used in the empirical studies.</p>
     </section>
-
     <section class="amaa-poster-strand">
       <p class="amaa-poster-strand-number">03 · Field research</p>
-      <h3>Contemporary documentation</h3>
-      <p>Document religious and cultural life in Kottarakkara Taluk, Kollam district, Kerala. Examine places of worship, objects and deities, forms of worship, religious functionaries, festivals and associated practices through systematic field documentation.</p>
+      <h3>Document living traditions</h3>
+      <p>Undertake comprehensive documentation, as far as feasible, across Kottarakkara Taluk, Kollam district, Kerala, rather than relying on a small sample.</p>
     </section>
   </div>
 
-  <div class="amaa-poster-section-title">Research questions and documentation</div>
-
+  <div class="amaa-poster-section-title">Research questions and field documentation</div>
   <div class="amaa-poster-two-column">
     <section class="amaa-poster-panel">
       <h3>Caste, religious identity and participation</h3>
-      <p>The surviving methodology fragment identifies two broad questions: whether caste order prevails in Hindu religio-cultural life, and whether integrating religious forces exist.</p>
-      <p>It proposes examining both caste-specific religious life and common features of Hindu religious life, including the nature of Dalit participation.</p>
-    </section>
-
-    <section class="amaa-poster-panel">
+      <p>The surviving methodology fragment asks whether caste order prevails in Hindu religio-cultural life and whether integrating religious forces exist. The research will examine caste-specific and shared practices, including relationships between Dalit and upper-caste religious life, common and exclusive places of worship, deities, rituals and participation.</p>
       <h3>What will be documented?</h3>
       <ul class="amaa-poster-list">
-        <li>Places and objects of worship, including ancestral worship.</li>
-        <li>Deities, prayers, songs and scriptures.</li>
-        <li>Forms of worship, rituals, ceremonies and dances.</li>
-        <li>Religious functionaries, roles and participation.</li>
-        <li>Festivals, stories and associated cultural practices.</li>
-        <li>Photographs, audio, video, GPS and geographical information.</li>
-        <li>Structured records and maps for preservation and reuse.</li>
+        <li>Temples, shrines, sacred places and objects of worship, including ancestral worship.</li>
+        <li>Deities, prayers, songs, scriptures, stories and oral traditions.</li>
+        <li>Forms of worship, rituals, ceremonies, dances and festivals.</li>
+        <li>Religious functionaries, their roles and community participation.</li>
+        <li>Photographs, audio and video recordings of places and practices.</li>
+        <li>GPS information, maps, spatial records and structured databases.</li>
+        <li>Where suitable, three-dimensional records and contributions to open knowledge projects.</li>
       </ul>
     </section>
+    <section class="amaa-poster-panel">
+      <h3>Methodological development</h3>
+      <p>Reconstruct the research questions, evidence, field approaches and analytical procedures used in Ayrookuzhiel's empirical essays. Compare these methodology records with the surviving Chapter 2 fragment and assess what can strengthen the unfinished work.</p>
+      <p>Additional methods will be retained only when they make a demonstrable contribution to the research findings. Primarily theoretical essays will be excluded from the empirical-methodology exercise. The possible inclusion of <em>Sacred in Popular Hinduism</em> depends on digitisation and OCR.</p>
+      <h3>Ethical and preservation principles</h3>
+      <p>The methodological analysis will exclude personal information. Documentation is intended to be organised and preserved through text, images, audio, video, maps and databases, with open licensing and reuse wherever appropriate.</p>
+    </section>
   </div>
-
-  <div class="amaa-poster-section-title">Methodological development</div>
-  <p>The published empirical studies will be examined to reconstruct their research questions, evidence, field approaches and analytical procedures. These accounts will be compared with the methodology fragment from the unfinished manuscript. Additional methods will be considered only where they can make a demonstrable contribution to the research questions and findings.</p>
 
   <div class="amaa-poster-section-title">A proposed two-year initiative</div>
   <div class="amaa-poster-proposal">
     <p class="amaa-poster-proposal-label">Proposed arrangements · Subject to finalisation</p>
-    <p>The first year is envisaged as a period of contemporary field documentation. The planning records propose a fellowship involving ten researchers, with a maximum nine-month fellowship period and a provisional start date of 31 January 2027. The geographical ambition is comprehensive documentation of Kottarakkara Taluk as far as feasible, rather than a small sample. The second year is envisaged as a period for manuscript reconstruction, writing, scholarly review and refinement.</p>
+    <p><strong>Year 1:</strong> Contemporary field documentation in Kottarakkara Taluk, envisaged through a fellowship involving ten researchers for up to nine months, alongside examination of the surviving sources and earlier empirical methods. <strong>Year 2:</strong> Manuscript reconstruction, writing, scholarly discussion, review and refinement. The fellowship start date recorded in the planning document is provisional.</p>
   </div>
 
   <div class="amaa-poster-section-title">From source material to reconstruction</div>
   <div class="amaa-poster-process" aria-label="Research process">
     <div class="amaa-poster-process-step"><span>01</span>Recover and map</div>
-    <div class="amaa-poster-process-step"><span>02</span>Examine and compare</div>
+    <div class="amaa-poster-process-step"><span>02</span>Reconstruct methods</div>
     <div class="amaa-poster-process-step"><span>03</span>Document and analyse</div>
     <div class="amaa-poster-process-step"><span>04</span>Reconstruct and review</div>
   </div>
@@ -93,13 +89,12 @@ created: 2026-11-27
     <p><a href="https://sunilabraham.in/um/">Project documentation: sunilabraham.in/um/</a></p>
   </footer>
 
-  <p class="amaa-poster-status">The research framework and fellowship arrangements are evolving. Proposed activities and dates should not be read as finalised commitments or completed research.</p>
+  <p class="amaa-poster-status">The research framework and fellowship arrangements are evolving. Proposed activities are not finalised commitments or completed research.</p>
 
 </div>
-
 <style>
 /* =========================================================
-   Unfinished Manuscript: A3 Research Poster
+   Unfinished Manuscript: Research Poster
    Styles are intentionally kept at the bottom of the page.
    ========================================================= */
 
@@ -456,8 +451,8 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
     border: 0 !important;
     box-shadow: none !important;
     overflow: visible !important;
-    font-size: 9.5pt !important;
-    line-height: 1.35 !important;
+    font-size: 9pt !important;
+    line-height: 1.3 !important;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
@@ -481,19 +476,19 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   }
 
   .amaa-poster-intro {
-    margin: 5mm 0;
-    padding: 4mm 5mm;
-    font-size: 10.5pt;
+    margin: 3mm 0;
+    padding: 3mm 4mm;
+    font-size: 9.5pt;
   }
 
   .amaa-poster-section-title {
-    margin: 5mm 0 2.5mm;
+    margin: 3mm 0 2mm;
     font-size: 12pt;
   }
 
   .amaa-poster-strands {
-    gap: 3mm;
-    margin: 3mm 0 4mm;
+    gap: 2.5mm;
+    margin: 2mm 0 3mm;
   }
 
   .amaa-poster-strand {
@@ -507,11 +502,11 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   .amaa-poster-strand p,
   .amaa-poster-panel p,
   .amaa-poster-list {
-    font-size: 8.6pt;
+    font-size: 8.1pt;
   }
 
   .amaa-poster-two-column {
-    gap: 7mm;
+    gap: 5mm;
   }
 
   .amaa-poster-proposal {
@@ -520,7 +515,7 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   }
 
   .amaa-poster-process {
-    margin: 3mm 0 5mm;
+    margin: 2mm 0 3mm;
   }
 
   .amaa-poster-process-step {
@@ -533,8 +528,8 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   }
 
   .amaa-poster-status {
-    margin-top: 3mm;
-    font-size: 7.5pt;
+    margin-top: 2mm;
+    font-size: 7pt;
   }
 }
 </style>
