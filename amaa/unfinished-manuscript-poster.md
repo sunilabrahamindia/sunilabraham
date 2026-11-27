@@ -153,7 +153,7 @@ created: 2026-11-27
 .amaa-poster-subtitle {
   margin: 0.75rem 0 0;
   color: var(--poster-blue);
-  font-size: clamp(1.2rem, 2.6vw, 1.75rem);
+  font-size: 1.1rem;
   font-style: italic;
   line-height: 1.25;
 }
