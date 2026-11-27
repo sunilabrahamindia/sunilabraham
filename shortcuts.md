@@ -44,6 +44,7 @@ They follow the same accessibility and redirect principles as single-letter shor
 | [`/preservation/`](https://sunilabraham.in/preservation/) | [`/tsap/preservation/`](https://sunilabraham.in/tsap/preservation/) | TSAP Preservation |
 | [`/priorities/`](https://sunilabraham.in/priorities/) | [`/tsap/priorities/`](https://sunilabraham.in/tsap/priorities/) | TSAP Priorities |
 | [`/swami/`](https://sunilabraham.in/swami/) | [`/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/`](https://sunilabraham.in/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/) | Swami Anand Thirth article |
+| [`/um/`](https://sunilabraham.in/um/) | [`/amaa/unfinished-manuscript/`](https://sunilabraham.in/amaa/unfinished-manuscript/) | Unfinished Manuscript |
 | [`/witness/`](https://sunilabraham.in/witness/) | [`/tito/witness/`](https://sunilabraham.in/tito/witness/) | The Witness |
 
 ## Keyboard Shortcuts
