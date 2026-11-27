@@ -88,7 +88,7 @@ created: 2026-11-27
 
   <footer class="amaa-poster-footer">
     <p>Research, documentation and preservation of an unfinished scholarly work.</p>
-    <p><a href="https://sunilabraham.in/um/">Project documentation: sunilabraham.in/um/</a></p>
+    <p><a href="https://sunilabraham.in/um/">Project documentation: https://sunilabraham.in/um/</a></p>
   </footer>
 
   <p class="amaa-poster-status">The research framework and fellowship arrangements are evolving. Proposed activities are not finalised commitments or completed research.</p>
