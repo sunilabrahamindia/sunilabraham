@@ -11,7 +11,6 @@ created: 2026-11-27
 
   <header class="amaa-poster-header">
     <div>
-      <p class="amaa-poster-kicker">The Sunil Abraham Project · Research and documentation</p>
       <div class="amaa-poster-title">Unfinished manuscript</div>
       <p class="amaa-poster-subtitle">Dalits and Hindu Religious Identity</p>
     </div>
