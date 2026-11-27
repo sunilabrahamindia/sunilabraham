@@ -22,7 +22,7 @@ created: 2026-11-27
   </header>
 
   <div class="amaa-poster-intro">
-    <p>A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. The research brings together manuscript fragments, his published empirical studies and new documentation of religious and cultural life. The 115-page source document contains fragments, essays and other materials; it is not the completed manuscript.</p>
+    <p>A. M. Abraham Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. The research brings together manuscript fragments, his published empirical studies and new documentation of religious and cultural life. The 115-page source document contains fragments, essays and other materials; it is not the completed manuscript.</p>
   </div>
 
   <div class="amaa-poster-section-title">Three connected bodies of evidence</div>
