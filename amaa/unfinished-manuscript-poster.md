@@ -73,7 +73,8 @@ created: 2026-11-27
   <div class="amaa-poster-section-title">A proposed two-year initiative</div>
   <div class="amaa-poster-proposal">
     <p class="amaa-poster-proposal-label">Proposed arrangements · Subject to finalisation</p>
-    <p><strong>Year 1:</strong> Contemporary field documentation in Kottarakkara Taluk, envisaged through a fellowship involving ten researchers for up to nine months, alongside examination of the source materials and earlier empirical methods. <strong>Year 2:</strong> Manuscript reconstruction, writing, scholarly discussion, review and refinement. The fellowship start date recorded in the planning document is provisional.</p>
+    <p><strong>Year 1:</strong> Contemporary field documentation in Kottarakkara Taluk, envisaged through a fellowship involving ten researchers for up to nine months, alongside examination of the source materials and earlier empirical methods. The fellowship start date recorded in the planning document is provisional.</p>
+    <p><strong>Year 2:</strong> Manuscript reconstruction, writing, scholarly discussion, review and refinement.</p>
   </div>
 
   <div class="amaa-poster-section-title">From source material to reconstruction</div>
