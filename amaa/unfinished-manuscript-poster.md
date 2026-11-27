@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Unfinished Manuscript: Dalits and Hindu Religious Identity"
-description: "An overview of the research and reconstruction initiative concerning the unfinished manuscript of A. M. A. Ayrookuzhiel, bringing together surviving manuscript material, published writings and contemporary field documentation."
+description: "An overview of the research initiative concerning A. M. A. Ayrookuzhiel's unfinished manuscript, bringing together manuscript fragments, published writings and contemporary field documentation."
 categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, Research]
 permalink: /amaa/unfinished-manuscript-poster/
 created: 2026-11-27
@@ -17,20 +17,20 @@ created: 2026-11-27
     </div>
     <figure class="amaa-poster-cover">
       <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/unfinished-manuscript-title-cover.jpg"
-           alt="Surviving title page of the unfinished manuscript, Dalits and Hindu Religious Identity">
+           alt="Title page of the unfinished manuscript, Dalits and Hindu Religious Identity">
       <figcaption>Surviving manuscript title page</figcaption>
     </figure>
   </header>
 
   <div class="amaa-poster-intro">
-    <p>Rev. A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. Its reconstruction brings together surviving manuscript fragments, his published empirical research and new documentation of religious and cultural life. The surviving 115-page source document is a collection of fragments, essays and other materials, not the completed manuscript.</p>
+    <p>Rev. A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. The research brings together manuscript fragments, his published empirical studies and new documentation of religious and cultural life. The 115-page source document contains fragments, essays and other materials; it is not the completed manuscript.</p>
   </div>
 
   <div class="amaa-poster-section-title">Three connected bodies of evidence</div>
   <div class="amaa-poster-strands">
     <section class="amaa-poster-strand">
       <p class="amaa-poster-strand-number">01 · Manuscript</p>
-      <h3>Recover the surviving work</h3>
+      <h3>Recover the manuscript</h3>
       <p>Map, transcribe and verify fragments; identify their relationship to the proposed contents, locate gaps and variants, and distinguish manuscript material from other documents.</p>
     </section>
     <section class="amaa-poster-strand">
@@ -63,7 +63,7 @@ created: 2026-11-27
     </section>
     <section class="amaa-poster-panel">
       <h3>Methodological development</h3>
-      <p>Reconstruct the research questions, evidence, field approaches and analytical procedures used in Ayrookuzhiel's empirical essays. Compare these methodology records with the surviving Chapter 2 fragment and assess what can strengthen the unfinished work.</p>
+      <p>Reconstruct the research questions, evidence, field approaches and analytical procedures used in Ayrookuzhiel's empirical essays. Compare these methodology records with the Chapter 2 fragment and assess what can strengthen the unfinished work.</p>
       <p>Additional methods will be retained only when they make a demonstrable contribution to the research findings. Primarily theoretical essays will be excluded from the empirical-methodology exercise. The possible inclusion of <em>Sacred in Popular Hinduism</em> depends on digitisation and OCR.</p>
       <h3>Ethical and preservation principles</h3>
       <p>The methodological analysis will exclude personal information. Documentation is intended to be organised and preserved through text, images, audio, video, maps and databases, with open licensing and reuse wherever appropriate.</p>
@@ -73,7 +73,7 @@ created: 2026-11-27
   <div class="amaa-poster-section-title">A proposed two-year initiative</div>
   <div class="amaa-poster-proposal">
     <p class="amaa-poster-proposal-label">Proposed arrangements · Subject to finalisation</p>
-    <p><strong>Year 1:</strong> Contemporary field documentation in Kottarakkara Taluk, envisaged through a fellowship involving ten researchers for up to nine months, alongside examination of the surviving sources and earlier empirical methods. <strong>Year 2:</strong> Manuscript reconstruction, writing, scholarly discussion, review and refinement. The fellowship start date recorded in the planning document is provisional.</p>
+    <p><strong>Year 1:</strong> Contemporary field documentation in Kottarakkara Taluk, envisaged through a fellowship involving ten researchers for up to nine months, alongside examination of the source materials and earlier empirical methods. <strong>Year 2:</strong> Manuscript reconstruction, writing, scholarly discussion, review and refinement. The fellowship start date recorded in the planning document is provisional.</p>
   </div>
 
   <div class="amaa-poster-section-title">From source material to reconstruction</div>
