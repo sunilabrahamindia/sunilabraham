@@ -39,7 +39,7 @@ created: 2026-11-27
     <section class="amaa-poster-strand">
       <p class="amaa-poster-strand-number">03 · Field research</p>
       <h3>Document living traditions</h3>
-      <p>Undertake comprehensive documentation, as far as feasible, across Kottarakkara Taluk, Kollam district, Kerala, rather than relying on a small sample.</p>
+      <p>Undertake comprehensive documentation, as far as feasible, across Kottarakkara Taluk, Kollam district, Kerala, including  fieldwork, ground-level surveys, site visits, and primary data collection.</p>
     </section>
   </div>
 
