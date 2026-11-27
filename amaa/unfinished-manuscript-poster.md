@@ -18,7 +18,7 @@ created: 2026-11-27
     <figure class="amaa-poster-cover">
       <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/unfinished-manuscript-title-cover.jpg"
            alt="Title page of the unfinished manuscript, Dalits and Hindu Religious Identity">
-      <figcaption>Surviving manuscript title page</figcaption>
+      <figcaption>Manuscript title page</figcaption>
     </figure>
   </header>
 
@@ -49,7 +49,7 @@ created: 2026-11-27
   <div class="amaa-poster-two-column">
     <section class="amaa-poster-panel">
       <h3>Caste, religious identity and participation</h3>
-      <p>The surviving methodology fragment asks whether caste order prevails in Hindu religio-cultural life and whether integrating religious forces exist. The research will examine caste-specific and shared practices, including relationships between Dalit and upper-caste religious life, common and exclusive places of worship, deities, rituals and participation.</p>
+      <p>The methodology fragment asks whether caste order prevails in Hindu religio-cultural life and whether integrating religious forces exist. The research will examine caste-specific and shared practices, including relationships between Dalit and upper-caste religious life, common and exclusive places of worship, deities, rituals and participation.</p>
       <h3>What will be documented?</h3>
       <ul class="amaa-poster-list">
         <li>Temples, shrines, sacred places and objects of worship, including ancestral worship.</li>
