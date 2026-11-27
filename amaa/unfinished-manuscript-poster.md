@@ -12,7 +12,7 @@ created: 2026-11-27
   <header class="amaa-poster-header">
     <div>
       <div class="amaa-poster-title">Unfinished manuscript</div>
-      <p class="amaa-poster-subtitle">Dalits and Hindu Religious Identity</p>
+      <p class="amaa-poster-subtitle">Field documentation of religious and cultural life in Kottarakkara Taluk, Kerala</p>
     </div>
     <figure class="amaa-poster-cover">
       <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/unfinished-manuscript-title-cover.jpg"
