@@ -49,8 +49,9 @@ created: 2026-11-27
     <section class="amaa-poster-panel">
       <h3>Caste, religious identity and participation</h3>
       <p>The methodology fragment asks whether caste order prevails in Hindu religio-cultural life and whether integrating religious forces exist. The research will examine caste-specific and shared practices, including relationships between Dalit and upper-caste religious life, common and exclusive places of worship, deities, rituals and participation.</p>
-      <h3>What will be documented?</h3>
-      <ul class="amaa-poster-list">
+      <div class="amaa-poster-documentation-group">
+        <h3>What will be documented?</h3>
+        <ul class="amaa-poster-list">
         <li>Temples, shrines, sacred places and objects of worship, including ancestral worship.</li>
         <li>Deities, prayers, songs, scriptures, stories and oral traditions.</li>
         <li>Forms of worship, rituals, ceremonies, dances and festivals.</li>
@@ -58,7 +59,8 @@ created: 2026-11-27
         <li>Photographs, audio and video recordings of places and practices.</li>
         <li>GPS information, maps, spatial records and structured databases.</li>
         <li>Where suitable, three-dimensional records and contributions to open knowledge projects.</li>
-      </ul>
+        </ul>
+      </div>
     </section>
     <section class="amaa-poster-panel">
       <h3>Methodological development</h3>
@@ -632,6 +634,12 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
 
   .amaa-poster-panel {
     margin: 0 0 5mm;
+  }
+
+  /* Keep the documentation heading with its complete list on A4. */
+  .amaa-poster-documentation-group {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
   }
 
   .amaa-poster-panel h3 {
