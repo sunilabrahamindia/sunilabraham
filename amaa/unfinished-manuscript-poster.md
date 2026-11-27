@@ -415,17 +415,12 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   }
 }
 
-/* A3 portrait print layout */
-@page {
-  size: A3 portrait;
-  margin: 0;
-}
-
+/* Print layout: leave paper size and orientation to the person printing. */
 @media print {
   html,
   body {
-    width: 297mm !important;
-    min-width: 297mm !important;
+    width: auto !important;
+    min-width: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
     background: #ffffff !important;
@@ -444,8 +439,8 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
 
   .site-wrapper,
   .content {
-    width: 297mm !important;
-    max-width: none !important;
+    width: auto !important;
+    max-width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
     border: 0 !important;
@@ -453,14 +448,14 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   }
 
   .amaa-research-poster {
-    width: 297mm !important;
-    height: 420mm !important;
-    max-width: none !important;
+    width: auto !important;
+    height: auto !important;
+    max-width: 100% !important;
     margin: 0 !important;
-    padding: 15mm 16mm !important;
+    padding: 12mm !important;
     border: 0 !important;
     box-shadow: none !important;
-    overflow: hidden !important;
+    overflow: visible !important;
     font-size: 9.5pt !important;
     line-height: 1.35 !important;
     print-color-adjust: exact;
