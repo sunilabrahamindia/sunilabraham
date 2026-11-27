@@ -15,7 +15,7 @@ created: 2026-11-27
       <p class="amaa-poster-subtitle">Field documentation of religious and cultural life in Kottarakkara Taluk, Kerala</p>
     </div>
     <figure class="amaa-poster-cover">
-      <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/a-m-a-ayrookuzhiel-print-book-photo-01.png"
+      <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-photo-better-resolution-edrl.png"
            alt="Portrait photograph of A. M. A. Ayrookuzhiel's printed book">
     </figure>
   </header>
