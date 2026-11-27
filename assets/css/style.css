@@ -267,24 +267,55 @@ pre {
    Print Styles
    ========================================================= */
 @media print {
+  @page {
+    margin: 1.8cm;
+  }
+
   html,
   body {
     background: #fff !important;
+    background-image: none !important;
     color: #000 !important;
-    max-width: 100% !important;
-    width: 100% !important;
+    max-width: none !important;
+    width: auto !important;
     margin: 0 !important;
     padding: 0 !important;
     font-family: Georgia, "Times New Roman", serif !important;
-    font-size: 12pt !important;
-    line-height: 1.6 !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  @page {
-    margin: 1.8cm;
+  /* Remove only the site chrome supplied by the default layout.
+     Article-level headers, navigation and footers remain printable. */
+  .site-wrapper > header[role="banner"],
+  .site-wrapper > nav[aria-label="Main navigation"],
+  .site-wrapper > footer,
+  body > aside[aria-label="Top utility bar"],
+  .site-header,
+  .breadcrumb,
+  .header-link,
+  #sc-top-bar,
+  #utilityToolboxContainer,
+  #toolboxContent,
+  #toggleToolbox,
+  #backToTopBtn,
+  .share-bar,
+  .share-buttons,
+  .utilities,
+  .utility-toolbox,
+  .reader-controls,
+  .site-controls,
+  .menu,
+  #catlinks,
+  .catlinks,
+  .page-info,
+  .print-hide {
+    display: none !important;
   }
 
   .site-wrapper,
@@ -292,11 +323,12 @@ pre {
   main,
   #maincontent,
   .main-content {
-    width: 100% !important;
-    max-width: 100% !important;
+    width: auto !important;
+    max-width: none !important;
     margin: 0 !important;
     padding: 0 !important;
     background: #fff !important;
+    color: #000 !important;
     box-shadow: none !important;
     border: none !important;
     border-radius: 0 !important;
@@ -304,27 +336,16 @@ pre {
     transition: none !important;
   }
 
-  header, nav, footer, aside,
-  .site-header, .breadcrumb, .header-link,
-  #utilityToolboxContainer, #toolboxContent, #toggleToolbox, #backToTopBtn,
-  .share-bar, .share-buttons, .utilities, .utility-toolbox, .reader-controls, .site-controls, .menu,
-  .navbox, .navbox-cis, .infobox,
-  .btn, .button, .copy-button, .copy-full-text,
-  .categories, .page-data, .page-metadata, .article-metadata, .post-meta, .metadata,
-  .external-link, .related-links, .print-hide {
-    display: none !important;
-  }
-
   h1, h2, h3, h4, h5, h6 {
     color: #000 !important;
-    page-break-after: avoid !important;
-    break-after: avoid !important;
-    page-break-inside: avoid !important;
-    break-inside: avoid !important;
+    page-break-after: avoid;
+    break-after: avoid-page;
+    page-break-inside: avoid;
+    break-inside: avoid-page;
   }
 
   h1 {
-    font-size: 24pt !important;
+    font-size: 22pt !important;
     margin-top: 0 !important;
     margin-bottom: 0.7rem !important;
     border-bottom: 2px solid #999 !important;
@@ -332,22 +353,17 @@ pre {
   }
 
   h2 {
-    font-size: 18pt !important;
+    font-size: 17pt !important;
     border-bottom: 1px solid #bbb !important;
     padding-bottom: 0.15rem !important;
-    margin-top: 1.6rem !important;
+    margin-top: 1.4rem !important;
   }
 
-  h3 { font-size: 15pt !important; }
+  h3 { font-size: 14pt !important; }
 
   p, li, blockquote {
     orphans: 3;
     widows: 3;
-  }
-
-  p, li, blockquote, table, pre, img {
-    page-break-inside: avoid !important;
-    break-inside: avoid !important;
   }
 
   a, a:visited {
@@ -355,8 +371,9 @@ pre {
     text-decoration: underline !important;
   }
 
+  /* Do not append long URLs to every hyperlink in print. */
   a[href^="http"]::after {
-    content: "";
+    content: none !important;
   }
 
   img {
@@ -367,10 +384,11 @@ pre {
   }
 
   figure {
-    page-break-inside: avoid !important;
-    break-inside: avoid !important;
+    page-break-inside: avoid;
+    break-inside: avoid-page;
   }
 
+  /* Allow long tables to flow across pages; keep individual rows together. */
   table {
     width: 100% !important;
     display: table !important;
@@ -384,18 +402,19 @@ pre {
     display: table-header-group;
   }
 
-  tr, td, th {
-    page-break-inside: avoid !important;
+  tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
   }
 
   th, td {
     border: 1px solid #bbb !important;
-    padding: 0.45rem !important;
+    padding: 0.4rem !important;
+    color: #000 !important;
   }
 
   th {
     background: #f2f2f2 !important;
-    color: #000 !important;
   }
 
   pre, code {
@@ -407,6 +426,9 @@ pre {
     padding: 0.6rem !important;
     overflow: visible !important;
     white-space: pre-wrap !important;
+    overflow-wrap: anywhere;
+    page-break-inside: auto;
+    break-inside: auto;
   }
 
   * {
