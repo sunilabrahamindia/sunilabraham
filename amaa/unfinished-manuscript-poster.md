@@ -17,11 +17,12 @@ created: 2026-11-27
     <figure class="amaa-poster-cover">
       <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-photo-better-resolution-edrl.png"
            alt="Portrait photograph of A. M. A. Ayrookuzhiel's printed book">
+      <figcaption>A. M. Abraham Ayrookuzhiel</figcaption>
     </figure>
   </header>
 
   <div class="amaa-poster-intro">
-    <p>Rev. A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. The research brings together manuscript fragments, his published empirical studies and new documentation of religious and cultural life. The 115-page source document contains fragments, essays and other materials; it is not the completed manuscript.</p>
+    <p>A. M. A. Ayrookuzhiel (1933–1996) left an unfinished work on Dalits and Hindu religious identity. The research brings together manuscript fragments, his published empirical studies and new documentation of religious and cultural life. The 115-page source document contains fragments, essays and other materials; it is not the completed manuscript.</p>
   </div>
 
   <div class="amaa-poster-section-title">Three connected bodies of evidence</div>
