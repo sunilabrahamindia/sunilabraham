@@ -11,7 +11,7 @@ created: 2026-11-27
 
   <header class="amaa-poster-header">
     <div>
-      <div class="amaa-poster-title">Unfinished manuscript</div>
+      <div class="amaa-poster-title">Unfinished Manuscript</div>
       <p class="amaa-poster-subtitle">Field documentation of religious and cultural life in Kottarakkara Taluk, Kerala</p>
     </div>
     <figure class="amaa-poster-cover">
