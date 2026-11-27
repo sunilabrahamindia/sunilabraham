@@ -585,9 +585,30 @@ body.tsap-dark-mode .amaa-research-poster .amaa-poster-panel h3 {
   }
 
   .amaa-poster-strand,
-  .amaa-poster-panel,
   .amaa-poster-proposal,
   .amaa-poster-process {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+
+  /* Let long research panels continue naturally across A4 pages. */
+  .amaa-poster-panel {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  .amaa-poster-panel h3 {
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+
+  .amaa-poster-panel p,
+  .amaa-poster-list li {
+    orphans: 3;
+    widows: 3;
+  }
+
+  .amaa-poster-list li {
     break-inside: avoid-page;
     page-break-inside: avoid;
   }
