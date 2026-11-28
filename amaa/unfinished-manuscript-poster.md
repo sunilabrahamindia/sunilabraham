@@ -340,7 +340,7 @@ created: 2026-11-27
 
 .amaa-poster-footer a {
   color: var(--poster-blue);
-  font-weight: 700;
+  font-weight: 400;
   overflow-wrap: anywhere;
 }
 
