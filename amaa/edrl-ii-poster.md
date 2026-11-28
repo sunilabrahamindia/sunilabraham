@@ -31,14 +31,14 @@ created: 2026-11-28
   </section>
 
   <footer class="edrl-launch-footer">
-    <p class="edrl-launch-foreword"><span>Foreword by</span><strong>Dr. Y. T. Vinayaraj</strong></p>
+    <div class="edrl-launch-foreword"><p><span>Foreword by</span><strong>Dr. Y. T. Vinayaraj</strong></p><span class="edrl-launch-designation">Director, Christian Institute for the Study of Religion and Society (CISRS)</span></div>
     <div class="edrl-launch-publication-details">
       <span>Paperback ISBN-13: 978-93-345-8524-7</span>
       <span>E-book ISBN-13: 978-93-345-1180-2</span>
     </div>
     <div class="edrl-launch-destination">
       <div class="edrl-launch-url">
-        <span>Read about the book</span>
+        <span>BOOK DETAILS AND E-BOOK DOWNLOAD</span>
         <a href="https://sunilabraham.in/edrl-ii/">https://sunilabraham.in/edrl-ii/</a>
       </div>
       <div class="edrl-launch-qr-wrap">
@@ -123,6 +123,8 @@ created: 2026-11-28
 }
 .edrl-launch-footer { padding: 18px 0 12px; border-top: 3px solid var(--blue); }
 .edrl-launch-foreword { margin: 0 0 20px; padding: 8px 0 4px; font-size: 21px; line-height: 1.5; }
+.edrl-launch-foreword p { margin: 0; }
+.edrl-launch-designation { display: block; margin: 4px 0 0 112px; color: var(--muted); font: 13px/1.4 Arial, Helvetica, sans-serif; }
 .edrl-launch-publication-details { display: flex; flex-wrap: wrap; gap: 7px 22px; margin: 0 0 18px; color: var(--muted); font: 13px/1.4 Arial, Helvetica, sans-serif; }
 .edrl-launch-foreword span { margin-right: 8px; color: var(--muted); font-style: italic; }
 .edrl-launch-foreword strong { color: var(--ink); }
@@ -156,7 +158,7 @@ created: 2026-11-28
 .edrl-launch-qr { display: block; width: 100px; height: 100px; image-rendering: pixelated; }
 body:has(.edrl-launch-poster) .content > h1,
 body:has(.edrl-launch-poster) .content > .breadcrumb { display: none; }
-body.tsap-dark-mode .edrl-launch-poster { background: #eaf6fc !important; color: #15364d !important; border-color: #b8d8e9 !important; }
+body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color: #172b3d !important; border-color: #d4cabb !important; }
 @media (max-width: 760px) {
   .edrl-launch-poster { padding: 28px 23px; gap: 24px; }
   .edrl-launch-title { font-size: clamp(37px, 9vw, 55px); }
@@ -203,10 +205,11 @@ body.tsap-dark-mode .edrl-launch-poster { background: #eaf6fc !important; color:
    .edrl-launch-cover img { max-height: 188mm; box-shadow: 0 2mm 5mm rgba(31,42,52,.12); }
   .edrl-launch-footer { padding: 7mm 0 5mm; }
   .edrl-launch-foreword { margin-bottom: 5mm; padding: 2mm 0; }
+  .edrl-launch-designation { margin-left: 24mm; font-size: 9pt; }
   .edrl-launch-publication-details { gap: 2mm 6mm; margin-bottom: 5mm; font-size: 8.5pt; }
   .edrl-launch-foreword { margin-bottom: 5mm; font-size: 15pt; }
   .edrl-launch-destination { padding-top: 4mm; gap: 7mm; }
-  .edrl-launch-url span { margin-bottom: 2mm; font-size: 8pt; }
+  .edrl-launch-url span { margin-bottom: 2mm; font-size: 8pt; letter-spacing: .04em; }
   .edrl-launch-url a { font-size: 11pt; }
   .edrl-launch-qr-wrap { gap: 3mm; font-size: 8pt; }
   .edrl-launch-qr { width: 29mm; height: 29mm; }
