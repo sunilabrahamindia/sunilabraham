@@ -362,20 +362,111 @@ body.tsap-dark-mode .content-link:hover {
   border-color: #60a5fa !important;
 }
 
-/* 30th anniversary and TSAP 3.0 home feature */
-.tsap-anniversary-feature{margin:0 auto 1.8rem;padding:clamp(1.2rem,3vw,2rem);border:1px solid #b58a4a;border-left:5px solid #6b1f24;background:#f7f2e9;color:#2b211f}
-.tsap-anniversary-feature__kicker{color:#6b1f24;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
-.tsap-anniversary-feature h2{margin:.55rem 0 .8rem;color:#4a1418;border-color:#c99a4a;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.45rem,3.2vw,2rem);line-height:1.25}
-.tsap-anniversary-feature p{color:#342b27;line-height:1.7}
-.tsap-anniversary-feature__links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
-.tsap-anniversary-feature__links a{display:inline-block;padding:.55rem .8rem;border:1px solid #8a642e;color:#4a1418;background:#fffaf1;font-weight:650;text-decoration:underline;text-underline-offset:3px}
-.tsap-anniversary-feature__links a:hover{background:#efe2cb}
-body.tsap-dark-mode .tsap-anniversary-feature{background:#211d1d!important;color:#f1e9dc!important;border-color:#8f754d!important}
-body.tsap-dark-mode .tsap-anniversary-feature__kicker{color:#f0d9ad!important}
-body.tsap-dark-mode .tsap-anniversary-feature h2{color:#f4dfbd!important;border-color:#8f754d!important}
-body.tsap-dark-mode .tsap-anniversary-feature p{color:#e5ddd2!important}
-body.tsap-dark-mode .tsap-anniversary-feature__links a{background:#30272a!important;color:#f4dfbd!important;border-color:#9d8052!important}
-body.tsap-dark-mode .tsap-anniversary-feature__links a:hover{background:#403236!important}
-@media(max-width:600px){.tsap-anniversary-feature__links{display:grid;grid-template-columns:1fr}.tsap-anniversary-feature__links a{text-align:center}}
-@media(prefers-reduced-motion:reduce){.tsap-anniversary-feature *{transition:none!important}}
+/* 30th anniversary and TSAP 3.0 home feature
+   Follows the site's standard card, colour and dark-mode tokens. */
+.tsap-anniversary-feature {
+  margin: 0 auto 1.8rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  border: 1px solid var(--border-main);
+  border-left: 5px solid #005cc5;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.tsap-anniversary-feature__kicker {
+  margin: 0 0 0.45rem;
+  color: var(--link-color);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tsap-anniversary-feature h2 {
+  margin: 0 0 0.8rem;
+  padding: 0;
+  border: 0;
+  color: var(--text-heading);
+  font-family: inherit;
+  font-size: clamp(1.45rem, 3.2vw, 2rem);
+  line-height: 1.3;
+}
+
+.tsap-anniversary-feature p {
+  margin: 0;
+  color: var(--text-main);
+  line-height: 1.7;
+}
+
+.tsap-anniversary-feature__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.tsap-anniversary-feature__links a {
+  color: var(--link-color);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.tsap-anniversary-feature__links a:hover {
+  color: var(--link-hover);
+}
+
+.tsap-anniversary-feature__links a:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+body.tsap-dark-mode .tsap-anniversary-feature {
+  background: var(--bg-surface) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border-main) !important;
+  border-left-color: #60a5fa !important;
+  box-shadow: none;
+}
+
+body.tsap-dark-mode .tsap-anniversary-feature__kicker,
+body.tsap-dark-mode .tsap-anniversary-feature__links a {
+  color: var(--link-color) !important;
+}
+
+body.tsap-dark-mode .tsap-anniversary-feature h2 {
+  color: var(--text-heading) !important;
+}
+
+body.tsap-dark-mode .tsap-anniversary-feature p {
+  color: var(--text-main) !important;
+}
+
+body.tsap-dark-mode .tsap-anniversary-feature__links a:hover {
+  color: var(--link-hover) !important;
+}
+
+@media (max-width: 600px) {
+  .tsap-anniversary-feature {
+    margin-bottom: 1.5rem;
+    padding: 1.15rem;
+    border-radius: 12px;
+  }
+
+  .tsap-anniversary-feature__links {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .tsap-anniversary-feature__links a {
+    width: fit-content;
+    max-width: 100%;
+    line-height: 1.5;
+  }
+}
 </style>
