@@ -18,17 +18,7 @@ created: 2025-10-19
   <p>The project reflects years of engagement with digital rights, open technology, and social research in India and beyond. It seeks to connect individual thought with public understanding, bridging ideas across disciplines and communities.</p>
 </div>
 
-<section class="tsap-anniversary-feature" aria-labelledby="tsap-anniversary-title">
-  <div class="tsap-anniversary-feature__kicker">A commemorative milestone · 29 November 2026</div>
-  <h2 id="tsap-anniversary-title">Thirty years of remembrance.</h2>
-  <p>The 30th death anniversary of Rev. A. M. A. Ayrookuzhiel (1933–1996) will be commemorated on Sunday, 29 November 2026, alongside the launch of TSAP 3.0. The commemoration will also mark the publication of <em>Essays on Dalits, Religion and Liberation II</em>, a posthumous collection of nine essays.</p>
-  <div class="tsap-anniversary-feature__links">
-    <a href="/amaa/30/">Commemoration</a>
-    <a href="/amaa/30-invitation/">Invitation and programme</a>
-    <a href="/amaa/edrl-ii-press-release/">New book · Press release</a>
-    <a href="/amaa/portal/">A. M. A. Ayrookuzhiel archive</a>
-  </div>
-</section>
+{% include 30-main-page-infobox.html %}
 
 <nav class="tsap-contents">
   <h2>Contents</h2>
@@ -402,87 +392,4 @@ body.tsap-dark-mode .content-link:hover {
 .tsap-anniversary-feature__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1.25rem;
-}
-
-.tsap-anniversary-feature__links a {
-  display: inline-block;
-  max-width: 100%;
-  padding: 0.85rem 1.25rem;
-  border-radius: 8px;
-  background: linear-gradient(135deg, #005cc5 0%, #0a2e57 100%);
-  color: #fff !important;
-  font-weight: 600;
-  line-height: 1.5;
-  text-decoration: none;
-  box-shadow: 0 4px 12px rgba(0, 92, 197, 0.3);
-}
-
-.tsap-anniversary-feature__links a:hover {
-  background: linear-gradient(135deg, #0047a0 0%, #051d3b 100%);
-  color: #fff !important;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.tsap-anniversary-feature__links a:focus-visible {
-  outline: 3px solid #1f5fbf;
-  outline-offset: 3px;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature {
-  background: #1f2937 !important;
-  color: #e5e7eb !important;
-  box-shadow: none !important;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature__kicker {
-  color: #cbd5e1 !important;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature h2 {
-  color: #f3f4f6 !important;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature p {
-  color: #e5e7eb !important;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature__links a {
-  background: #374151 !important;
-  color: #f3f4f6 !important;
-  border: 1px solid #4b5563;
-  box-shadow: none;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature__links a:hover {
-  background: #4b5563 !important;
-  color: #fff !important;
-}
-
-body.tsap-dark-mode .tsap-anniversary-feature__links a:focus-visible {
-  outline-color: #93c5fd;
-}
-
-@media (max-width: 768px) {
-  .tsap-anniversary-feature {
-    padding: 1.5rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .tsap-anniversary-feature {
-    padding: 1.25rem;
-  }
-
-  .tsap-anniversary-feature__links {
-    display: grid;
-    grid-template-columns: 1fr;
-  }
-
-  .tsap-anniversary-feature__links a {
-    text-align: center;
-  }
-}
-</style>
+  gap:
