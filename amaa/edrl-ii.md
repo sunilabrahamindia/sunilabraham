@@ -81,8 +81,4 @@ The paperback is designed in A5 format. The production workflow maintains the bo
 - *Indian Journal of Theology*, Vol. 26, No. 2, April–June 1977.
 - *Towards a Dalit Theology* (1988).
 
-## External Links
-
-- [*Essays on Dalits, Religion and Liberation* (2006)](/amaa/edrl/)
-
 {% include navbox-amaa.html %}
