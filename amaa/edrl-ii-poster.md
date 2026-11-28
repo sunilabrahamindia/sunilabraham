@@ -172,7 +172,7 @@ body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color:
   .edrl-launch-poster {
     width: 297mm !important; height: 420mm !important; max-width: none !important;
     margin: 0 !important; padding: 15mm 17mm 14mm !important; border: 0 !important;
-    gap: 7mm !important; overflow: hidden !important;
+    gap: 0 !important; justify-content: space-between !important; overflow: hidden !important;
     break-inside: avoid !important; page-break-inside: avoid !important;
     print-color-adjust: exact; -webkit-print-color-adjust: exact;
   }
@@ -182,10 +182,11 @@ body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color:
   .edrl-launch-main {
     grid-template-columns: minmax(0, 1fr) 91mm;
     gap: 12mm;
-    min-height: 0;
-    flex: 0 0 auto;
+    min-height: 205mm;
+    height: 205mm;
+    flex: 0 0 205mm;
     align-items: center;
-    margin-top: 12mm;
+    margin-top: 0;
   }
   .edrl-launch-description { margin-bottom: 7mm; font-size: 15pt; line-height: 1.4; }
   .edrl-launch-byline { margin-bottom: 8mm; font-size: 15pt; }
@@ -194,7 +195,7 @@ body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color:
   .edrl-launch-date-label { font-size: 9pt; }
   .edrl-launch-date { font-size: 20pt; }
   .edrl-launch-occasion { margin-top: 8mm; padding-left: 4mm; font-size: 13pt; }
-  .edrl-launch-cover img { max-height: 170mm; box-shadow: 0 2mm 5mm rgba(31,42,52,.12); }
+   .edrl-launch-cover img { max-height: 188mm; box-shadow: 0 2mm 5mm rgba(31,42,52,.12); }
   .edrl-launch-footer { padding-top: 5mm; }
   .edrl-launch-foreword { margin-bottom: 5mm; font-size: 15pt; }
   .edrl-launch-destination { padding-top: 4mm; gap: 7mm; }
