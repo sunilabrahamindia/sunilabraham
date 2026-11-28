@@ -15,8 +15,8 @@ created: 2026-11-28
 
   <section class="edrl-launch-main">
     <div class="edrl-launch-information">
-      <p class="edrl-launch-description">A collection of nine essays originally published between 1977 and 1990.</p>
       <p class="edrl-launch-byline">By <strong>A. M. Abraham Ayrookuzhiel</strong></p>
+      <p class="edrl-launch-description">A collection of nine essays originally published between 1977 and 1990.</p>
       <div class="edrl-launch-date-panel">
         <span class="edrl-launch-date-label">PUBLISHED</span>
         <strong class="edrl-launch-date">Sunday, 29 November 2026</strong>
