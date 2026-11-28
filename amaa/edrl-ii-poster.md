@@ -35,7 +35,6 @@ created: 2026-11-28
     <div class="edrl-launch-publication-details">
       <span>Paperback ISBN-13: 978-93-345-8524-7</span>
       <span>E-book ISBN-13: 978-93-345-1180-2</span>
-      <span>Published by The Sunil Abraham Project</span>
     </div>
     <div class="edrl-launch-destination">
       <div class="edrl-launch-url">
@@ -52,18 +51,17 @@ created: 2026-11-28
 
 <style>
 .edrl-launch-poster {
-  --ink: #15364d;
-  --blue: #164b70;
-  --muted: #34566d;
-  --paper: #eaf6fc;
-  --accent: #236b96;
+  --ink: #172b3d;
+  --blue: #173b5e;
+  --muted: #425466;
+  --paper: #f8f4ec;
+  --accent: #985326;
   box-sizing: border-box;
   width: 100%;
   max-width: 1050px;
   margin: 2rem auto;
   padding: 54px 58px;
   background: var(--paper);
-  background-image: linear-gradient(to bottom, #eaf6fc 0%, #dff1fa 42%, #cfe8f6 100%);
   color: var(--ink);
   border: 1px solid #d4cabb;
   font-family: Georgia, "Linux Libertine", "Times New Roman", serif;
@@ -72,7 +70,7 @@ created: 2026-11-28
   gap: 30px;
 }
 .edrl-launch-poster *, .edrl-launch-poster *::before, .edrl-launch-poster *::after { box-sizing: border-box; }
-.edrl-launch-header { padding: 18px 20px 24px; background: #d5edfa; border-bottom: 3px solid var(--blue); }
+.edrl-launch-header { padding-bottom: 24px; border-bottom: 3px solid var(--blue); }
 .edrl-launch-topline {
   display: inline-block;
   margin-bottom: 24px;
@@ -92,7 +90,7 @@ created: 2026-11-28
   flex: 1 1 auto;
   min-height: 560px;
 }
-.edrl-launch-information { min-width: 0; padding: 24px; background: #e2f2fa; }
+.edrl-launch-information { min-width: 0; }
 .edrl-launch-description {
   max-width: 440px;
   margin: 0 0 28px;
@@ -102,9 +100,9 @@ created: 2026-11-28
 }
 .edrl-launch-byline { margin: 0 0 28px; font-size: 23px; line-height: 1.35; }
 .edrl-launch-byline strong { display: block; margin-top: 4px; font-size: 27px; }
-.edrl-launch-date-panel { display: inline-block; padding: 18px 22px 20px; background: #b8ddf2; color: #15364d; }
-.edrl-launch-date-label { display: block; margin-bottom: 8px; color: #164b70; font: 700 12px/1.2 Arial, Helvetica, sans-serif; letter-spacing: .16em; }
-.edrl-launch-date { display: block; color: #15364d; font-size: 25px; line-height: 1.25; }
+.edrl-launch-date-panel { display: inline-block; padding: 18px 22px 20px; background: var(--blue); color: #fff; }
+.edrl-launch-date-label { display: block; margin-bottom: 8px; color: #f5d7b6; font: 700 12px/1.2 Arial, Helvetica, sans-serif; letter-spacing: .16em; }
+.edrl-launch-date { display: block; color: #fff; font-size: 25px; line-height: 1.25; }
 .edrl-launch-occasion {
   max-width: 430px;
   margin: 24px 0 0;
@@ -123,9 +121,9 @@ created: 2026-11-28
   border: 1px solid #d7c9b4;
   box-shadow: 0 8px 22px rgba(31,42,52,.15);
 }
-.edrl-launch-footer { padding: 18px 20px 16px; background: #d5edfa; border-top: 3px solid var(--blue); }
-.edrl-launch-foreword { margin: 0 0 12px; font-size: 21px; line-height: 1.4; }
-.edrl-launch-publication-details { display: flex; flex-wrap: wrap; gap: 7px 22px; margin: 0 0 14px; color: var(--muted); font: 13px/1.4 Arial, Helvetica, sans-serif; }
+.edrl-launch-footer { padding: 18px 0 12px; border-top: 3px solid var(--blue); }
+.edrl-launch-foreword { margin: 0 0 20px; padding: 8px 0 4px; font-size: 21px; line-height: 1.5; }
+.edrl-launch-publication-details { display: flex; flex-wrap: wrap; gap: 7px 22px; margin: 0 0 18px; color: var(--muted); font: 13px/1.4 Arial, Helvetica, sans-serif; }
 .edrl-launch-foreword span { margin-right: 8px; color: var(--muted); font-style: italic; }
 .edrl-launch-foreword strong { color: var(--ink); }
 .edrl-launch-destination {
@@ -150,7 +148,7 @@ created: 2026-11-28
 .edrl-launch-url a {
   color: var(--blue);
   font-size: 16px;
-  font-weight: 700;
+  font-weight: 400;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -183,7 +181,7 @@ body.tsap-dark-mode .edrl-launch-poster { background: #eaf6fc !important; color:
     break-inside: avoid !important; page-break-inside: avoid !important;
     print-color-adjust: exact; -webkit-print-color-adjust: exact;
   }
-  .edrl-launch-header { padding: 4mm 5mm 6mm; }
+  .edrl-launch-header { padding-bottom: 6mm; }
   .edrl-launch-topline { margin-bottom: 6mm; padding: 3mm 4mm; font-size: 11pt; }
   .edrl-launch-title { font-size: 39pt !important; line-height: 1.08; }
   .edrl-launch-main {
@@ -195,7 +193,6 @@ body.tsap-dark-mode .edrl-launch-poster { background: #eaf6fc !important; color:
     align-items: center;
     margin-top: 0;
   }
-  .edrl-launch-information { padding: 5mm; }
   .edrl-launch-description { margin-bottom: 7mm; font-size: 13.5pt; line-height: 1.42; }
   .edrl-launch-byline { margin-bottom: 8mm; font-size: 15pt; }
   .edrl-launch-byline strong { font-size: 19pt; }
@@ -204,8 +201,9 @@ body.tsap-dark-mode .edrl-launch-poster { background: #eaf6fc !important; color:
   .edrl-launch-date { font-size: 20pt; }
   .edrl-launch-occasion { margin-top: 8mm; padding-left: 4mm; font-size: 13pt; }
    .edrl-launch-cover img { max-height: 188mm; box-shadow: 0 2mm 5mm rgba(31,42,52,.12); }
-  .edrl-launch-footer { padding: 5mm 5mm 4mm; }
-  .edrl-launch-publication-details { gap: 2mm 6mm; margin-bottom: 3mm; font-size: 8.5pt; }
+  .edrl-launch-footer { padding: 7mm 0 5mm; }
+  .edrl-launch-foreword { margin-bottom: 5mm; padding: 2mm 0; }
+  .edrl-launch-publication-details { gap: 2mm 6mm; margin-bottom: 5mm; font-size: 8.5pt; }
   .edrl-launch-foreword { margin-bottom: 5mm; font-size: 15pt; }
   .edrl-launch-destination { padding-top: 4mm; gap: 7mm; }
   .edrl-launch-url span { margin-bottom: 2mm; font-size: 8pt; }
