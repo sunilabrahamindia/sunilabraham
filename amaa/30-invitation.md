@@ -241,18 +241,6 @@ created: 2026-09-27
 
   .amaa-portrait-frame img { width: 160px; }
 }
-
-/* Dark-mode adaptation: preserve the invitation's identity without a bright panel. */
-body.tsap-dark-mode .amaa-poster{--ink:#f0e7d9;--paper:#211d1b;--paper-deep:#302723;--line:rgba(226,210,185,.24);background:#211d1b!important;color:#f0e7d9!important;border-color:#756044!important;box-shadow:none}
-body.tsap-dark-mode .amaa-portrait-wrap,body.tsap-dark-mode .amaa-portrait-caption,body.tsap-dark-mode .amaa-note{background:#302723!important;color:#e9dfd1!important}
-body.tsap-dark-mode .amaa-portrait-frame{background:#e9dfd1;border-color:#8f754d}
-body.tsap-dark-mode .amaa-portrait-caption,body.tsap-dark-mode .amaa-event-venue{color:#d4c6b3!important}
-body.tsap-dark-mode .amaa-date-big,body.tsap-dark-mode .amaa-event-title{color:#f5eee4!important}
-body.tsap-dark-mode .amaa-savedate,body.tsap-dark-mode .amaa-event{border-color:#55463b!important}
-body.tsap-dark-mode .amaa-city,body.tsap-dark-mode .amaa-time,body.tsap-dark-mode .amaa-savedate-label,body.tsap-dark-mode .amaa-programme-heading .amaa-eyebrow2,body.tsap-dark-mode .amaa-footer-label{color:#e4c58b!important}
-body.tsap-dark-mode .amaa-footer{background:#211d1b!important;color:#f0e7d9!important}
-body.tsap-dark-mode .amaa-footer a{color:#f0d9ad!important}
-body.tsap-dark-mode .amaa-footer a:hover,body.tsap-dark-mode .amaa-footer a:focus{color:#fff!important}
 </style>
 
 <div class="amaa-poster" role="region" aria-label="A.M. Abraham Ayrookuzhiel 30th Death Anniversary Commemoration poster">
