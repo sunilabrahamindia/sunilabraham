@@ -11,13 +11,13 @@ created: 2026-11-28
 
 **FOR IMMEDIATE RELEASE**
 
-# *Essays on Dalits, Religion and Liberation II* Published on the Thirtieth Death Anniversary of A. M. Abraham Ayrookuzhiel
+## *Essays on Dalits, Religion and Liberation II* Published on the Thirtieth Death Anniversary of A. M. Abraham Ayrookuzhiel
 
 *The new volume brings together nine previously uncollected essays written between 1977 and 1990.*
 
 **29 November 2026 | India**
 
-The Sunil Abraham Project announces the publication of *Essays on Dalits, Religion and Liberation II*, a posthumous collection of nine essays by theologian and scholar A. M. Abraham Ayrookuzhiel (18 September 1933 – 29 November 1996). The book is published on the thirtieth anniversary of his death.
+*Essays on Dalits, Religion and Liberation II* is a posthumous collection of nine essays by theologian and scholar A. M. Abraham Ayrookuzhiel (18 September 1933 – 29 November 1996), published on the thirtieth anniversary of his death.
 
 The volume continues the work begun with *Essays on Dalits, Religion and Liberation*, published in 2006 by Asian Trading Corporation, Bangalore, for the Christian Institute for the Study of Religion and Society (CISRS). The first volume marked the tenth anniversary of Ayrookuzhiel's death and the Golden Jubilee of CISRS.
 
@@ -51,6 +51,21 @@ The nine essays in this second volume were originally published between 1977 and
 
 9. [*The Ideological Nature of the Emerging Dalit Consciousness* (1990)](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/)  
    The article traces emerging Dalit consciousness as an ideological and political response to caste oppression, examining its historical roots and counter-cultural expression.
+
+## Publication Details
+
+| Particular | Details |
+|---|---|
+| Title | *Essays on Dalits, Religion and Liberation II* |
+| Author | A. M. Abraham Ayrookuzhiel |
+| Foreword | Dr. Y. T. Vinayaraj |
+| Editor | Tito Dutta |
+| Publisher | The Sunil Abraham Project |
+| Language | English |
+| Publication date | Sunday, 29 November 2026 |
+| Paperback ISBN-13 | 978-93-345-8524-7 |
+| E-book ISBN-13 | 978-93-345-1180-2 |
+| Printed price | ₹120 (Rupees One Hundred and Twenty Only) |
 
 The volume includes a foreword by Dr. Y. T. Vinayaraj, Director of CISRS, and an Editor's Note by Tito Dutta.
 
