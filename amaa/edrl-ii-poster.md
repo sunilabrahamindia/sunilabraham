@@ -10,15 +10,13 @@ created: 2026-11-28
 <main class="edrl-launch-poster" aria-label="Book launch announcement poster">
   <header class="edrl-launch-header">
     <div class="edrl-launch-topline">BOOK LAUNCH</div>
-    <p class="edrl-launch-edition">A posthumous collection of nine essays</p>
     <h1 class="edrl-launch-title"><span>Essays on</span><span>Dalits, Religion and Liberation II</span></h1>
   </header>
   <section class="edrl-launch-main">
     <div class="edrl-launch-information">
-      <p class="edrl-launch-byline-label">BY</p>
-      <p class="edrl-launch-byline">A. M. Abraham Ayrookuzhiel</p>
-      <div class="edrl-launch-date-panel"><span class="edrl-launch-date-label">PUBLISHED</span><strong class="edrl-launch-date">29 November<br>2026</strong></div>
-      <p class="edrl-launch-occasion">On the occasion of the thirtieth death anniversary of A. M. A. Ayrookuzhiel</p>
+      <p class="edrl-launch-byline">By A. M. Abraham Ayrookuzhiel</p>
+      <div class="edrl-launch-date-panel"><span class="edrl-launch-date-label">PUBLISHED</span><strong class="edrl-launch-date">Sunday, 29 November 2026</strong></div>
+      <p class="edrl-launch-occasion">On the occasion of the thirtieth death anniversary of A. M. Abraham Ayrookuzhiel</p>
     </div>
     <figure class="edrl-launch-cover">
       <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/edrl-ii-front-cover-v-0.4.png" alt="Front cover of Essays on Dalits, Religion and Liberation II">
@@ -37,16 +35,14 @@ created: 2026-11-28
 .edrl-launch-poster *,.edrl-launch-poster *:before,.edrl-launch-poster *:after{box-sizing:border-box}
 .edrl-launch-header{border-bottom:2px solid var(--launch-blue);padding-bottom:28px}
 .edrl-launch-topline{display:inline-block;padding:10px 16px 9px;background:var(--launch-blue);color:#fff;font:700 17px/1 Arial,Helvetica,sans-serif;letter-spacing:.16em}
-.edrl-launch-edition{margin:28px 0 10px;color:var(--launch-accent);font:700 14px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.09em;text-transform:uppercase}
 .edrl-launch-title{margin:0;color:var(--launch-ink);font-size:clamp(43px,5.7vw,72px);line-height:1.04;letter-spacing:-.035em;font-weight:700}
 .edrl-launch-title span{display:block}
 .edrl-launch-main{display:grid;grid-template-columns:minmax(0,1fr) 330px;align-items:center;gap:42px;padding:6px 0 8px}
 .edrl-launch-information{min-width:0}
-.edrl-launch-byline-label{margin:0 0 5px;color:var(--launch-accent);font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.16em}
 .edrl-launch-byline{margin:0 0 34px;color:var(--launch-ink);font-size:25px;line-height:1.3;font-weight:700}
 .edrl-launch-date-panel{display:inline-block;min-width:245px;padding:19px 23px 21px;background:var(--launch-blue);color:#fff}
 .edrl-launch-date-label{display:block;margin-bottom:9px;color:#f5d7b6;font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.17em}
-.edrl-launch-date{display:block;color:#fff;font-size:34px;line-height:1.12}
+.edrl-launch-date{display:block;color:#fff;font-size:29px;line-height:1.2}
 .edrl-launch-occasion{max-width:390px;margin:25px 0 0;padding-left:17px;border-left:3px solid var(--launch-accent);color:var(--launch-muted);font-size:19px;line-height:1.45}
 .edrl-launch-cover{margin:0;text-align:center}
 .edrl-launch-cover img{display:block;width:100%;max-height:570px;object-fit:contain;border:1px solid #d7c9b4;box-shadow:0 8px 22px rgba(31,42,52,.15)}
@@ -73,11 +69,10 @@ html,body{width:297mm!important;height:420mm!important;margin:0!important;paddin
 .edrl-launch-edition{margin:7mm 0 2mm;font-size:10pt}
 .edrl-launch-title{font-size:43pt!important;line-height:1.05}
 .edrl-launch-main{grid-template-columns:minmax(0,1fr) 91mm;gap:12mm;min-height:185mm;flex:0 0 185mm}
-.edrl-launch-byline-label{font-size:10pt}
 .edrl-launch-byline{margin-bottom:10mm;font-size:18pt}
 .edrl-launch-date-panel{min-width:67mm;padding:5mm 6mm}
 .edrl-launch-date-label{font-size:9pt}
-.edrl-launch-date{font-size:27pt}
+.edrl-launch-date{font-size:22pt}
 .edrl-launch-occasion{margin-top:8mm;padding-left:4mm;font-size:14pt}
 .edrl-launch-cover img{max-height:168mm;box-shadow:0 2mm 5mm rgba(31,42,52,.12)}
 .edrl-launch-footer{padding-top:5mm}
