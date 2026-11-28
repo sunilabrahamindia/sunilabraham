@@ -57,6 +57,7 @@ The volume includes a foreword by Dr. Y. T. Vinayaraj, Director of CISRS, and an
 The book is published in paperback and e-book editions. Further publication details and access to the e-book are available on the [book page](/amaa/edrl-ii/).
 
 **Media contact:**  
-publications@sunilabraham.in
+publications@sunilabraham.in  
++91 96111 00817
 
 {% include navbox-amaa.html %}
