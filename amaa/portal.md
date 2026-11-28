@@ -874,15 +874,6 @@ body.tsap-dark-mode .gallery-item figcaption {
     border-color: #475569 !important;
   }
 }
-
-/* Align the portal's existing banner with the anniversary archive palette. */
-.amaa-banner-text{background:#6b1f24!important;color:#fff8eb!important;border:1px solid #c99a4a!important;border-radius:3px!important;box-shadow:0 2px 8px rgba(0,0,0,.35)!important;font-family:Georgia,"Times New Roman",serif!important;text-shadow:none!important;white-space:normal!important;width:max-content;max-width:90%;line-height:1.25}
-.amaa-banner img{border-color:#a9782f!important}
-.amaa-banner-flower{filter:none!important}
-body.tsap-dark-mode .amaa-banner-text{background:#3d171b!important;color:#fff8eb!important;border-color:#c99a4a!important}
-body.tsap-dark-mode .amaa-banner img{border-color:#8f754d!important}
-@media(max-width:600px){.amaa-banner-text{font-size:clamp(1rem,5vw,1.35rem)!important;padding:.45rem .7rem!important}}
-@media(prefers-reduced-motion:reduce){.amaa-banner-flower{transition:none!important}}
 </style>
 
 {% include navbox-amaa.html %}
