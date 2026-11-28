@@ -10,11 +10,25 @@ page_id: TSAP-0002
 created: 2025-10-19
 ---
 
+
+
 <div class="hero-intro">
   <p><strong>Welcome</strong> to the <strong>Sunil Abraham Project</strong> (TSAP). This space brings together notes, essays, research, and reflections on technology, policy, and society. It aims to make knowledge freely accessible, encourage collaborative learning, and preserve insights.</p>
   
   <p>The project reflects years of engagement with digital rights, open technology, and social research in India and beyond. It seeks to connect individual thought with public understanding, bridging ideas across disciplines and communities.</p>
 </div>
+
+<section class="tsap-anniversary-feature" aria-labelledby="tsap-anniversary-title">
+  <div class="tsap-anniversary-feature__kicker">A commemorative milestone · 29 November 2026</div>
+  <h2 id="tsap-anniversary-title">Thirty years of remembrance. A new chapter for TSAP.</h2>
+  <p>The Sunil Abraham Project will mark the 30th death anniversary of Rev. A. M. Abraham Ayrookuzhiel (1933–1996) and the launch of TSAP 3.0. The commemoration will also mark the publication of <em>Essays on Dalits, Religion and Liberation II</em>, a posthumous collection of nine essays.</p>
+  <div class="tsap-anniversary-feature__links">
+    <a href="/amaa/30/">Commemoration</a>
+    <a href="/amaa/30-invitation/">Invitation and programme</a>
+    <a href="/amaa/edrl-ii-press-release/">New book · Press release</a>
+    <a href="/amaa/portal/">A. M. A. Ayrookuzhiel archive</a>
+  </div>
+</section>
 
 <nav class="tsap-contents">
   <h2>Contents</h2>
@@ -347,4 +361,21 @@ body.tsap-dark-mode .content-link:hover {
   background: #2b3a4f !important;
   border-color: #60a5fa !important;
 }
+
+/* 30th anniversary and TSAP 3.0 home feature */
+.tsap-anniversary-feature{margin:0 auto 1.8rem;padding:clamp(1.2rem,3vw,2rem);border:1px solid #b58a4a;border-left:5px solid #6b1f24;background:#f7f2e9;color:#2b211f}
+.tsap-anniversary-feature__kicker{color:#6b1f24;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.tsap-anniversary-feature h2{margin:.55rem 0 .8rem;color:#4a1418;border-color:#c99a4a;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.45rem,3.2vw,2rem);line-height:1.25}
+.tsap-anniversary-feature p{color:#342b27;line-height:1.7}
+.tsap-anniversary-feature__links{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
+.tsap-anniversary-feature__links a{display:inline-block;padding:.55rem .8rem;border:1px solid #8a642e;color:#4a1418;background:#fffaf1;font-weight:650;text-decoration:underline;text-underline-offset:3px}
+.tsap-anniversary-feature__links a:hover{background:#efe2cb}
+body.tsap-dark-mode .tsap-anniversary-feature{background:#211d1d!important;color:#f1e9dc!important;border-color:#8f754d!important}
+body.tsap-dark-mode .tsap-anniversary-feature__kicker{color:#f0d9ad!important}
+body.tsap-dark-mode .tsap-anniversary-feature h2{color:#f4dfbd!important;border-color:#8f754d!important}
+body.tsap-dark-mode .tsap-anniversary-feature p{color:#e5ddd2!important}
+body.tsap-dark-mode .tsap-anniversary-feature__links a{background:#30272a!important;color:#f4dfbd!important;border-color:#9d8052!important}
+body.tsap-dark-mode .tsap-anniversary-feature__links a:hover{background:#403236!important}
+@media(max-width:600px){.tsap-anniversary-feature__links{display:grid;grid-template-columns:1fr}.tsap-anniversary-feature__links a{text-align:center}}
+@media(prefers-reduced-motion:reduce){.tsap-anniversary-feature *{transition:none!important}}
 </style>
