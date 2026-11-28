@@ -11,15 +11,9 @@
       <input
         type="text"
         name="q"
-        placeholder=" Search"
+        placeholder="Search this site"
         aria-label="Search this site"
-      />
-
-      <input
-        type="hidden"
-        name="q"
-        value=""
-        id="sc-hidden-search"
+        id="sc-site-search"
       />
     </form>
   </div>
@@ -195,19 +189,13 @@ body.tsap-dark-mode #sc-search-area input[type="text"]::placeholder {
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
-
   const form = document.querySelector('#sc-search-area form');
-
-  if (form) {
-    form.addEventListener('submit', function () {
-
-      const input = form.querySelector('input[type="text"]');
-
-      document.getElementById('sc-hidden-search').value =
-        'site:' + window.location.hostname + ' ' + input.value;
-    });
-  }
-
+  const input = document.getElementById('sc-site-search');
+  if (!form || !input) return;
+  form.addEventListener('submit', function () {
+    const query = input.value.trim();
+    input.value = query ? 'site:' + window.location.hostname + ' ' + query : 'site:' + window.location.hostname;
+  });
 });
 </script>
 {% endunless %}
