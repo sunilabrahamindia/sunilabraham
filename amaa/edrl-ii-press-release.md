@@ -71,6 +71,9 @@ The current working plan envisages a first phase during 2027, including the sele
 | Publication date | Sunday, 29 November 2026 |
 | Paperback ISBN-13 | 978-93-345-8524-7 |
 | E-book ISBN-13 | 978-93-345-1180-2 |
+| Cover illustration concept | Ezme Davis |
+| Cover design | Herbert Paul |
+| Typesetting | Tito Dutta |
 | Printed price | ₹120 (Rupees One Hundred and Twenty Only) |
 
 The volume includes a foreword by Dr. Y. T. Vinayaraj, Director of CISRS, and an Editor's Note by Tito Dutta.
