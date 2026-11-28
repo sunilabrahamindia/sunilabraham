@@ -21,7 +21,7 @@ created: 2025-10-19
 <section class="tsap-anniversary-feature" aria-labelledby="tsap-anniversary-title">
   <div class="tsap-anniversary-feature__kicker">A commemorative milestone · 29 November 2026</div>
   <h2 id="tsap-anniversary-title">Thirty years of remembrance.</h2>
-  <p>The Sunil Abraham Project will mark the 30th death anniversary of Rev. A. M. Abraham Ayrookuzhiel (1933–1996) and the launch of TSAP 3.0. The commemoration will also mark the publication of <em>Essays on Dalits, Religion and Liberation II</em>, a posthumous collection of nine essays.</p>
+  <p>The 30th death anniversary of Rev. A. M. A. Ayrookuzhiel (1933–1996) will be commemorated on Sunday, 29 November 2026, alongside the launch of TSAP 3.0. The commemoration will also mark the publication of <em>Essays on Dalits, Religion and Liberation II</em>, a posthumous collection of nine essays.</p>
   <div class="tsap-anniversary-feature__links">
     <a href="/amaa/30/">Commemoration</a>
     <a href="/amaa/30-invitation/">Invitation and programme</a>
