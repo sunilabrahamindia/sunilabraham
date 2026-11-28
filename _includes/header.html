@@ -68,12 +68,6 @@
      Subtitle
      ========================================================= */
 
-  .site-header .site-anniversary-note {
-    display: none; max-width: 42rem; margin: 0.65rem auto 0;
-    color: #6b1f24; font-family: Georgia, "Times New Roman", serif;
-    font-size: 0.92rem; letter-spacing: 0.02em;
-  }
-  .site-header.is-commemorative .site-anniversary-note { display: block; }
   .site-header .site-subtitle {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     font-size: 0.92rem;
@@ -113,8 +107,6 @@
      ========================================================= */
 
   @media (max-width: 768px) {
-
-    .site-header .site-anniversary-note { font-size: 0.82rem; padding: 0 0.5rem; }
 
     .site-header {
       padding: 1.5rem 0.8rem 1.3rem;
@@ -156,7 +148,6 @@
 <p class="site-subtitle" id="site-subtitle">
   Research · Innovation · Documentation
 </p>
-<p class="site-anniversary-note">Remembering Rev. A. M. Abraham Ayrookuzhiel (1933–1996) · 30 years</p>
 
 <script>
 if (window.location.hostname.includes('pages.dev')) {
@@ -194,7 +185,7 @@ document.addEventListener('DOMContentLoaded', () => {
     day: '2-digit'
   }).format(new Date());
 
-  if (indiaDate >= '2026-11-28') {
+  if (indiaDate >= '2026-11-28' && indiaDate <= '2026-12-01') {
     header.classList.add('is-commemorative');
   }
 })();
