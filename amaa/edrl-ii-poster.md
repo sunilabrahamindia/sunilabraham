@@ -32,7 +32,8 @@ created: 2026-11-28
 
   <footer class="edrl-launch-footer">
     <div class="edrl-launch-foreword"><p><span>Foreword by</span><strong>Dr. Y. T. Vinayaraj</strong></p><span class="edrl-launch-designation">Director, Christian Institute for the Study of Religion and Society (CISRS)</span></div>
-    <div class="edrl-launch-publication-details">
+    <div class="edrl-launch-details-box">
+      <div class="edrl-launch-publication-details">
       <span>Paperback ISBN-13: 978-93-345-8524-7</span>
       <span>E-book ISBN-13: 978-93-345-1180-2</span>
     </div>
@@ -44,6 +45,7 @@ created: 2026-11-28
       <div class="edrl-launch-qr-wrap">
         <img class="edrl-launch-qr" src="data:image/png;base64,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" alt="QR code linking to https://sunilabraham.in/edrl-ii/">
         <span>Scan to visit<br>the book page</span>
+      </div>
       </div>
     </div>
   </footer>
@@ -121,20 +123,19 @@ created: 2026-11-28
   border: 1px solid #d7c9b4;
   box-shadow: 0 8px 22px rgba(31,42,52,.15);
 }
-.edrl-launch-footer { padding: 18px 0 12px; border-top: 3px solid var(--blue); }
-.edrl-launch-foreword { margin: 0 0 20px; padding: 8px 0 4px; font-size: 21px; line-height: 1.5; }
+.edrl-launch-footer { padding: 7mm 0 0; border-top: 1px solid #d4cabb; }
+.edrl-launch-foreword { margin: 0 0 7mm; padding: 2mm 3mm 0; font-size: 15pt; line-height: 1.5; text-align: left; }
 .edrl-launch-foreword p { margin: 0; }
-.edrl-launch-designation { display: block; margin: 4px 0 0 112px; color: var(--muted); font: 13px/1.4 Arial, Helvetica, sans-serif; }
-.edrl-launch-publication-details { display: flex; flex-wrap: wrap; gap: 7px 22px; margin: 0 0 18px; color: var(--muted); font: 13px/1.4 Arial, Helvetica, sans-serif; }
+.edrl-launch-designation { display: block; margin: 1mm 0 0 24mm; color: var(--muted); font: 9pt/1.4 Arial, Helvetica, sans-serif; }
+.edrl-launch-publication-details { display: flex; flex-direction: column; gap: 2mm; margin: 0 0 7mm; color: var(--muted); font: 9pt/1.4 Arial, Helvetica, sans-serif; }
 .edrl-launch-foreword span { margin-right: 8px; color: var(--muted); font-style: italic; }
 .edrl-launch-foreword strong { color: var(--ink); }
+.edrl-launch-details-box { padding: 7mm 8mm; background: #efe7d8; }
 .edrl-launch-destination {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
-  padding-top: 15px;
-  border-top: 1px solid #c8bca9;
   font-family: Arial, Helvetica, sans-serif;
 }
 .edrl-launch-url { min-width: 0; }
@@ -165,7 +166,9 @@ body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color:
   .edrl-launch-main { grid-template-columns: 1fr; gap: 25px; min-height: 0; }
   .edrl-launch-cover { max-width: 250px; margin: 0 auto; }
   .edrl-launch-cover img { max-height: 390px; }
-  .edrl-launch-destination { align-items: flex-start; flex-direction: column; }
+  .edrl-launch-destination { align-items: flex-start; flex-direction: row; }
+  .edrl-launch-details-box { padding: 6mm; }
+  .edrl-launch-qr { width: 24mm; height: 24mm; }
 }
 @page { size: A3 portrait; margin: 0; }
 @media print {
@@ -203,12 +206,12 @@ body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color:
   .edrl-launch-date { font-size: 20pt; }
   .edrl-launch-occasion { margin-top: 8mm; padding-left: 4mm; font-size: 13pt; }
    .edrl-launch-cover img { max-height: 188mm; box-shadow: 0 2mm 5mm rgba(31,42,52,.12); }
-  .edrl-launch-footer { padding: 7mm 0 5mm; }
-  .edrl-launch-foreword { margin-bottom: 5mm; padding: 2mm 0; }
+  .edrl-launch-footer { padding: 7mm 0 0; }
+  .edrl-launch-foreword { margin-bottom: 7mm; padding: 2mm 3mm 0; font-size: 15pt; }
   .edrl-launch-designation { margin-left: 24mm; font-size: 9pt; }
-  .edrl-launch-publication-details { gap: 2mm 6mm; margin-bottom: 5mm; font-size: 8.5pt; }
-  .edrl-launch-foreword { margin-bottom: 5mm; font-size: 15pt; }
-  .edrl-launch-destination { padding-top: 4mm; gap: 7mm; }
+  .edrl-launch-publication-details { gap: 2mm; margin-bottom: 7mm; font-size: 9pt; }
+  .edrl-launch-details-box { padding: 7mm 8mm; }
+  .edrl-launch-destination { gap: 7mm; }
   .edrl-launch-url span { margin-bottom: 2mm; font-size: 8pt; letter-spacing: .04em; }
   .edrl-launch-url a { font-size: 11pt; }
   .edrl-launch-qr-wrap { gap: 3mm; font-size: 8pt; }
