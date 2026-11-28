@@ -629,3 +629,14 @@ body.tsap-dark-mode .preservation-status.status-not-started {
 }
 
 
+
+
+/* TSAP 3.0 shared component dark-mode refinements */
+body.tsap-dark-mode .navbar{background:#172334!important;border-color:#43516a!important;box-shadow:none!important}
+body.tsap-dark-mode .navbar a{color:#f1f5f9!important}
+body.tsap-dark-mode .navbar a:hover{background:#293b52!important;color:#fff!important}
+body.tsap-dark-mode .navbar a.active{background:#101b2a!important;color:#fff!important;box-shadow:inset 0 -3px 0 #d9bd82!important}
+body.tsap-dark-mode .navbar-toggle{background:#172334!important;color:#f8fafc!important}
+body.tsap-dark-mode .site-header .site-anniversary-note{color:#e4c58b!important}
+body.tsap-dark-mode footer .tsap-update{background:#29251f!important;color:#f0e5d1!important;border-color:#8f754d!important}
+body.tsap-dark-mode footer .tsap-update a{color:#f2d28b!important}
