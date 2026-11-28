@@ -453,16 +453,3 @@ pre {
 }
 
 
-
-
-/* TSAP 3.0 shared layout, focus and motion refinements */
-.site-wrapper{max-width:100%}
-main.content{border-radius:4px;padding:clamp(1.15rem,3vw,2.2rem)}
-.breadcrumb{overflow-wrap:anywhere}
-a{text-underline-offset:.16em}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1f5fbf;outline-offset:3px}
-@media(max-width:600px){body{max-width:100%}main.content{padding:1rem}}
-@media(prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
-}
