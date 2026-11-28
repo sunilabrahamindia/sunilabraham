@@ -52,7 +52,7 @@ created: 2026-11-28
   box-sizing: border-box;
   width: 100%;
   max-width: 1050px;
-  min-height: 1485px;
+  min-height: 0;
   margin: 2rem auto;
   padding: 58px 64px 54px;
   background: #fff;
@@ -61,8 +61,8 @@ created: 2026-11-28
   font-family: Georgia, "Linux Libertine", "Times New Roman", serif;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 28px;
+  justify-content: flex-start;
+  gap: 34px;
 }
 .edrl-launch-poster *,
 .edrl-launch-poster *::before,
@@ -79,7 +79,8 @@ created: 2026-11-28
   grid-template-columns: minmax(0, 1fr) 310px;
   align-items: center;
   gap: 34px;
-  flex: 1;
+  flex: 0 0 auto;
+  min-height: 680px;
 }
 .edrl-launch-series {
   margin: 0 0 22px;
@@ -111,13 +112,13 @@ created: 2026-11-28
 .edrl-launch-cover img {
   display: block;
   width: 100%;
-  max-height: 590px;
+  max-height: 650px;
   object-fit: contain;
   border: 1px solid #d6dce2;
   box-shadow: 0 5px 16px rgba(20, 35, 50, .13);
 }
 .edrl-launch-details {
-  padding: 25px 0 24px;
+  padding: 32px 0 30px;
   border-top: 1px solid var(--launch-rule);
   border-bottom: 1px solid var(--launch-rule);
   text-align: center;
@@ -226,7 +227,8 @@ body.tsap-dark-mode .edrl-launch-poster {
     margin: 0 !important;
     padding: 17mm 18mm 16mm !important;
     border: 0 !important;
-    gap: 7mm !important;
+    gap: 8mm !important;
+    justify-content: flex-start !important;
     overflow: hidden !important;
     break-inside: avoid !important;
     page-break-inside: avoid !important;
@@ -234,18 +236,18 @@ body.tsap-dark-mode .edrl-launch-poster {
     -webkit-print-color-adjust: exact;
   }
   .edrl-launch-topline { font-size: 14pt; padding-bottom: 4mm; border-bottom-width: 1.2mm; }
-  .edrl-launch-main { grid-template-columns: minmax(0, 1fr) 88mm; gap: 10mm; }
+  .edrl-launch-main { grid-template-columns: minmax(0, 1fr) 92mm; gap: 12mm; min-height: 190mm; flex: 0 0 190mm; }
   .edrl-launch-series { font-size: 9pt; margin-bottom: 6mm; }
-  .edrl-launch-title { font-size: 37pt !important; line-height: 1.1; }
+  .edrl-launch-title { font-size: 43pt !important; line-height: 1.12; }
   .edrl-launch-byline { margin-top: 9mm; font-size: 14pt; }
   .edrl-launch-byline strong { font-size: 17pt; }
-  .edrl-launch-cover img { max-height: 158mm; box-shadow: none; }
-  .edrl-launch-details { padding: 7mm 0; }
+  .edrl-launch-cover img { max-height: 168mm; box-shadow: none; }
+  .edrl-launch-details { padding: 9mm 0 8mm; }
   .edrl-launch-date-label { font-size: 9pt; }
   .edrl-launch-date { font-size: 24pt; }
   .edrl-launch-occasion { margin-top: 4mm; font-size: 13pt; }
   .edrl-launch-foreword { margin-top: 5mm; font-size: 12pt; }
-  .edrl-launch-footer { padding-top: 6mm; gap: 8mm; }
+  .edrl-launch-footer { padding-top: 7mm; gap: 8mm; }
   .edrl-launch-url span { font-size: 9pt; }
   .edrl-launch-url a { font-size: 16pt; }
   .edrl-launch-qr-wrap { font-size: 8pt; gap: 3mm; }
