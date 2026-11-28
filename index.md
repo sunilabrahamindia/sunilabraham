@@ -352,44 +352,4 @@ body.tsap-dark-mode .content-link:hover {
   border-color: #60a5fa !important;
 }
 
-/* Commemoration feature: match the featured article, media and cartoon cards. */
-.tsap-anniversary-feature {
-  margin: 0 auto 1.8rem;
-  padding: 2rem;
-  background: #fff;
-  color: #1a1a1a;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-  border-left: 5px solid #005cc5;
-}
-
-.tsap-anniversary-feature__kicker {
-  margin-bottom: 0.65rem;
-  color: #444;
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.tsap-anniversary-feature h2 {
-  margin: 0 0 1.25rem;
-  padding: 0;
-  border: 0;
-  color: #0a2e57;
-  font-family: inherit;
-  font-size: 1.3rem;
-  font-weight: 600;
-  line-height: 1.4;
-}
-
-.tsap-anniversary-feature p {
-  margin-bottom: 1rem;
-  color: #333;
-  line-height: 1.7;
-}
-
-.tsap-anniversary-feature__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap:
+</style>
