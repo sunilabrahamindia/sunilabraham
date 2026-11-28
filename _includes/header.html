@@ -12,6 +12,34 @@
   }
 
   /* =========================================================
+     Temporary 30th death anniversary commemorative ornament
+     Visible only on 29 November 2026 (India time).
+     ========================================================= */
+
+  .site-header .commemoration-mark {
+    display: none;
+    width: min(15rem, 72%);
+    height: auto;
+    margin: 0 auto 0.9rem;
+    color: #8b744b;
+  }
+
+  .site-header.is-commemorative .commemoration-mark {
+    display: block;
+  }
+
+  body.tsap-dark-mode .site-header .commemoration-mark {
+    color: #c5aa72 !important;
+  }
+
+  @media (max-width: 768px) {
+    .site-header .commemoration-mark {
+      width: min(12rem, 68%);
+      margin-bottom: 0.75rem;
+    }
+  }
+
+  /* =========================================================
      Title
      ========================================================= */
 
@@ -101,6 +129,19 @@
 
 <header class="site-header">
   <div class="brand">
+    <div class="commemoration-mark" aria-hidden="true">
+      <svg viewBox="0 0 320 36" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 18h112M203 18h112" />
+        <path d="M18 14v8M30 16v4M290 16v4M302 14v8" opacity=".65" />
+        <path d="M132 18c8-9 15-9 28 0-13 9-20 9-28 0Z" />
+        <path d="M188 18c-8-9-15-9-28 0 13 9 20 9 28 0Z" />
+        <path d="M160 5c7 5 7 21 0 26-7-5-7-21 0-26Z" />
+        <path d="M149 18h22M160 7v22" opacity=".7" />
+        <circle cx="160" cy="18" r="3.2" fill="currentColor" stroke="none" />
+        <circle cx="123" cy="18" r="1.5" fill="currentColor" stroke="none" />
+        <circle cx="197" cy="18" r="1.5" fill="currentColor" stroke="none" />
+      </svg>
+    </div>
     <div class="site-title">
       <a href="/">Sunil Abraham Project</a>
     </div>
@@ -131,3 +172,21 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
   </div>
 </header>
+
+<script>
+(function () {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+
+  const indiaDate = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Kolkata',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).format(new Date());
+
+  if (indiaDate === '2026-11-29') {
+    header.classList.add('is-commemorative');
+  }
+})();
+</script>
