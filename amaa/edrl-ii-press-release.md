@@ -23,6 +23,10 @@ The volume continues the work begun with *Essays on Dalits, Religion and Liberat
 
 The nine essays in this second volume were originally published between 1977 and 1990 and were not included in the 2006 collection. Seven appeared in *Religion and Society*, the journal of CISRS; one was published in the *Indian Journal of Theology*; and one appeared in the 1988 collection *Towards a Dalit Theology*. Their republication brings these writings together in a single volume.
 
+The book is being published as part of the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel. An in-person commemoration programme and exhibition will take place in Bengaluru, Karnataka, on Sunday, 29 November 2026. The programme will reflect on Ayrookuzhiel's life and work and present selected works, documents and archival material.
+
+The commemoration will also mark the announcement of a research initiative concerning Ayrookuzhiel's unfinished work on Dalits and Hindu religious identity. The proposed initiative will bring together surviving manuscript fragments, his published empirical studies and new documentation of religious and cultural life in Kottarakkara Taluk, Kerala. Its work is envisaged to include the recovery and examination of manuscript material, reconstruction of earlier research methods, and field documentation. The research framework and fellowship arrangements remain under development; the announcement does not imply that the proposed research has already been completed.
+
 ## Contents of the Volume
 
 1. [*The State of Hinduism in 2000 A.D.—Some Emerging Trends* (1977)](/amaa/state-of-hinduism-in-2000-ad/)  
