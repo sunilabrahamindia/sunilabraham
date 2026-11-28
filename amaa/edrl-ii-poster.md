@@ -181,7 +181,11 @@ body.tsap-dark-mode .edrl-launch-poster { background: #f8f4ec !important; color:
   .edrl-launch-title { font-size: 39pt !important; line-height: 1.08; }
   .edrl-launch-main {
     grid-template-columns: minmax(0, 1fr) 91mm;
-    gap: 12mm; min-height: 0; flex: 1 1 auto;
+    gap: 12mm;
+    min-height: 0;
+    flex: 0 0 auto;
+    align-items: center;
+    margin-top: 12mm;
   }
   .edrl-launch-description { margin-bottom: 7mm; font-size: 15pt; line-height: 1.4; }
   .edrl-launch-byline { margin-bottom: 8mm; font-size: 15pt; }
