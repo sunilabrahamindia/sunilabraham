@@ -23,7 +23,34 @@ The volume continues the work begun with *Essays on Dalits, Religion and Liberat
 
 The nine essays in this second volume were originally published between 1977 and 1990 and were not included in the 2006 collection. Seven appeared in *Religion and Society*, the journal of CISRS; one was published in the *Indian Journal of Theology*; and one appeared in the 1988 collection *Towards a Dalit Theology*. Their republication brings these writings together in a single volume.
 
-The essays engage with popular religious consciousness, Hindu-Christian dialogue, the relationship between religion and people's aspirations, and the study of religion. They also address Dalit theology, Dalit liberation and the ideological questions surrounding the emergence of Dalit consciousness.
+## Contents of the Volume
+
+1. [*The State of Hinduism in 2000 A.D.—Some Emerging Trends* (1977)](/amaa/state-of-hinduism-in-2000-ad/)  
+   Ayrookuzhiel examines secularisation, religious belief and possible future trends in Hinduism as India entered an increasingly scientific and modern age.
+
+2. [*Religion, Spirituality and Aspirations of the People* (1978)](/amaa/religion-spirituality-and-aspirations-of-the-people/)  
+   The essay explores people's aspirations for freedom, equality and social justice, the perceived role of religion in relation to those aspirations, and the implications for the study of Hinduism and inter-religious dialogue.
+
+3. [*The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue* (1979)](/amaa/living-hindu-popular-religious-consciousness/)  
+   Based on a study in Chirakkal, Kerala, the essay examines popular Hindu religious consciousness and reflects on religious experience, moral values, ritual and Hindu-Christian dialogue.
+
+4. [*The Church and the Study of Religion* (1981)](/amaa/the-church-and-the-study-of-religion/)  
+   Ayrookuzhiel argues for studying religion from the perspective of the poor, oppressed and marginalised, with particular attention to the relationship between religion, social structures, justice and human liberation.
+
+5. [*Religions and the Aspirations of the People* (1983)](/amaa/religions-and-the-aspirations-of-the-people/)  
+   The article examines how religions can serve established power or the aspirations of poor, marginalised and oppressed people, drawing on Dalit struggles and religious movements.
+
+6. [*Religion: A Way of Salvation or an Ideology of Oppression?* (1985)](/amaa/religion-way-salvation-ideology-oppression/)  
+   Drawing on an empirical study of Hindu village religion in Sarjapura Hobli, the essay examines how land, caste, worship, festivals and rites of passage reproduce social power and exclusion.
+
+7. [*Dalit Theology: A Movement of Counter-Culture* (1988)](/amaa/dalit-theology-movement-counter-culture/)  
+   The essay presents Dalit theology as a counter-cultural movement shaped by dependency, exclusion and resistance, and by the recovery of Dalit identity.
+
+8. [*Dalit Liberation—Some Reflections on Their Ideological Predicament* (1988)](/amaa/dalit-liberation-some-reflections-on-their-ideological-predicament/)  
+   Ayrookuzhiel examines the ideological divide between Gandhian integration and Ambedkarite independent struggle in the pursuit of Dalit liberation.
+
+9. [*The Ideological Nature of the Emerging Dalit Consciousness* (1990)](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/)  
+   The article traces emerging Dalit consciousness as an ideological and political response to caste oppression, examining its historical roots and counter-cultural expression.
 
 The volume includes a foreword by Dr. Y. T. Vinayaraj, Director of CISRS, and an Editor's Note by Tito Dutta.
 
