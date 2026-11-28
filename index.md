@@ -362,111 +362,127 @@ body.tsap-dark-mode .content-link:hover {
   border-color: #60a5fa !important;
 }
 
-/* 30th anniversary and TSAP 3.0 home feature
-   Follows the site's standard card, colour and dark-mode tokens. */
+/* Commemoration feature: match the featured article, media and cartoon cards. */
 .tsap-anniversary-feature {
   margin: 0 auto 1.8rem;
-  padding: clamp(1.25rem, 3vw, 2rem);
-  background: var(--bg-surface);
-  color: var(--text-main);
-  border: 1px solid var(--border-main);
-  border-left: 5px solid #005cc5;
+  padding: 2rem;
+  background: #fff;
+  color: #1a1a1a;
   border-radius: 16px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #005cc5;
 }
 
 .tsap-anniversary-feature__kicker {
-  margin: 0 0 0.45rem;
-  color: var(--link-color);
-  font-size: 0.78rem;
-  font-weight: 650;
-  letter-spacing: 0.08em;
+  margin-bottom: 0.65rem;
+  color: #444;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 
 .tsap-anniversary-feature h2 {
-  margin: 0 0 0.8rem;
+  margin: 0 0 1.25rem;
   padding: 0;
   border: 0;
-  color: var(--text-heading);
+  color: #0a2e57;
   font-family: inherit;
-  font-size: clamp(1.45rem, 3.2vw, 2rem);
-  line-height: 1.3;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .tsap-anniversary-feature p {
-  margin: 0;
-  color: var(--text-main);
+  margin-bottom: 1rem;
+  color: #333;
   line-height: 1.7;
 }
 
 .tsap-anniversary-feature__links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem 1.25rem;
-  margin-top: 1rem;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
 }
 
 .tsap-anniversary-feature__links a {
-  color: var(--link-color);
+  display: inline-block;
+  max-width: 100%;
+  padding: 0.85rem 1.25rem;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #005cc5 0%, #0a2e57 100%);
+  color: #fff !important;
   font-weight: 600;
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 3px;
+  line-height: 1.5;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 92, 197, 0.3);
 }
 
 .tsap-anniversary-feature__links a:hover {
-  color: var(--link-hover);
+  background: linear-gradient(135deg, #0047a0 0%, #051d3b 100%);
+  color: #fff !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .tsap-anniversary-feature__links a:focus-visible {
-  outline: 2px solid var(--link-color);
-  outline-offset: 4px;
-  border-radius: 2px;
+  outline: 3px solid #1f5fbf;
+  outline-offset: 3px;
 }
 
 body.tsap-dark-mode .tsap-anniversary-feature {
-  background: var(--bg-surface) !important;
-  color: var(--text-main) !important;
-  border-color: var(--border-main) !important;
-  border-left-color: #60a5fa !important;
-  box-shadow: none;
+  background: #1f2937 !important;
+  color: #e5e7eb !important;
+  box-shadow: none !important;
 }
 
-body.tsap-dark-mode .tsap-anniversary-feature__kicker,
-body.tsap-dark-mode .tsap-anniversary-feature__links a {
-  color: var(--link-color) !important;
+body.tsap-dark-mode .tsap-anniversary-feature__kicker {
+  color: #cbd5e1 !important;
 }
 
 body.tsap-dark-mode .tsap-anniversary-feature h2 {
-  color: var(--text-heading) !important;
+  color: #f3f4f6 !important;
 }
 
 body.tsap-dark-mode .tsap-anniversary-feature p {
-  color: var(--text-main) !important;
+  color: #e5e7eb !important;
+}
+
+body.tsap-dark-mode .tsap-anniversary-feature__links a {
+  background: #374151 !important;
+  color: #f3f4f6 !important;
+  border: 1px solid #4b5563;
+  box-shadow: none;
 }
 
 body.tsap-dark-mode .tsap-anniversary-feature__links a:hover {
-  color: var(--link-hover) !important;
+  background: #4b5563 !important;
+  color: #fff !important;
 }
 
-@media (max-width: 600px) {
+body.tsap-dark-mode .tsap-anniversary-feature__links a:focus-visible {
+  outline-color: #93c5fd;
+}
+
+@media (max-width: 768px) {
   .tsap-anniversary-feature {
-    margin-bottom: 1.5rem;
-    padding: 1.15rem;
-    border-radius: 12px;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tsap-anniversary-feature {
+    padding: 1.25rem;
   }
 
   .tsap-anniversary-feature__links {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 0.65rem;
   }
 
   .tsap-anniversary-feature__links a {
-    width: fit-content;
-    max-width: 100%;
-    line-height: 1.5;
+    text-align: center;
   }
 }
 </style>
