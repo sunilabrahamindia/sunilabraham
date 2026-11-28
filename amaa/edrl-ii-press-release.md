@@ -17,7 +17,7 @@ created: 2026-11-28
 
 **29 November 2026 | India**
 
-*Essays on Dalits, Religion and Liberation II* is a posthumous collection of nine essays by theologian and scholar A. M. Abraham Ayrookuzhiel (18 September 1933 – 29 November 1996), published on the thirtieth anniversary of his death.
+*Essays on Dalits, Religion and Liberation II* is a posthumous collection of nine essays by theologian and scholar Rev. A. M. Abraham Ayrookuzhiel (18 September 1933 – 29 November 1996), published on the thirtieth anniversary of his death.
 
 The volume continues the work begun with *Essays on Dalits, Religion and Liberation*, published in 2006 by Asian Trading Corporation, Bangalore, for the Christian Institute for the Study of Religion and Society (CISRS). The first volume marked the tenth anniversary of Ayrookuzhiel's death and the Golden Jubilee of CISRS.
 
