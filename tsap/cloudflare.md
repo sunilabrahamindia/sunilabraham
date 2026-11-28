@@ -114,25 +114,59 @@ This is a recognised maintenance limitation, not a claim that all untested featu
 
 ## Cloudflare Observability pricing notice
 
-On 29 October 2026, an email notice about upcoming Cloudflare Observability pricing changes was received at the project's administrative mailbox. A similar notice had been received at a personal mailbox on 27 October 2026. This entry records the substance of the notice without reproducing mailbox addresses, account identifiers, or other private information.
+On 29 October 2026, an email notice about upcoming Cloudflare Observability pricing changes was received at the project's administrative mailbox. A similar notice had been received at a personal mailbox on 27 October 2026. A further, more detailed notice with the subject "Notice] Cloudflare Observability pricing changes starting December 1, 2026" was received on 20 November 2026. This entry records the substance of the notices and the subsequent dashboard checks without reproducing mailbox addresses, account identifiers, or other private information.
 
-The notice states that the new pricing is due to take effect on 1 December 2026. Observability usage will be measured by the volume of log and trace data ingested and stored, rather than by the number of events. The notice describes these possible outcomes:
+The notices state that the new pricing is due to take effect on 1 December 2026. Observability will become a separate subscription, with volume-based pricing for log and trace data ingested and stored. The outcome depends on the account's existing plan:
 
-- **Workers Paid:** the account will automatically receive a paid Observability subscription. Usage will be billed at the existing pricing until 1 December 2026; after that date, usage beyond included allowances will be billed under the new Observability pricing.
-- **No Workers Paid plan or Enterprise contract:** the account will remain on the Free Observability plan, with no Observability charge under the notice. Ingestion will pause when the daily limit is reached and resume when the limit resets.
-- **Enterprise:** existing contract terms apply until renewal, after which the new pricing applies.
+- **Workers Paid:** the account automatically receives a paid Observability subscription. From 1 December 2026, usage beyond the included allowances is billed under the new Observability pricing.
+- **Workers Free, with no Enterprise contract:** the account remains on Observability Free and does not incur Observability charges. Ingestion pauses when the daily limit is reached and resumes when the limit resets.
+- **Enterprise:** existing contract terms continue until renewal, after which the new pricing applies.
 
-The notice says that no action is required merely to transition to the new pricing. It recommends reviewing usage and the pricing details before 1 December 2026. It also says that sampling can be adjusted to manage the volume of data ingested. The account's plan and actual Observability usage must be checked in the Cloudflare dashboard; the email alone does not establish which outcome applies to TSAP.
+### Pricing stated in the 20 November 2026 email
+
+| Plan | Included ingestion | Included retention/storage | Additional usage |
+|---|---:|---:|---|
+| Observability Free | 0.5 GB per day | 7-day retention | No additional paid usage; ingestion pauses at the daily limit |
+| Observability Paid | 50 GB per billing cycle | 10 GB-month per billing cycle | $0.25 per additional GB ingested and $0.10 per additional GB-month stored |
+
+The email states that ingestion and storage charges apply only to data ingested on or after 1 December 2026; usage from before that date will not be charged retroactively. The included allowances are shared across the covered datasets: Cloudflare Traces, Workers Logs and Workers Traces, Containers logs, R2 Data Access Logs, AI Gateway logs, Issues, and any future datasets enabled on the account.
+
+### Dashboard review on 28 November 2026
+
+The Cloudflare dashboard for the Sunil Abraham Project account was checked on 28 November 2026. The account was shown as **Workers Free — Active**, and the sunilabraham.in zone was shown on the Free plan. The account had not subscribed to Workers Paid.
+
+The Workers & Pages overview listed the TSAP Pages project and the Workers tsapbot-worker, tsaposaurus, status, and noindex. The overview showed 67 of 100,000 requests and 67 of 200,000 Observability events for the day at the time of checking.
+
+The Observability dashboard confirmed that Workers Free includes 200,000 events of Observability data per day, with new event ingestion pausing at the daily limit until 00:00 UTC. The Observability Usage page showed the current cycle as 1–30 November 2026, with the following usage:
+
+| Usage measure | Dashboard reading on 28 November 2026 |
+|---|---:|
+| Ingested today | 0.00 / 0.50 GB |
+| Workers Logs in the current cycle | 0.04 GB |
+| Events recorded for Workers Logs | 8.1K |
+| Average event size | 5.3 kB |
+| Days at the daily cap | 0 of 28 days |
+| Retention | 7 days |
+
+The separate billable-usage view showed 0 B for Argo traffic and 0 B for Spectrum. That view noted that its data is refreshed daily and is an estimate; it was not treated as a complete invoice or subscription audit.
+
+### Assessment for the TSAP account
+
+The dashboard checks establish that the Sunil Abraham Project account was on Workers Free, not Workers Paid, on 28 November 2026. Under the terms stated in the 20 November email, it therefore remains on Observability Free and is not automatically converted to a paid Observability subscription on 1 December. The usage shown was comfortably within the Free allowance.
+
+No Workers were disabled or deleted, and no logging, tracing, or sampling settings were changed in response to this notice. There was no operational reason to disable the project's Workers merely to avoid the new Observability charges. The Free plan's stated behaviour is to pause ingestion at its daily limit, rather than charge for additional ingestion.
+
+This assessment is specific to the Sunil Abraham Project account checked on 28 November 2026. It does not establish the plan or usage of any separate personal Cloudflare account, which must be checked independently.
 
 ### Action points before 1 December 2026
 
-1. Check the account's Workers plan and whether a paid Observability subscription will apply.
-2. Review Observability usage, including log and trace ingestion and stored data, in the Cloudflare dashboard.
-3. Read the pricing details linked in the notice and compare them with the account's actual usage and included allowances.
-4. If usage could exceed the relevant allowance, decide whether to adjust logging, tracing, or sampling before the new pricing takes effect.
-5. Recheck the account before the effective date. The absence of a saved payment card, by itself, does not establish which plan or billing outcome applies.
+1. **Completed on 28 November 2026:** checked the Workers plan and confirmed that the Sunil Abraham Project account was on Workers Free.
+2. **Completed on 28 November 2026:** reviewed Observability usage, including daily ingestion, Workers Logs volume, event count, retention, and days at the daily cap.
+3. **Completed on 28 November 2026:** reviewed the available billable-usage view for Argo and Spectrum; both showed zero usage. This view was not treated as a complete billing audit.
+4. **No configuration change required for this account:** keep the existing Workers active. No change to logging, tracing, or sampling was made because the account was on Workers Free and the recorded usage was well within its allowance.
+5. **Still to check:** review the separate personal Cloudflare account, if it is used, and confirm its Workers plan and Observability usage independently.
 
-No account settings have been changed as part of documenting this notice. The pricing change and its effect on the project's account remain to be verified.
+The email says that no action is required merely to transition to the new pricing. This record distinguishes the email's stated pricing rules from the account-specific findings observed in the dashboard on 28 November 2026.
 
 ## Design considerations
 
