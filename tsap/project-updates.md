@@ -22,6 +22,10 @@ In June 2026, the number and frequency of project announcements increased. For t
 
 Each entry should indicate whether that was featured in the website footer, on a dedicated project page, or through another communication channel.
 
+## November 2026
+
+- 29 November 2026: [**Essays on Dalits, Religion and Liberation II**](/amaa/edrl-ii) has been published on the [**30th death anniversary commemoration**](/amaa/30) of A. M. A. Ayrookuzhiel. *(✅ Featured in: Website footer)*
+
 ## October 2026
 
 - 15 October 2026: The [**seventh bulletin**](/amaa/30-bulletins/#bulletin-7) on preparations for the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel has been published. *(✅ Featured in: Website footer)*
