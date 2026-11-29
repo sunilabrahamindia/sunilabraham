@@ -3,7 +3,7 @@ layout: default
 title: Essays on Dalits, Religion and Liberation II Published on Thirtieth Death Anniversary of A. M. Abraham Ayrookuzhiel
 permalink: /amaa/edrl-ii-press-release/
 description: Essays on Dalits, Religion and Liberation II, a collection of nine essays by A. M. Abraham Ayrookuzhiel, is published on the thirtieth anniversary of his death.
-categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Essays on Dalits, Religion and Liberation", "Essays on Dalits, Religion and Liberation II", "Books"]
+categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Essays on Dalits, Religion and Liberation", "Essays on Dalits, Religion and Liberation II", "Books", "Press Releases"]
 date: 2026-11-29
 source: "The Sunil Abraham Project"
 created: 2026-11-28
