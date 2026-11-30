@@ -490,7 +490,7 @@ The next bulletin is scheduled for Sunday, 15 November 2026, and will report on 
 
 ## Bulletin 8 {#bulletin-8}
 
-🗓️ **Expected date:** Saturday, 28 November 2026
+🗓️ **Expected date:** 6 December 2026
 
 **Publication delayed:** This bulletin has been delayed because its scheduled publication coincided with the work involved in publishing [*Essays on Dalits, Religion and Liberation II*](/amaa/edrl-ii/) and preparations for the [30th Death Anniversary Commemoration of Rev. A. M. A. Ayrookuzhiel](/amaa/30/), both scheduled for 29 November 2026. Bulletin 8 is now expected to be published on Saturday, 28 November 2026.
 
