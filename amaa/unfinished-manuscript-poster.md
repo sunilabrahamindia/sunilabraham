@@ -2,7 +2,7 @@
 layout: default
 title: "Unfinished Manuscript: Dalits and Hindu Religious Identity"
 description: "An overview of the research initiative concerning A. M. A. Ayrookuzhiel's unfinished manuscript, bringing together manuscript fragments, published writings and contemporary field documentation."
-categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, Research]
+categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, Posters]
 permalink: /amaa/unfinished-manuscript-poster/
 created: 2026-11-27
 ---
