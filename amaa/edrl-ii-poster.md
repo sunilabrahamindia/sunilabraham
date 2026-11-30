@@ -16,7 +16,7 @@ created: 2026-11-28
   <section class="edrl-launch-main">
     <div class="edrl-launch-information">
       <p class="edrl-launch-byline">By <strong>A. M. Abraham Ayrookuzhiel</strong></p>
-      <p class="edrl-launch-description">A posthumous companion volume to <em>Essays on Dalits, Religion and Liberation</em> (2006), this collection brings together nine essays by A. M. Abraham Ayrookuzhiel, originally published between 1977 and 1990, exploring religion, popular religious consciousness, caste, Dalit identity, theology and liberation.</p>
+      <p class="edrl-launch-description">A posthumous companion volume to <em>Essays on Dalits, Religion and Liberation</em> (2006), this collection brings together nine essays by A. M. Abraham Ayrookuzhiel, originally published between 1977 and 1990, exploring religion, religious consciousness, caste, Dalit identity, theology and liberation.</p>
       <div class="edrl-launch-date-panel">
         <span class="edrl-launch-date-label">PUBLICATION DATE</span>
         <strong class="edrl-launch-date">Sunday, 29 November 2026</strong>
