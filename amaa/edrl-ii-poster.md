@@ -2,7 +2,7 @@
 layout: default
 title: "Book Launch: Essays on Dalits, Religion and Liberation II"
 description: "Book launch poster for Essays on Dalits, Religion and Liberation II by A. M. Abraham Ayrookuzhiel."
-categories: [A. M. A. Ayrookuzhiel, Books, Essays on Dalits Religion and Liberation II, 30th Death Anniversary Commemoration]
+categories: [A. M. A. Ayrookuzhiel, Posters, Essays on Dalits Religion and Liberation II, 30th Death Anniversary Commemoration]
 permalink: /amaa/edrl-ii-poster/
 created: 2026-11-28
 ---
