@@ -5,6 +5,7 @@ permalink: /amaa/swami-anand-thirth-2026-reprint/
 categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Swami Anand Thirth", "Books"]
 description: "The 2026 reprint of Rev. A. M. A. Abraham Ayrookuzhiel's 1987 study of Swami Anand Thirth, untouchability and the limitations of the Gandhian approach to social reform."
 created: 2026-12-01
+homepage_featured: true
 ---
 
 ***Swami Anand Thirth: Untouchability, Gandhian Solution on Trial*** is a scholarly monograph by Reverend [Athanasius Mathen Abraham Ayrookuzhiel](/amaa/), examining the life and social reform activities of Swami Anand Thirth, a monk from Kerala known for his lifelong campaign against untouchability. The study traces Anand Thirth's engagement with caste discrimination, religious institutions, nationalist politics and social reform movements, examining his efforts to establish alternative spaces for communities subjected to caste-based exclusion. Drawing on the Swami's memoirs, personal papers, interviews and historical records, Ayrookuzhiel evaluates the relationship between Gandhian approaches to social reform and the persistent realities of caste oppression.
