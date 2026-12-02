@@ -57,7 +57,7 @@ I may also be lazy about maintaining this list and might not add every film or s
       </div>
       <div>
         <dt>IMDb</dt>
-        <dd><a href="https://www.imdb.com/title/tt28540171/">Welcome to the Jungle on IMDb</a></dd>
+        <dd><a href="https://www.imdb.com/title/tt28540171/"><em>Welcome to the Jungle</em></a> on IMDb</dd>
       </div>
     </dl>
   </article>
@@ -102,7 +102,7 @@ I may also be lazy about maintaining this list and might not add every film or s
       </div>
       <div>
         <dt>IMDb</dt>
-        <dd><a href="https://www.imdb.com/title/tt12042730/">Project Hail Mary on IMDb</a></dd>
+        <dd><a href="https://www.imdb.com/title/tt12042730/"><em>Project Hail Mary</em></a> on IMDb</dd>
       </div>
     </dl>
   </article>
