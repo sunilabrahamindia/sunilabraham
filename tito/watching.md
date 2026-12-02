@@ -21,6 +21,47 @@ I may also be lazy about maintaining this list and might not add every film or s
 
 <div class="watching-log">
 
+  <article class="watching-entry" aria-labelledby="welcome-to-the-jungle">
+    <p class="watching-status watching-status-watched">Watched</p>
+
+    <h2 id="welcome-to-the-jungle">Welcome to the Jungle</h2>
+
+    <dl class="watching-details">
+      <div>
+        <dt>Release year</dt>
+        <dd>2026</dd>
+      </div>
+      <div>
+        <dt>Director</dt>
+        <dd>Ahmed Khan</dd>
+      </div>
+      <div>
+        <dt>Cast</dt>
+        <dd>Akshay Kumar, Suniel Shetty, Jackie Shroff, Paresh Rawal, Arshad Warsi, Raveena Tandon, Jacqueline Fernandez, Disha Patani, Johnny Lever, Rajpal Yadav, Farida Jalal, Lara Dutta, Tusshar Kapoor, Shreyas Talpade and Aftab Shivdasani</dd>
+      </div>
+      <div>
+        <dt>Genre</dt>
+        <dd>Action, adventure, comedy</dd>
+      </div>
+      <div>
+        <dt>Runtime</dt>
+        <dd>2 hours 45 minutes</dd>
+      </div>
+      <div>
+        <dt>Language</dt>
+        <dd>Hindi</dd>
+      </div>
+      <div>
+        <dt>Date watched</dt>
+        <dd>Wednesday, 2 December 2026</dd>
+      </div>
+      <div>
+        <dt>IMDb</dt>
+        <dd><a href="https://www.imdb.com/title/tt28540171/">Welcome to the Jungle on IMDb</a></dd>
+      </div>
+    </dl>
+  </article>
+
   <article class="watching-entry" aria-labelledby="project-hail-mary">
     <p class="watching-status watching-status-watched">Watched</p>
 
