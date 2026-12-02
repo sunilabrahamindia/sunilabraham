@@ -2,7 +2,7 @@
 layout: default
 title: "Editorial Source Audit: Seventh Stage — Chapter Title and Publication-Note Layout"
 permalink: /amaa/30-editorial-source-audit-seventh-stage/
-categories: [A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration]
+categories: [A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, "Documentation of Essays on Dalits, Religion and Liberation II"]
 description: "Seventh-stage editorial source audit for Essays on Dalits, Religion and Liberation II, recording chapter-title line balancing, original-publication label layout and print-build verification."
 page_id: TSAP-1390
 created: 2026-11-21
