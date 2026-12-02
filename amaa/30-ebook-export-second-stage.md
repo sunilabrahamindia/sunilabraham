@@ -2,7 +2,7 @@
 layout: default
 title: "E-book Export: Second Stage"
 permalink: /amaa/30-ebook-export-second-stage/
-categories: [A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration]
+categories: [A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, "Documentation of Essays on Dalits, Religion and Liberation II"]
 description: "Second-stage planning and audit record for the EPUB edition of Essays on Dalits, Religion and Liberation II."
 page_id: TSAP-1391
 created: 2026-11-22
