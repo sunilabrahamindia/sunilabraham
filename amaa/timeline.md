@@ -7,6 +7,8 @@ description: "A chronological timeline of the life, education and research caree
 created: 2026-12-03
 ---
 
+{% include under-construction.html %}
+
 **Athanasius Mathen Abraham Ayrookuzhiel** (18 September 1933 – 29 November 1996), known as **Rev. A. M. A. Ayrookuzhiel**, was an Indian theologian, priest and scholar whose work contributed to contextual theology, Dalit studies and the sociology of religion.
 
 This page presents a chronological timeline of significant dated events in his life, education and research career. It includes events for which a specific date, month and year, or year can be established.
