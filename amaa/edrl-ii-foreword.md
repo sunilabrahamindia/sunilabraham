@@ -40,7 +40,7 @@ Furthermore, he encourages churches in India to engage in more meaningful dialog
 
 A particularly noteworthy aspect of Ayrookuzhiel's writings is his vision of a new form of sacredness that is both immanent and imminent. He conceptualizes a sacred being - a God - who exists alongside people, speaks in the voice of those struggling, and walks with them toward a hopeful reality where justice flows abundantly and all individuals coexist in a culture of fraternity. This notion of sacredness, referred to as "Sacrafanations" in the title of CISRS' festschrift honoring Ayrookuzhiel (2023), interweaves and intertwines the sacred with the profane, rejecting the dichotomy of the two in favor of their interconnectedness, as expressed through the socio-political aspirations of the former untouchables - the Dalits.
 
-When Ayrookuzhiel refers to God as *Potten Teyyam*, drawing on a Dalit counter-religious tradition in northern Kerala, he envisions the sacred as an embodiment of immanent *shakti* - energy - a reflection of the collective vulnerability that persists. He reminds us of the critical insights offered by contemporary radical materialist traditions in religion, particularly the thoughts of Giorgio Agamben, a contemporary Italian philosopher and theologian, who famously asserted that "profane is my God" (1993:90).[^1] Through this lens, Ayrookuzhiel encourages a re-evaluation of the relationship between the divine and the struggles of the marginalized, emphasizing the transformative potential of this connection.
+When Ayrookuzhiel refers to God as *Potten Teyyam*, drawing on a Dalit counter-religious tradition in northern Kerala, he envisions the sacred as an embodiment of immanent *shakti* - energy - a reflection of the collective vulnerability that persists. He reminds us of the critical insights offered by contemporary radical materialist traditions in religion, particularly the thoughts of Giorgio Agamben, a contemporary Italian philosopher and theologian, who famously asserted that "profane is my God" (1993:90).<sup id="ref-1"><a href="#note-1">1</a></sup> Through this lens, Ayrookuzhiel encourages a re-evaluation of the relationship between the divine and the struggles of the marginalized, emphasizing the transformative potential of this connection.
 
 Ayrookuzhiel draws attention to the poignant song of *Potten Teyyam*, a revered symbol within the Dalit community. The term "*Potten*," which translates to "fool," when combined with "*Theyyam*," conveys the notion of the "divine fool." This intriguing concept embodies an apparent foolishness that hides profound theological insights. Theyyam itself represents a vibrant performance art that finds its roots in the term "*Daivam*," meaning God. This etymology highlights a significant theological perspective: the sacred is intricately linked to the inherent energy of resistance among the marginalized, rather than being seen as a transcendent reality who comes to the world to offer salvation.
 
@@ -58,7 +58,7 @@ In a striking verse, the imagery comes alive:
     You make offerings to God.<br>
     If so, what distinctions are there<br>
     Between us?
-  </em>[^2]
+  </em><sup id="ref-2"><a href="#note-2">2</a></sup>
 </div>
 
 This evocative imagery prompts us to reflect on the equality inherent in creation, regardless of societal status, pure or impure. In this spirit, the CISRS takes great pride in introducing the profound insights shared by our visionary pioneer. He laid the groundwork for an egalitarian ideology and theological framework that serves as the foundation for our institute. As we gather to read and share these teachings among friends and well-wishers, we commemorate the life and insights of A. M. A. Ayrookuzhiel. May his enduring legacy and critical reflections continue to inspire our readings and engagements.
@@ -70,7 +70,17 @@ This evocative imagery prompts us to reflect on the equality inherent in creatio
   </div>
 </div>
 
-[^1]: Giorgio Agamben, *The Coming Community* (Minneapolis: University of Minnesota, 1993), 90.
-[^2]: Song cited by A.M.A Ayrookuzhiel in his book titled *The Sacred in Popular Hinduism* (Bangalore: CISRS, 1983).
+## Notes
+
+<ol>
+<li id="note-1">
+  Giorgio Agamben, <em>The Coming Community</em> (Minneapolis: University of Minnesota, 1993), 90.
+  <a href="#ref-1">↩</a>
+</li>
+<li id="note-2">
+  Song cited by A.M.A Ayrookuzhiel in his book titled <em>The Sacred in Popular Hinduism</em> (Bangalore: CISRS, 1983).
+  <a href="#ref-2">↩</a>
+</li>
+</ol>
 
 {% include navbox-amaa.html %}
