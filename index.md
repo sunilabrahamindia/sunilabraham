@@ -18,8 +18,6 @@ created: 2025-10-19
   <p>The project reflects years of engagement with digital rights, open technology, and social research in India and beyond. It seeks to connect individual thought with public understanding, bridging ideas across disciplines and communities.</p>
 </div>
 
-{% include 30-main-page-infobox.html %}
-
 <nav class="tsap-contents">
   <h2>Contents</h2>
   <div class="contents-grid">
