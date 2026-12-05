@@ -12,9 +12,7 @@ created: 2026-12-05
 
 This page reproduces the Editor's Note and Acknowledgement from the print edition of [*Essays on Dalits, Religion and Liberation II*](/amaa/edrl-ii/) (2026), prepared by Tito Dutta.
 
-<div style="text-align:center; margin-bottom:1.5rem;">
-  <strong>EDITOR'S NOTE</strong>
-</div>
+## EDITOR'S NOTE
 
 *Essays on Dalits, Religion and Liberation II* by A. M. Abraham Ayrookuzhiel is being published on the occasion of the thirtieth death anniversary of the author. This volume continues the work begun with the publication of *Essays on Dalits, Religion and Liberation* in 2006, marking the tenth anniversary of his death. The first volume was published by the Asian Trading Corporation, Bangalore, for the Christian Institute for the Study of Religion and Society (CISRS), with a foreword by Dr. Godwin Shiri and an introduction by Dr. K. C. Abraham.
 
@@ -24,7 +22,7 @@ The essays reflect A. M. Abraham Ayrookuzhiel's sustained engagement with Dalit 
 
 The work of collecting and documenting his writings remains ongoing. Further essays and related materials may be identified as the archival work proceeds. Any errors or inaccuracies brought to my attention will be examined and, where necessary, addressed in a subsequent edition.
 
-## Acknowledgement
+### Acknowledgement
 
 We would like to express our sincere gratitude to everyone who generously shared their valuable inputs and extended their kind cooperation during the production of this book. The names mentioned below represent only a few among the many people whose contributions and support we gratefully acknowledge.
 
