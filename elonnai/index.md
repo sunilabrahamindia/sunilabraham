@@ -10,8 +10,6 @@ created: 2026-07-31
 homepage_featured: true
 ---
 
-{% include notice.html message="This biographical article is under development. Additional information, references, primary sources, original content including interviews, and bibliographic details will be incorporated gradually as reliable material becomes available." %}
-
 **Elonnai Hickok** (IPA: /ˈɛlənaɪ ˈhɪkɒk/) is a technology policy researcher and digital rights specialist whose work spans privacy, cybersecurity, surveillance, digital identity, intermediary liability, internet governance and artificial intelligence. She is the Managing Director of the Global Network Initiative (GNI), a multistakeholder organisation working on freedom of expression and privacy in the technology sector.
 
 Hickok previously held senior roles at the [Centre for Internet and Society](/cis/) (CIS), India, where her work included policy engagement on Aadhaar, privacy and data protection, surveillance and cybersecurity. Her work on Indian privacy policy included analysis of proposals for privacy legislation and the recommendations of the Group of Experts on Privacy, chaired by Justice A. P. Shah. She has also held research and advisory roles with international organisations and multistakeholder initiatives, and has served in the Freedom Online Coalition Advisory Network, the Global Internet Forum to Counter Terrorism's Independent Advisory Committee and the Christchurch Call Advisory Network.
