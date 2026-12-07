@@ -9,7 +9,7 @@ source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North 
 created: 2026-12-07
 ---
 
-This page reproduces the preface to [*The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*](/amaa/the-sacred-in-popular-hinduism-chirakkal-north-malabar/) (1983), written by [A. M. A. Ayrookuzhiel](/amaa/). The preface is not signed, but its first-person account of the research, his work at the Christian Institute for the Study of Religion and Society (CISRS), and the preparation of the manuscript strongly indicate that he wrote it.
+This page reproduces the preface by [A. M. A. Ayrookuzhiel](/amaa/) to *The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar* (1983).
 
 ## Preface
 
