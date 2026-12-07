@@ -10,7 +10,7 @@ created: 2026-12-06
 homepage_featured: true
 ---
 
-This page reproduces the original foreword to [*The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*](/amaa/the-sacred-in-popular-hinduism-chirakkal-north-malabar/) (1983), written by M. M. Thomas.
+This page reproduces the original foreword by [M. M. Thomas](/amaa/) to *The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar* (1983), a book by [A. M. A. Ayrookuzhiel](/amaa/).
 
 <div style="text-align:center; margin-bottom:1.5rem;">
   <strong>FOREWORD</strong>
