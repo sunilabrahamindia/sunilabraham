@@ -3,12 +3,13 @@ layout: default
 title: "Preface to The Sacred in Popular Hinduism"
 permalink: /amaa/the-sacred-in-popular-hinduism-preface/
 categories: [A. M. A. Ayrookuzhiel, "The Sacred in Popular Hinduism"]
-description: "The unsigned and undated preface to A. M. A. Ayrookuzhiel's 1983 study The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar."
+description: "The unsigned and undated preface written by A. M. A. Ayrookuzhiel for his 1983 study The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar."
+authors: ["A. M. A. Ayrookuzhiel"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar"
 created: 2026-12-07
 ---
 
-This page reproduces the unsigned and undated preface to *The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar* (1983).
+This page reproduces the unsigned and undated preface written by [A. M. A. Ayrookuzhiel](/amaa/) to *The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar* (1983).
 
 ## Preface
 
