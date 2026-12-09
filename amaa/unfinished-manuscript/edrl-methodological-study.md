@@ -4,6 +4,7 @@ title: "Methodological Study of Essays in Essays on Dalits, Religion and Liberat
 description: "An examination of the empirical research and methodological approaches in Essays on Dalits, Religion and Liberation and Essays on Dalits, Religion and Liberation II, to inform the research methodology for the unfinished manuscript of A. M. A. Ayrookuzhiel."
 categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration, Books]
 permalink: /amaa/unfinished-manuscript-edrl-methodological-study/
+page_id: TSAP-1397
 created: 2026-11-26
 ---
 

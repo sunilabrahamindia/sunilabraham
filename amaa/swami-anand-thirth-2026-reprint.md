@@ -4,6 +4,7 @@ title: "Swami Anand Thirth: Untouchability, Gandhian Solution on Trial (2026 Rep
 permalink: /amaa/swami-anand-thirth-2026-reprint/
 categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Swami Anand Thirth", "Books"]
 description: "The 2026 reprint of Rev. A. M. A. Abraham Ayrookuzhiel's 1987 study of Swami Anand Thirth, untouchability and the limitations of the Gandhian approach to social reform."
+page_id: TSAP-1403
 created: 2026-12-01
 homepage_featured: true
 ---

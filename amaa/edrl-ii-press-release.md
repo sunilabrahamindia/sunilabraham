@@ -6,6 +6,7 @@ description: Essays on Dalits, Religion and Liberation II, a collection of nine 
 categories: ["A. M. A. Ayrookuzhiel", "Books by A. M. A. Ayrookuzhiel", "Essays on Dalits, Religion and Liberation", "Essays on Dalits, Religion and Liberation II", "Books", "Press Releases"]
 date: 2026-11-29
 source: "The Sunil Abraham Project"
+page_id: TSAP-1400
 created: 2026-11-28
 ---
 

@@ -6,6 +6,7 @@ categories: [A. M. A. Ayrookuzhiel, "The Sacred in Popular Hinduism"]
 authors: ["M. M. Thomas"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar"
 permalink: /amaa/the-sacred-in-popular-hinduism-foreword/
+page_id: TSAP-1408
 created: 2026-12-06
 homepage_featured: true
 ---

@@ -4,6 +4,7 @@ title: "A. M. A. Ayrookuzhiel Timeline"
 permalink: /amaa/timeline/
 categories: [A. M. A. Ayrookuzhiel, Biographies]
 description: "A chronological timeline of the life, education and research career of Rev. A. M. A. Ayrookuzhiel."
+page_id: TSAP-1405
 created: 2026-12-03
 ---
 

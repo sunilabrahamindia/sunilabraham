@@ -6,6 +6,7 @@ categories: [A. M. A. Ayrookuzhiel, "The Sacred in Popular Hinduism"]
 description: "The note on transliteration included in A. M. A. Ayrookuzhiel's 1983 study The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar."
 authors: ["A. M. A. Ayrookuzhiel"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar"
+page_id: TSAP-1411
 created: 2026-12-09
 ---
 
