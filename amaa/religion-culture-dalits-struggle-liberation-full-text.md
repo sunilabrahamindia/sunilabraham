@@ -291,4 +291,4 @@ The ideological position of the Government of India in its policy with regard to
 
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
