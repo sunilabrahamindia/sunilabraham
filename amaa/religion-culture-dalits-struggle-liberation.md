@@ -114,4 +114,4 @@ At the same time, the essay presents Dalit protest traditions, alternative relig
 
 This essay first appeared in [*Religion and Society*](/articles/religion-and-society/), Vol. 33, No. 2, June 1986.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
