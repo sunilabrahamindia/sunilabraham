@@ -382,7 +382,7 @@ At the end Yamas's noose will fall on your neck!<sup id="ref-20"><a href="#note-
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 /* Base typography */
