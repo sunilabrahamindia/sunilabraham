@@ -278,7 +278,7 @@ A process of change in this way will be in the spirit of dialogue of religions. 
   </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 /* Base typography */
