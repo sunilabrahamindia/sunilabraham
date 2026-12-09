@@ -78,4 +78,4 @@ Ayrookuzhiel suggests that the future of religion in India will depend on its ab
 
 This essay first appeared in *Culture Religion and Society: Essays in honour of Richard W. Taylor*, edited by Saral K. Chatterji and Hunter P. Mabry (Published for The Christian Institute for the Study of Religion and Society, Bangalore, by Delhi ISPCK, 1996).
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
