@@ -58,4 +58,4 @@ The essay closes with a reflection addressed to the churches. A. M. A. Ayrookuzh
 
 This essay first appeared in *Religion and Society*, Volume XL, No. 4, December 1993, published by the Christian Institute for the Study of Religion and Society Publication Trust.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
