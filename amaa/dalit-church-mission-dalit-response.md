@@ -109,4 +109,4 @@ The essay therefore calls for a mission that combines commitment to social justi
 
 This essay first appeared in *Indian Missiological Review*, Vol. 18, No. 3, September 1996.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
