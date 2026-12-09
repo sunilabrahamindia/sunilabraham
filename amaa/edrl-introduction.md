@@ -52,7 +52,7 @@ These words may be listened to as Abraham Ayrookuzhiel's own. A passionate schol
   <strong>K. C. Abraham</strong>
 </div>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 .poem {
