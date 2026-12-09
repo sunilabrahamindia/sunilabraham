@@ -4,6 +4,7 @@ title: "22 November 2026: Further Methodological Development"
 description: "Documentation of the discussion on examining empirical essays by A. M. A. Ayrookuzhiel, reconstructing their research methodologies and considering further methodological development for the unfinished manuscript."
 categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration]
 permalink: /amaa/unfinished-manuscript-methodology-development-2026-11-22/
+page_id: TSAP-1396
 created: 2026-11-25
 ---
 

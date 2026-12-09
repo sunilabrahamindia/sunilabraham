@@ -4,6 +4,7 @@ title: "31 October 2026: Fellowship Structure and Research Planning"
 description: "Documentation of Sunil Abraham's proposals concerning the fellowship structure, research scope, timeline and documentation process for the unfinished manuscript of A. M. A. Ayrookuzhiel."
 categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhiel, 30th Death Anniversary Commemoration]
 permalink: /amaa/unfinished-manuscript-fellowship-planning-2026-10-31/
+page_id: TSAP-1395
 created: 2026-11-25
 ---
 

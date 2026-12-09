@@ -6,6 +6,7 @@ categories: [A. M. A. Ayrookuzhiel, Unfinished Manuscript of A. M. A. Ayrookuzhi
 permalink: /amaa/unfinished-manuscript-research-framework/
 redirect_from:
   - /amaa/unfinished-manuscript/research-framework/
+page_id: TSAP-1394
 created: 2026-11-25
 homepage_featured: true
 ---
