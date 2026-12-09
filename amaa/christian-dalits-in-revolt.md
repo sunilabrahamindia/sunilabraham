@@ -63,4 +63,4 @@ The essay concludes by examining organised efforts to articulate demands within 
 
 This essay first appeared in *Jeevadhara*, a journal of *Christian Interpretation: Indian Churches at the Crossroads*, Vol. XXIII No. 136, July 1993, edited by Kuncheria Pathil and published by Jeevadhara Office, Kottayam.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
