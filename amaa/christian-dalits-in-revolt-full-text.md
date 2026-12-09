@@ -102,4 +102,4 @@ Let us hope that by the Grace of our Lord Jesus Christ we can grow up to meet th
   </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
