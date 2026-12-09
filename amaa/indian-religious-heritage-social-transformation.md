@@ -92,4 +92,4 @@ Instead, he argues for approaches that recognise the experiences, struggles, and
 
 This essay first appeared in *Religion and Society*, Volume XL, Nos. 1 & 2, March–June 1993, published by the Christian Institute for the Study of Religion and Society Publication Trust.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
