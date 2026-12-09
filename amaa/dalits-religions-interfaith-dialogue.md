@@ -112,4 +112,4 @@ This essay first appeared in *Hindu-Christian Studies Bulletin*, Vol. 7, 1994, p
 ## External Link
 - [The Dalits, Religions and Interfaith Dialogue](https://digitalcommons.butler.edu/cgi/viewcontent.cgi?article=1094&context=jhcs) on The Butler University Libraries
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
