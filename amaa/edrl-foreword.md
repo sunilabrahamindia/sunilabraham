@@ -41,5 +41,5 @@ We are grateful to Dr. K.C. Abraham for writing an appropriate 'Introduction' to
   </div>
 </div>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
