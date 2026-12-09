@@ -123,4 +123,4 @@ The essay ultimately presents Dalit struggles as both political and cultural str
 
 This essay first appeared in *Religion and Society*, Vol. 36, No. 4, December 1989.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
