@@ -7,6 +7,7 @@ description: "The unsigned and undated preface written by A. M. A. Ayrookuzhiel 
 authors: ["A. M. A. Ayrookuzhiel"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar"
 created: 2026-12-07
+homepage_featured: true
 ---
 
 This page reproduces the unsigned and undated preface written by [A. M. A. Ayrookuzhiel](/amaa/) to [*The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*](/amaa/the-sacred-in-popular-hinduism-chirakkal-north-malabar/) (1983).
