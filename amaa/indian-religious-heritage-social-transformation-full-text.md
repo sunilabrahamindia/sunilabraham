@@ -318,7 +318,7 @@ Therefore from a methodological point of view, the praxis of the process of thei
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 /* Base typography */
