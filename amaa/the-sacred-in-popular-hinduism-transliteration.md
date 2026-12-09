@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Note on Transliteration"
+title: "Note on Transliteration (The Sacred in Popular Hinduism)"
 permalink: /amaa/the-sacred-in-popular-hinduism-transliteration/
 categories: [A. M. A. Ayrookuzhiel, "The Sacred in Popular Hinduism"]
 description: "The note on transliteration included in A. M. A. Ayrookuzhiel's 1983 study The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar."
