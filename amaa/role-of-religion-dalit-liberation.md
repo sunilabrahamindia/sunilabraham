@@ -83,4 +83,4 @@ The essay concludes by observing significant changes in the socio-political posi
 
 This essay first appeared in *The Role of the Philosopher Today*, edited by Anand Amaladass, S.J., and published in 1994 (T.R. Publications for Satya Nilayam Publications).
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
