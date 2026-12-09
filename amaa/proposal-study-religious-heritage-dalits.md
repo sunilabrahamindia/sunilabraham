@@ -92,4 +92,4 @@ The essay ultimately presents Dalit religious traditions not as marginal surviva
 
 This essay first appeared in *Religion and Society*, Vol. 42, No. 1, March 1995.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
