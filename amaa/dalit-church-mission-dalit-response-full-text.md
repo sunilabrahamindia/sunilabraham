@@ -283,7 +283,7 @@ Therefore dialogue and community-building exercises with these agents of change 
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 /* Base typography */
