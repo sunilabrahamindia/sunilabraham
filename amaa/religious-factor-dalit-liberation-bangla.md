@@ -36,7 +36,7 @@ created: 2026-05-14
 
 </div>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 /* Bengali essay image */
