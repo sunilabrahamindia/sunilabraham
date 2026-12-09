@@ -401,7 +401,7 @@ I would say these are some of the experiences of Dalit Christians. This state of
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 
 <style>
