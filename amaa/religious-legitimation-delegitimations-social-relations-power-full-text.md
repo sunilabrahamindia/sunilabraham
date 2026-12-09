@@ -253,7 +253,7 @@ The search for roots in terms of theological-ideological resources for a people'
     <p>A tradition confirmed by classical texts of Brahminism of <i>Manusmriti</i>, IX 23,: see also Buhler's commentary in the footnotes.</p>
 
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl.html %}
 
 <style>
 /* Base typography */
