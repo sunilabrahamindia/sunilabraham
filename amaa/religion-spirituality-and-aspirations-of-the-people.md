@@ -81,4 +81,4 @@ The essay argues that religion cannot remain isolated from the realities of soci
 
 This essay first appeared in [*Religion and Society*](/articles/religion-and-society/), Vol. XXV, No. 1, March 1978.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
