@@ -390,4 +390,4 @@ It may therefore appear that the spirit of Protestant Christianity and modern Hi
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
