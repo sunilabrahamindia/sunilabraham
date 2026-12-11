@@ -95,7 +95,7 @@ This article was published in *Religion and Society*, Vol. XXXV, No. 2 (June 198
   </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
 
 <style>
 .full-text {
