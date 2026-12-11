@@ -138,6 +138,14 @@ Many of the essays in this collection were first published in *Religion and Soci
 
 The volume includes a foreword by Dr. Godwin Shiri and an introduction by theologian Dr. K. C. Abraham. Both texts reflect on Ayrookuzhiel's scholarship, his engagement with Dalit struggles, and the continuing relevance of his work within Indian theological and social thought. It was published with the ISBN 8170863996.
 
+## Essays on Dalits, Religion and Liberation II
+
+{% include main-article.html link="/amaa/edrl-ii/" title="Essays on Dalits, Religion and Liberation II" %}
+
+Published on 29 November 2026, the thirtieth death anniversary of A. M. A. Ayrookuzhiel, the second volume brings together nine essays by the author that were not included in the 2006 collection. Originally published between 1977 and 1990, these writings trace the development of his thinking on Hindu popular religious consciousness, the relationship between religion and the aspirations of ordinary people, the study of religion, and the ideological foundations of Dalit identity and liberation.
+
+The collection includes significant essays such as "The State of Hinduism in 2000 A.D.—Some Emerging Trends" (1977), "The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue" (1979), "Religion: A Way of Salvation or an Ideology of Oppression?" (1985), and "Dalit Theology: A Movement of Counter-Culture" (1988). Most of the essays originally appeared in *Religion and Society*, the journal of the Christian Institute for the Study of Religion and Society (CISRS); others appeared in the *Indian Journal of Theology* and *Towards a Dalit Theology*. The volume includes a foreword by Dr. Y. T. Vinayaraj and an Editor's Note by Tito Dutta.
+
 {% include back-to-top.html %}
 
 ## Critical Reception
