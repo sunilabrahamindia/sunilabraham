@@ -49,4 +49,4 @@ I personally take this opportunity to express my gratitude to the family of A. M
   13 November 2026
 </div>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
