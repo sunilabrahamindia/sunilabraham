@@ -88,4 +88,4 @@ Earlier on, I talked about the attitude of people to nature becoming more and mo
 
 In short, I would say then that religion in the 21st century will continue as a conscious option among people along with the secular option. It will have fewer gods, fewer superstitions and perhaps no evil spirits. Questions of criteria of authentic religion will be much more sharply raised by future Narasimhaias and Kovoors and it will become increasingly difficult to ignore them.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
