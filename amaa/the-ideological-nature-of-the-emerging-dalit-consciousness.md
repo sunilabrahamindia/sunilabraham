@@ -304,7 +304,7 @@ The challenging task is to translate these political ideas to blend with the cul
 
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
 
 
 <style>
