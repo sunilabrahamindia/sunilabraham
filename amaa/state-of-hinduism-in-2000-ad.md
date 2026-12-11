@@ -103,4 +103,4 @@ Rather than disappearing, religion would continue to adapt to changing historica
 
 This essay first appeared in *Indian Journal of Theology*, Vol. 26, No. 2 (April–June 1977), pp. 86–91.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
