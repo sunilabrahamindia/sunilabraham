@@ -101,4 +101,4 @@ The final discussion considers evidence of change, including the process describ
 
 This essay was published as "Religion: A Way of Salvation or an Ideology of Oppression? The Power Dimensions of Hindu Village Religion - An Empirical Study" in [*Religion and Society*](/articles/religion-and-society/), Vol. XXXII, No. 1, March 1985.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
