@@ -1,5 +1,19 @@
 [
   {
+    "title": "Template: Essays on Dalits, Religion and Liberation II",
+    "description": "Navigational template for Essays on Dalits, Religion and Liberation II (2026), bringing together the book overview, foreword, editor's note, nine essays, and available full-text versions.",
+    "created": "2026-12-11",
+    "date": null,
+    "source": null,
+    "authors": null,
+    "categories": [
+      "Navigational templates",
+      "Essays on Dalits, Religion and Liberation II"
+    ],
+    "permalink": "https://sunilabraham.in/amaa/edrl-ii/template/",
+    "source_path": "amaa/edrl-ii-template.md"
+  },
+  {
     "title": "Template:Essays on Dalits, Religion and Liberation",
     "description": "Navigational template for Essays on Dalits, Religion and Liberation (2006), bringing together the book overview, foreword, introduction, essays, and full-text versions.",
     "created": "2026-12-10",
@@ -12,20 +26,6 @@
     ],
     "permalink": "https://sunilabraham.in/amaa/edrl/template/",
     "source_path": "amaa/edrl-template.md"
-  },
-  {
-    "title": "Template: Essays on Dalits, Religion and Liberation II",
-    "description": "Navigational template for Essays on Dalits, Religion and Liberation II (2026), bringing together the book overview, foreword, editor's note, nine essays, and available full-text versions.",
-    "created": "2026-12-10",
-    "date": null,
-    "source": null,
-    "authors": null,
-    "categories": [
-      "Navigational templates",
-      "Essays on Dalits, Religion and Liberation II"
-    ],
-    "permalink": "https://sunilabraham.in/amaa/edrl-ii/template/",
-    "source_path": "amaa/edrl-ii-template.md"
   },
   {
     "title": "Note on Transliteration (The Sacred in Popular Hinduism)",
