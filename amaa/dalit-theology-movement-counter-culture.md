@@ -86,4 +86,4 @@ The essay presents Dalit theology as a response to historical conditions of cast
 
 This essay appeared as Paper No. 7 (pp. 83–103) in *Towards a Dalit Theology*, edited by M. E. Prabhakar and published jointly by the Christian Institute for the Study of Religion and Society (CISRS), Bangalore, and the Christian Dalit Liberation Movement (CDLM) in 1988.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
