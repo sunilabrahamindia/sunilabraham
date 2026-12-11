@@ -123,4 +123,4 @@ The Christian participation in this type of Hindu-Christian dialogue would lie i
 </ol>
 
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
