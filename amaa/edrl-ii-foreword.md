@@ -84,4 +84,4 @@ This evocative imagery prompts us to reflect on the equality inherent in creatio
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
