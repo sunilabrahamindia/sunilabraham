@@ -398,4 +398,4 @@ Much of the existing Indian Christian theology tries to relate to the dominant s
   
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
