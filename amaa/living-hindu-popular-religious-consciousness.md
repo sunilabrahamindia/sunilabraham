@@ -75,4 +75,4 @@ The essay presents popular Hindu religious consciousness as varied and responsiv
 
 This essay was published in *Religion and Society*, Vol. XXVI, No. 1, March 1979, pp. 5–25. It was read at the Consultation on the Praxis of Inter-faith Dialogue.
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
