@@ -106,7 +106,7 @@ This article was published in [*Religion and Society*](/articles/religion-and-so
   </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-edrl-ii.html %}
 
 <style>
 .full-text {
