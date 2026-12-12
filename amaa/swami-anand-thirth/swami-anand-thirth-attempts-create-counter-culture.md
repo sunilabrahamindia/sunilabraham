@@ -326,4 +326,4 @@ SAT to Collector, 1948.
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-swami-anand-thirth.html %}
