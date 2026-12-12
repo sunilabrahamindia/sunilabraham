@@ -17,7 +17,7 @@ The list focuses primarily on specialised tools, useful directories and websites
 
 Sections and entries within each section are arranged alphabetically.
 
-<div class="useful-websites-summary" aria-label="Directory summary"><strong>28 categories</strong><span aria-hidden="true"> · </span><strong>126 resources</strong></div>
+<div class="useful-websites-summary" aria-label="Directory summary"><strong>28 categories</strong><span aria-hidden="true"> · </span><strong>127 resources</strong></div>
 
 <nav class="useful-websites-index" aria-label="Useful websites section index">
   <p class="useful-websites-index-title">Browse by topic</p>
@@ -188,7 +188,9 @@ Platforms, directories and tools that support structured learning, independent s
 3. [delphitools](https://delphi.tools/), is a free, open-source collection of browser-based utilities for image editing and conversion, colour and accessibility checks, audio and video processing, PDF preparation, typography, text, QR codes, and developer tasks. The site states that it has no logins, paywalls, tracking, or data collection, and that tools process data locally in the browser. Its source code is released under the permissive 0BSD licence. As with any browser tool, check whether a particular feature needs an internet connection before relying on it offline.
 
 ## Open Educational Resources {#open-educational-resources}
-1. [Open Textbook Library](https://open.umn.edu/opentextbooks/), provides free, peer-reviewed, openly licensed textbooks across a range of academic subjects. Many titles can be downloaded, shared and adapted, making the library useful for teaching, independent study and finding reusable educational material. Check the licence on each book before adapting or redistributing it.
+1. [MIT OpenCourseWare](https://ocw.mit.edu/), provides free and open access to educational materials from more than 2,500 Massachusetts Institute of Technology (MIT) courses across a wide range of academic disciplines. Resources include lecture notes, syllabi, reading lists, assignments, examinations and, for selected courses, video lectures and supplementary learning materials. Users can study independently, download course materials and explore subjects ranging from science and engineering to economics, humanities and social sciences without registration or enrolment. Materials are available under Creative Commons licensing, subject to attribution, non-commercial use and other applicable terms. OCW does not award academic credit or certificates.
+
+2. [Open Textbook Library](https://open.umn.edu/opentextbooks/), provides free, peer-reviewed, openly licensed textbooks across a range of academic subjects. Many titles can be downloaded, shared and adapted, making the library useful for teaching, independent study and finding reusable educational material. Check the licence on each book before adapting or redistributing it.
 
 ## Platform Accountability and Content Removal {#platform-accountability}
 1. [Lumen Database](https://lumendatabase.org/), collects and analyses notices and requests to remove online content, including copyright complaints and requests involving defamation, privacy and other legal claims. Its records can help researchers examine how legal demands affect the availability of online material. Coverage depends on notices shared with the database, so it should not be treated as a complete record of all removals.
