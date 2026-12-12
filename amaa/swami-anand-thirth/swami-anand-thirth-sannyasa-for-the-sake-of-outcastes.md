@@ -495,4 +495,4 @@ SAT to Dr. C.R. Kamath, 20 July 1942.
 </li>
 </ol>
 
-{% include navbox-amaa.html %}
+{% include navbox-swami-anand-thirth.html %}
