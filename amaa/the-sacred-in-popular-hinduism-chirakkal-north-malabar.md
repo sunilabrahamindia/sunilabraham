@@ -48,4 +48,4 @@ Find the book on—
 - [Google Books](https://books.google.co.in/books/about/The_Sacred_in_Popular_Hinduism.html?id=29IcAAAAMAAJ)
 - [WorldCat](https://www.worldcat.org/title/10042171)
 
-{% include navbox-amaa.html %}
+{% include navbox-sacred-in-popular-hinduism.html %}
