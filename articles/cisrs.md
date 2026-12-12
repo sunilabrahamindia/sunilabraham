@@ -76,7 +76,7 @@ The directors of CISRS, as listed by the Institute, have included:
 1. P. D. Devanandan (1953–1962)
 2. M. M. Thomas (1962–1976)
 3. Prof. [Saral K. Chatterji](/saral/) (1976–2002)
-4. [Godwin Shiri](/amaa/my-journey-on-a-thorny-way-godwin-shiri/) (2002–2008)
+4. Godwin Shiri (2002–2008)
 5. Vincent Rajkumar (2008–2021)
 6. [Y. T. Vinayaraj](/vinayaraj/) (2021–present)
 
