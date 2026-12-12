@@ -29,4 +29,4 @@ No doubt the method of study has its limitations as it depends on the questionab
   <strong>M. M. THOMAS</strong>
 </div>
 
-{% include navbox-amaa.html %}
+{% include navbox-sacred-in-popular-hinduism.html %}
