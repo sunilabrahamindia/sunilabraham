@@ -37,4 +37,4 @@ Sri Venugopal Kokken, a young confidant of the Swamiji, arranged and brought all
 
 I am personally also very grateful to Sri Victor Koilpillai and Mrs. Jean Paranjoti-Augustine for editorial assistance and for help in the preparation of the Glossary and Index given at the end of the book. I must also thank the office staff of CISRS, particularly Ms. Gerry Titus, for typing out the manuscript in its several revisions.
 
-{% include navbox-amaa.html %}
+{% include navbox-swami-anand-thirth.html %}
