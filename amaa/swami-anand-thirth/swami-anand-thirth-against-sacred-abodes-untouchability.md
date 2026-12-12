@@ -364,4 +364,4 @@ The year 1882 is reproduced from the original publication and is also found in t
 </ol>
 
 
-{% include navbox-amaa.html %}
+{% include navbox-swami-anand-thirth.html %}
