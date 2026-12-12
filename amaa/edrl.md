@@ -19,9 +19,10 @@ As noted in K. C. Abraham's introduction, Ayrookuzhiel's work stands out for its
    - [Subversive Language of Theology](#3-subversive-language-of-theology)
 2. [Chapters](#chapters)
 3. [Publication History](#publication-history)
-4. [Critical Reception](#critical-reception)
-5. [References](#references)
-6. [External Links](#external-links)
+4. [Essays on Dalits, Religion and Liberation II](#essays-on-dalits-religion-and-liberation-ii)
+5. [Critical Reception](#critical-reception)
+6. [References](#references)
+7. [External Links](#external-links)
 
 ## Summary
 
