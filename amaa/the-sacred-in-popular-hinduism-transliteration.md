@@ -16,4 +16,4 @@ This page reproduces the note on transliteration included in [*The Sacred in Pop
 
 The system here followed is that which has been adopted in the 'Sanskrit-English Dictionary' by Sir M. Monier-Williams, which Professors T. Burrow and M. B. Emeneau generally follow in their Dravidian Etymological Dictionary with the additional Malayalam sounds ṛ ḷ ṟ ṉ. The doubling of ṟ as it is written and pronounced as 'tt' is common practice in Kerala. I have followed the common practice. An obvious example is Tōṭṭam which according to the Dravidian Etymological Dictionary should have been written as 'Tōṟam'. Names of places and people are spelt according to common use.
 
-{% include navbox-amaa.html %}
+{% include navbox-sacred-in-popular-hinduism.html %}
