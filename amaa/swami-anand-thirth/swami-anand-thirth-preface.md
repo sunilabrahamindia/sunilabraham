@@ -37,4 +37,4 @@ Ayrookuzhiel's work nevertheless is destined to remain a source book for all tho
   </div>
 </div>
 
-{% include navbox-amaa.html %}
+{% include navbox-swami-anand-thirth.html %}
