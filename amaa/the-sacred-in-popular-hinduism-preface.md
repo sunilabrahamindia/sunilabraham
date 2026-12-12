@@ -23,4 +23,4 @@ This study would not have been possible without the personal interest and unstin
 
 Last but not least, I thank Mrs. Lawrence for patiently typing the manuscript several times as it went through several stages of revision.
 
-{% include navbox-amaa.html %}
+{% include navbox-sacred-in-popular-hinduism.html %}
