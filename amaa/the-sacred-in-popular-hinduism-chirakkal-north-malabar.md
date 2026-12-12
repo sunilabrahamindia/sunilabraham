@@ -8,7 +8,7 @@ page_id: TSAP-0127
 created: 2025-11-27
 ---
 
-***The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*** is a sociological and theological study by A. M. Abraham Ayrookuzhiel. First published in 1983 by the Christian Institute for the Study of Religion and Society (CISRS), Bangalore, in association with the Christian Literature Society (CLS), the book marks an early attempt to examine Hinduism as it is lived and spoken about by ordinary people in the Chirakkal region of Kerala, rather than through classical texts or formal philosophical traditions. 
+***The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*** is a sociological and theological study by [A. M. Abraham Ayrookuzhiel](/amaa/). First published in 1983 by the Christian Institute for the Study of Religion and Society (CISRS), Bangalore, in association with the Christian Literature Society (CLS), the book marks an early attempt to examine Hinduism as it is lived and spoken about by ordinary people in the Chirakkal region of Kerala, rather than through classical texts or formal philosophical traditions. 
 
 A. M. A. Ayrookuzhiel, whose work spans Dalit studies and the sociology of religion, approached the subject through direct observation and field-based research. His study records how religious belief and practice operate in the everyday lives of ordinary people, drawing a clear contrast between what he terms “popular” Hinduism and the more formal, Sanskritic versions often presented as the authorised tradition.
 
@@ -44,8 +44,8 @@ The book was designed by Venkatachalam, and the painting of Gulikan’s mask rep
 
 ## External Links
 Find the book on—
-- [Internet Archive](https://archive.org/details/sacredinpopularh0000ayro) (Borrow available, download unavilable)
-- [Google Books](https://books.google.co.in/books/about/The_Sacred_in_Popular_Hinduism.html?id=29IcAAAAMAAJ)
-- [WorldCat](https://www.worldcat.org/title/10042171)
+1. [Internet Archive](https://archive.org/details/sacredinpopularh0000ayro) (Borrow available, download unavilable)
+2. [Google Books](https://books.google.co.in/books/about/The_Sacred_in_Popular_Hinduism.html?id=29IcAAAAMAAJ)
+3. [WorldCat](https://www.worldcat.org/title/10042171)
 
 {% include navbox-sacred-in-popular-hinduism.html %}
