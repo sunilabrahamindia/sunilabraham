@@ -4,6 +4,7 @@ title: "Template:The Sacred in Popular Hinduism"
 permalink: /amaa/the-sacred-in-popular-hinduism/template/
 categories: [Navigational templates, "The Sacred in Popular Hinduism"]
 description: "Navigational template for The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar (1983), bringing together the book overview, foreword, preface, and note on transliteration."
+page_id: TSAP-1414
 created: 2026-12-12
 ---
 
