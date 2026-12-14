@@ -2,7 +2,7 @@
 layout: default
 title: "Template:Essays on Dalits, Religion and Liberation II"
 permalink: /amaa/edrl-ii/template/
-categories: [Navigational templates, "Essays on Dalits, Religion and Liberation II"]
+categories: [Navigational templates, "Essays on Dalits, Religion and Liberation II" , "A. M. A. Ayrookuzhiel navigational templates"]
 description: "Navigational template for Essays on Dalits, Religion and Liberation II (2026), bringing together the book overview, foreword, editor's note, nine essays, and available full-text versions."
 page_id: TSAP-1413
 created: 2026-12-11
