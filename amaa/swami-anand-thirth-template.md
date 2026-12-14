@@ -7,6 +7,6 @@ description: "Navigational template for Swami Anand Thirth: Untouchability, Gand
 created: 2026-12-13
 ---
 
-**Template:Swami Anand Thirth: Untouchability, Gandhian Solution on Trial** is a navigational template for A. M. A. Ayrookuzhiel's 1987 monograph. It brings together the book overview, the preface by Fr. Sebastian Kappen, the author's introduction, the chapters published separately so far, and the 2026 reprint information.
+**Template:Swami Anand Thirth: Untouchability, Gandhian Solution on Trial** is a navigational template for [A. M. A. Ayrookuzhiel](/amaa/)'s 1987 monograph. It brings together the book overview, the preface by Fr. Sebastian Kappen, the author's introduction, the chapters published separately so far, and the 2026 reprint information.
 
 {% include navbox-swami-anand-thirth.html %}
