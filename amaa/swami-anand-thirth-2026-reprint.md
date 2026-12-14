@@ -21,7 +21,7 @@ After remaining out of print for more than three decades, the book was republish
 
 This reprint edition contains the main chapters of the 1987 edition, along with an acknowledgement and a biographical note on Rev. A. M. Abraham Ayrookuzhiel.
 
-In the acknowledgement, Swami Anand Thirth Trust expresses its gratitude to the family of the late Rev. Ayrookuzhiel for granting permission to reprint the book. It identifies his wife, Ponnamma Abraham, and sons Sunil Abraham, Matthew Abraham and Jacob Abraham. The Trust also acknowledges Sunil Abraham's assistance in obtaining the family's consent and CISRS approval, as well as the concurrence of Rev. Dr. Y. T. Vinayaraj, Director of CISRS. The reprint also includes a photograph of Swami Anand Thirth, taken on 2 January 1986.
+In the acknowledgement, Swami Anand Thirth Trust expresses its gratitude to the family of the late Rev. Ayrookuzhiel for granting permission to reprint the book. It identifies his wife, Ponnamma Abraham, and sons [Sunil Abraham](/sunil/), Matthew Abraham and Jacob Abraham. The Trust also acknowledges Sunil Abraham's assistance in obtaining the family's consent and CISRS approval, as well as the concurrence of Rev. Dr. Y. T. Vinayaraj, Director of CISRS. The reprint also includes a photograph of Swami Anand Thirth, taken on 2 January 1986.
 
 ## References
 
