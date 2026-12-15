@@ -145,7 +145,7 @@ def load_archive_log() -> list[dict[str, Any]]:
 def recently_archived_url_set(
     entries: list[dict[str, Any]],
     now: datetime,
-    cooldown: timedelta = timedelta(hours=1),
+    cooldown: timedelta = timedelta(hours=48),
 ) -> set[str]:
     """Return URLs with a successful snapshot recorded within the cooldown."""
     recent: set[str] = set()
@@ -399,7 +399,7 @@ def write_report(
         f"- Attempted: {stats.attempted}",
         f"- Successful: {len(stats.successes)}",
         f"- Failed: {len(stats.failures)}",
-        f"- Skipped (successful snapshot within the last hour): {stats.skipped}",
+        f"- Skipped (successful snapshot within the last 48 hours): {stats.skipped}",
         "",
     ]
 
@@ -486,10 +486,10 @@ def run(limit: int) -> None:
     )
     log_line(
         "Selection is based on 'created'; previous snapshots older than "
-        "one hour do not prevent a fresh submission."
+        "48 hours do not prevent a fresh submission."
     )
 
-    # Only enforce the one-hour Save Page Now cooldown. Older snapshots
+    # Only enforce the 48-hour local resubmission cooldown. Older snapshots
     # never prevent a page from being submitted again.
     now = datetime.now(timezone.utc)
     recent_urls = recently_archived_url_set(log_entries, now)
@@ -501,7 +501,7 @@ def run(limit: int) -> None:
     stats = RunStats(start_time=now)
     stats.skipped = len(selected_pages) - len(pending_pages)
     log_line(
-        f"Skipped because a successful snapshot is less than one hour old: "
+        f"Skipped because a successful snapshot is less than 48 hours old: "
         f"{stats.skipped}"
     )
     log_line(f"Pages to archive: {len(pending_pages)}")
