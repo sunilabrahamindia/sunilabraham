@@ -114,7 +114,6 @@ The article compares three different uses of digital and communications technolo
 
 Sunil Abraham's comments draw a distinction between these approaches. He describes Saaku as a process of incremental engagement, in which people could move from online support to missed calls, local meetings and volunteering. He also points to the quantitative approach of I Paid a Bribe and the political and human-rights risks involved in publishing specific complaints through CGNet Swara. His broader observation is that technology should be selected in response to people's needs and limitations.
 
-The PDF supplied for this archive includes the main report as well as two additional pieces appearing in the same captured article page: a short report on the private security industry in Bangalore and a feature on Kolhapuri chappals made in north Karnataka. Both have been retained in the full-text transcription.
 
 ## External Link
 
