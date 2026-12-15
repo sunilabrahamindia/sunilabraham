@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Hazare 'clicks' with city techies"
+title: "Hazare 'Clicks' with City Techies"
 description: "An India Today report by Max Martin, published on 18 August 2011, on the role of Bangalore-based technology volunteers and digital platforms in Anna Hazare's anti-corruption campaign."
 categories: [Media mentions]
 date: 2011-08-18
@@ -10,7 +10,7 @@ permalink: /media/hazare-clicks-with-city-techies-india-today/
 created: 2026-12-15
 ---
 
-**Hazare 'clicks' with city techies** is an *India Today* article by Max Martin, published on 18 August 2011. It examines the role of Bangalore-based technology volunteers and online platforms in Anna Hazare's anti-corruption campaign, including the Saaku campaign, India Against Corruption, Janaagraha's I Paid a Bribe initiative and CGNet Swara. The report includes comments from [Sunil Abraham](/sunil/), then head of the [Centre for Internet and Society](/cis/), on the different approaches adopted by these initiatives and the importance of choosing technologies in response to people's needs and limitations.
+**Hazare 'Clicks' with City Techies** is an *India Today* article by Max Martin, published on 18 August 2011. It examines the role of Bangalore-based technology volunteers and online platforms in Anna Hazare's anti-corruption campaign, including the Saaku campaign, India Against Corruption, Janaagraha's I Paid a Bribe initiative and CGNet Swara. The report includes comments from [Sunil Abraham](/sunil/), then head of the [Centre for Internet and Society](/cis/), on the different approaches adopted by these initiatives and the importance of choosing technologies in response to people's needs and limitations.
 
 ## Contents
 
@@ -50,27 +50,27 @@ created: 2026-12-15
 
 <p>These days revolutionaries, crusaders and even rioters use social networking to further their cause. After the Arab Spring and the London riots, social networking is now playing a key role in Anna Hazare's ongoing anti-corruption campaign. Bangalore techies are in demand to run the show.</p>
 
-<p>Amid a demonstration on Wednesday in support of Anna at Bangalore's Freedom Park - a jail converted into a public space - a bunch of techies were seen busy working.</p>
+<p>Amid a demonstration on Wednesday in support of Anna at Bangalore's Freedom Park — a jail converted into a public space — a bunch of techies were seen busy working.</p>
 
 <p>They were giving a blow-by-blow account of the local show online. India Against Corruption (IAC), the citizen's movement of Anna Hazare has one of its hubs in this city. Five techies with corporate jobs are the local contact points. They belong to a group of "like-minded people", who in December 2010 started 'Saaku' (meaning 'enough' in Kannada), a state-wide campaign against corruption.</p>
 
-<p>True to Bangalore style, a main activity of Saaku is a website - one that exposes acts of corruption. "We wanted to do something in the face of mounting corruption," said Anand Yadwad, 38, a member of the core team.</p>
+<p>True to Bangalore style, a main activity of Saaku is a website — one that exposes acts of corruption. "We wanted to do something in the face of mounting corruption," said Anand Yadwad, 38, a member of the core team.</p>
 
 <p>Now it is part of IAC. It is a California-based NRI who handles the main IAC web page, activists said.</p>
 
-<p>Their main Facebook page has been 'liked' by over 320,000 people. A Google email group, pages in local languages - including in Kannada - and a Twitter feed are slowly gaining ground too. Bangalore is a hub for similar initiatives that are not necessarily part of the Anna Hazare bandwagon. A website launched by the NGO Janaagraha - ipaidabribe.com - aims to "uncover the market price of corruption". People post stories about their close encounters with the corrupt kind - paying GBP 50 for customs clearance, Rs 900 to a broker for getting a learners' driving licence and so on.</p>
+<p>Their main Facebook page has been 'liked' by over 320,000 people. A Google email group, pages in local languages — including in Kannada — and a Twitter feed are slowly gaining ground too. Bangalore is a hub for similar initiatives that are not necessarily part of the Anna Hazare bandwagon. A website launched by the NGO Janaagraha - ipaidabribe.com - aims to "uncover the market price of corruption". People post stories about their close encounters with the corrupt kind — paying GBP 50 for customs clearance, Rs 900 to a broker for getting a learners' driving licence and so on.</p>
 
 <p>There is yet another website that actually deals with issues concerning far-away Chhattisgarh.</p>
 
-<p>CGNet Swara is dubbed as a mobile community radio. Adivasis and landless labourers of Chhattisgarh can dial in their stories onto a server based in Bangalore. The users can dial and listen to them in local dialects - health workers demanding bribe, labour contractors withholding part of the minimum wages and so on. Though it is not envisaged as an anti-corruption platform, stories of anomalies, including in the implementation of the National Rural Employment Guarantee Act, feature frequently on Swara. "We get such complaints maybe once in two days," said Shubhranshu Choudhary, a former BBC journalist based in Delhi who runs the show.</p>
+<p>CGNet Swara is dubbed as a mobile community radio. Adivasis and landless labourers of Chhattisgarh can dial in their stories onto a server based in Bangalore. The users can dial and listen to them in local dialects — health workers demanding bribe, labour contractors withholding part of the minimum wages and so on. Though it is not envisaged as an anti-corruption platform, stories of anomalies, including in the implementation of the National Rural Employment Guarantee Act, feature frequently on Swara. "We get such complaints maybe once in two days," said Shubhranshu Choudhary, a former BBC journalist based in Delhi who runs the show.</p>
 
 <p>In effect, these three initiatives take three distinct approaches.</p>
 
 <p>"Saaku takes an approach of incremental engagement in a campaign," said Sunil Abraham, the head of the Centre for Internet and Society, a Bangalore-based research group. First you can 'like' them on their Facebook page, then give a missed call, engage in local meetings and become a volunteer. "It means using the technology selectively, but driven by the people's needs and limitations," Abraham said.</p>
 
-<p>Meanwhile ipaidabribe.com takes a more quantitative approach to understand the extent of bribery. CGNet Swara involves definite political risks as the complaints tend to be specific and sometimes connected with human rights issues - especially in a state like Chhattisgarh, Abraham said.</p>
+<p>Meanwhile ipaidabribe.com takes a more quantitative approach to understand the extent of bribery. CGNet Swara involves definite political risks as the complaints tend to be specific and sometimes connected with human rights issues — especially in a state like Chhattisgarh, Abraham said.</p>
 
-<p>Meanwhile Bangaloreans who designed earlier campaigns call for a mix of media. "With India's infrastructure divide, unless we combine spaces like community radio with social network, campaigns cannot be successful," said Ashish Sen, president of AMARC Asia Pacific, a community broadcast forum. Namma Dhwani, a community radio project in Bangalore's neighbouring district Kolar, has gone live on local protests against corruption five years ago - with good impact. "Now with the spread of mobile telephony, the use of radio and audio becomes more meaningful," Sen said.</p>
+<p>Meanwhile Bangaloreans who designed earlier campaigns call for a mix of media. "With India's infrastructure divide, unless we combine spaces like community radio with social network, campaigns cannot be successful," said Ashish Sen, president of AMARC Asia Pacific, a community broadcast forum. Namma Dhwani, a community radio project in Bangalore's neighbouring district Kolar, has gone live on local protests against corruption five years ago — with good impact. "Now with the spread of mobile telephony, the use of radio and audio becomes more meaningful," Sen said.</p>
 
 <p>Maybe Delhites can look forward to listening to Anna FM!</p>
 
@@ -96,7 +96,7 @@ created: 2026-12-15
 
 <p>Tanned with vegetable dyes and handcrafted, the sandals have a certain macho appeal. The low-end models are affordable at Rs 250 a pair or even less. So apart from the royalty, the local wrestlers and farmers also wore them.</p>
 
-<p>However, there is no record of them being used as a tool for political protests. (Don't get ideas now!) Recently a team of local women visited an international shoe fair in Dusseldorf, Germany. As local reports suggest, the chappals were a runaway hit. Toehold Artisan's Collaborative that organises local women's groups made $85,000 last fiscal from exports. The figure is set to rise - to a projected figure of $150,000.</p>
+<p>However, there is no record of them being used as a tool for political protests. (Don't get ideas now!) Recently a team of local women visited an international shoe fair in Dusseldorf, Germany. As local reports suggest, the chappals were a runaway hit. Toehold Artisan's Collaborative that organises local women's groups made S$85,000 last fiscal from exports. The figure is set to rise — to a projected figure of $150,000.</p>
 
 <p>Flying high indeed.</p>
 
