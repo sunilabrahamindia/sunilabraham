@@ -5,9 +5,9 @@ wayback-last-archiver.py
 Archive the latest N pages from the TSAP pages.json file to the Internet
 Archive Wayback Machine. Defaults to the latest 10 pages.
 
-The latest N are selected by their `created` date BEFORE checking the
-archive log. Already-archived URLs within that selection are skipped; the
-script does not reach further back to replace them.
+The latest N are selected by their `created` date. Every selected URL is
+submitted for a fresh Wayback snapshot, even if it appears in the archive
+log. The shared archive log is retained as a history of successful saves.
 
 The repository is strictly READ ONLY. Runtime data remains under
 ~/Documents/Reports/WaybackMachine/ and shares archive_log.json with the
@@ -97,7 +97,6 @@ class RunStats:
     attempted: int = 0
     successes: list[ArchiveSuccess] = field(default_factory=list)
     failures: list[ArchiveFailure] = field(default_factory=list)
-    skipped: int = 0
 
 
 class GracefulShutdown:
@@ -140,14 +139,6 @@ def load_archive_log() -> list[dict[str, Any]]:
         raise RuntimeError(
             f"Could not safely read archive log {ARCHIVE_LOG_FILE}: {exc}"
         ) from exc
-
-
-def archived_url_set(entries: list[dict[str, Any]]) -> set[str]:
-    return {
-        str(entry["url"])
-        for entry in entries
-        if isinstance(entry, dict) and entry.get("url")
-    }
 
 
 def save_archive_log(entries: list[dict[str, Any]]) -> None:
@@ -378,7 +369,6 @@ def write_report(
         f"- Attempted: {stats.attempted}",
         f"- Successful: {len(stats.successes)}",
         f"- Failed: {len(stats.failures)}",
-        f"- Skipped (already archived within selected N): {stats.skipped}",
         "",
     ]
 
@@ -449,7 +439,6 @@ def parse_limit(argv: list[str]) -> int:
 def run(limit: int) -> None:
     ensure_runtime_directories()
     log_entries = load_archive_log()
-    archived_urls = archived_url_set(log_entries)
     shutdown = GracefulShutdown()
     session_log_path, report_path = timestamped_paths()
 
@@ -465,22 +454,27 @@ def run(limit: int) -> None:
         f"excluded {invalid_count} invalid entr(y/ies)."
     )
     log_line(
-        "Selection is based on 'created'; already-archived pages are skipped "
-        "without backfilling."
+        "Selection is based on 'created'; every selected page will be "
+        "submitted for a fresh snapshot, even if previously archived."
     )
 
-    pending_pages = [
-        page for page in selected_pages
-        if page.url not in archived_urls
-    ]
+    # Do not filter against archive_log.json: this script deliberately creates
+    # fresh snapshots of the latest N pages on every run.
+    pending_pages = selected_pages
 
     stats = RunStats(start_time=datetime.now(timezone.utc))
-    stats.skipped = len(selected_pages) - len(pending_pages)
-    log_line(f"Already archived within selection: {stats.skipped}")
-    log_line(f"Remaining to archive: {len(pending_pages)}")
-
-    if not pending_pages:
-        log_line("Nothing new to archive within the selected latest-N pages.")
+    previously_archived = sum(
+        1 for page in selected_pages
+        if any(
+            isinstance(entry, dict) and entry.get("url") == page.url
+            for entry in log_entries
+        )
+    )
+    log_line(
+        f"Previously archived within selection (will be archived again): "
+        f"{previously_archived}"
+    )
+    log_line(f"Pages to archive: {len(pending_pages)}")
 
     with requests.Session() as session:
         for index, page in enumerate(pending_pages, start=1):
@@ -512,7 +506,6 @@ def run(limit: int) -> None:
                 )
                 stats.successes.append(record)
                 append_success_to_log(log_entries, record)
-                archived_urls.add(page.url)
                 save_archive_log(log_entries)  # Persist every success immediately.
             else:
                 if message != "Aborted before completion due to user interrupt":
