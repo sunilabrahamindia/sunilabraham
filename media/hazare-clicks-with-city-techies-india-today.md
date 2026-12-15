@@ -8,6 +8,7 @@ authors: ["Max Martin"]
 source: "India Today"
 permalink: /media/hazare-clicks-with-city-techies-india-today/
 created: 2026-12-15
+homepage_featured: true
 ---
 
 **Hazare 'Clicks' with City Techies** is an *India Today* article by Max Martin, published on 18 August 2011. It examines the role of Bangalore-based technology volunteers and online platforms in Anna Hazare's anti-corruption campaign, including the Saaku campaign, India Against Corruption, Janaagraha's I Paid a Bribe initiative and CGNet Swara. The report includes comments from [Sunil Abraham](/sunil/), then head of the [Centre for Internet and Society](/cis/), on the different approaches adopted by these initiatives and the importance of choosing technologies in response to people's needs and limitations.
