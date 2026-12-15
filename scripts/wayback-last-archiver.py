@@ -28,7 +28,7 @@ import signal
 import sys
 import time
 from dataclasses import dataclass, field
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
@@ -97,6 +97,7 @@ class RunStats:
     attempted: int = 0
     successes: list[ArchiveSuccess] = field(default_factory=list)
     failures: list[ArchiveFailure] = field(default_factory=list)
+    skipped: int = 0
 
 
 class GracefulShutdown:
@@ -139,6 +140,35 @@ def load_archive_log() -> list[dict[str, Any]]:
         raise RuntimeError(
             f"Could not safely read archive log {ARCHIVE_LOG_FILE}: {exc}"
         ) from exc
+
+
+def recently_archived_url_set(
+    entries: list[dict[str, Any]],
+    now: datetime,
+    cooldown: timedelta = timedelta(hours=1),
+) -> set[str]:
+    """Return URLs with a successful snapshot recorded within the cooldown."""
+    recent: set[str] = set()
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        url = entry.get("url")
+        raw_timestamp = entry.get("timestamp")
+        if not url or not isinstance(raw_timestamp, str):
+            continue
+        try:
+            captured_at = datetime.fromisoformat(raw_timestamp)
+            if captured_at.tzinfo is None:
+                captured_at = captured_at.replace(tzinfo=timezone.utc)
+            else:
+                captured_at = captured_at.astimezone(timezone.utc)
+        except ValueError:
+            continue
+        age = now - captured_at
+        # Treat future timestamps conservatively as recent as well.
+        if age < cooldown:
+            recent.add(str(url))
+    return recent
 
 
 def save_archive_log(entries: list[dict[str, Any]]) -> None:
@@ -369,6 +399,7 @@ def write_report(
         f"- Attempted: {stats.attempted}",
         f"- Successful: {len(stats.successes)}",
         f"- Failed: {len(stats.failures)}",
+        f"- Skipped (successful snapshot within the last hour): {stats.skipped}",
         "",
     ]
 
@@ -454,25 +485,24 @@ def run(limit: int) -> None:
         f"excluded {invalid_count} invalid entr(y/ies)."
     )
     log_line(
-        "Selection is based on 'created'; every selected page will be "
-        "submitted for a fresh snapshot, even if previously archived."
+        "Selection is based on 'created'; previous snapshots older than "
+        "one hour do not prevent a fresh submission."
     )
 
-    # Do not filter against archive_log.json: this script deliberately creates
-    # fresh snapshots of the latest N pages on every run.
-    pending_pages = selected_pages
+    # Only enforce the one-hour Save Page Now cooldown. Older snapshots
+    # never prevent a page from being submitted again.
+    now = datetime.now(timezone.utc)
+    recent_urls = recently_archived_url_set(log_entries, now)
+    pending_pages = [
+        page for page in selected_pages
+        if page.url not in recent_urls
+    ]
 
-    stats = RunStats(start_time=datetime.now(timezone.utc))
-    previously_archived = sum(
-        1 for page in selected_pages
-        if any(
-            isinstance(entry, dict) and entry.get("url") == page.url
-            for entry in log_entries
-        )
-    )
+    stats = RunStats(start_time=now)
+    stats.skipped = len(selected_pages) - len(pending_pages)
     log_line(
-        f"Previously archived within selection (will be archived again): "
-        f"{previously_archived}"
+        f"Skipped because a successful snapshot is less than one hour old: "
+        f"{stats.skipped}"
     )
     log_line(f"Pages to archive: {len(pending_pages)}")
 
