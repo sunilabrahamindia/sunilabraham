@@ -109,7 +109,7 @@ homepage_featured: true
 
 ## Context and Background
 
-The article was published during the 2011 anti-corruption movement associated with Anna Hazare and India Against Corruption. In Bangalore, the report describes Saaku - Kannada for 'enough' - as a campaign that had begun in December 2010 and subsequently connected with the wider mobilisation. Contemporary reporting from December 2010 also records Saaku protests in Bangalore, including the distribution of zero-rupee notes as a statement against bribery and corruption.
+The article was published during the 2011 anti-corruption movement associated with Anna Hazare and India Against Corruption. In Bangalore, the report describes Saaku — Kannada for 'enough' — as a campaign that had begun in December 2010 and subsequently connected with the wider mobilisation. Contemporary reporting from December 2010 also records Saaku protests in Bangalore, including the distribution of zero-rupee notes as a statement against bribery and corruption.
 
 The article compares three different uses of digital and communications technology. Saaku used online participation and local organising to bring people into a campaign; Janaagraha's I Paid a Bribe website collected reports about everyday bribery; and CGNet Swara used a phone-based voice platform to let people in Chhattisgarh record and listen to local reports. CGNet Swara had been deployed in February 2010 and was designed to make citizen reporting possible for communities with limited access to internet-based media.
 
