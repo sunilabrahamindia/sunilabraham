@@ -11,7 +11,7 @@ page_id: TSAP-1419
 created: 2026-12-17
 ---
 
-**Today's Internet Generation Seeks Bits of Information** is a *DNA India* report by Manisha Pande, published on 4 May 2014. It examines the internet generation's information habits and the debate around digital distraction, including comments from Sunil Abraham and a counterview by Nishant Shah of the Centre for Internet and Society.
+**Today's Internet Generation Seeks Bits of Information** is a *DNA India* report by Manisha Pande, published on 4 May 2014. It examines the internet generation's information habits and the debate around digital distraction, including comments from [Sunil Abraham](/sunil/) and a counterview by Nishant Shah of the [Centre for Internet and Society](/cis/).
 
 ## Contents
 
