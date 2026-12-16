@@ -7,6 +7,7 @@ date: 2011-08-18
 authors: ["Max Martin"]
 source: "India Today"
 permalink: /media/hazare-clicks-with-city-techies-india-today/
+page_id: TSAP-1417
 created: 2026-12-15
 homepage_featured: true
 ---

@@ -4,6 +4,7 @@ title: "Template:Swami Anand Thirth: Untouchability, Gandhian Solution on Trial"
 permalink: /amaa/swami-anand-thirth/template/
 categories: [Navigational templates, "Swami Anand Thirth" , "A. M. A. Ayrookuzhiel navigational templates"]
 description: "Navigational template for Swami Anand Thirth: Untouchability, Gandhian Solution on Trial (1987), bringing together the book overview, preface, introduction, available chapter pages, and 2026 reprint."
+page_id: TSAP-1415
 created: 2026-12-13
 ---
 
