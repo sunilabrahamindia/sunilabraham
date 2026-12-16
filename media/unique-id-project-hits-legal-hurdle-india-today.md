@@ -76,11 +76,11 @@ created: 2026-12-16
 
 ## Context and Background
 
-The Unique Identification Authority of India (UIDAI) was constituted by the Government in January 2009 as an executive authority under the Planning Commission. The Aadhaar enrolment programme began in September 2010, before Parliament had enacted a law establishing a statutory authority for the project. This gap between the programme's implementation and its legislative foundation was at the centre of the legal concerns described in the article. citeturn382815search25turn382815search29
+The Unique Identification Authority of India (UIDAI) was constituted by the Government in January 2009 as an executive authority under the Planning Commission. The Aadhaar enrolment programme began in September 2010, before Parliament had enacted a law establishing a statutory authority for the project. This gap between the programme's implementation and its legislative foundation was at the centre of the legal concerns described in the article.
 
-The National Identification Authority of India Bill, 2010, was introduced in the Rajya Sabha on 3 December 2010 and referred to the Parliamentary Standing Committee on Finance. The Bill proposed a statutory framework for the authority and the issue of Aadhaar numbers. The committee's report, presented in December 2011, raised objections to the Bill and the wider UID scheme. citeturn382815search0turn382815search26
+The National Identification Authority of India Bill, 2010, was introduced in the Rajya Sabha on 3 December 2010 and referred to the Parliamentary Standing Committee on Finance. The Bill proposed a statutory framework for the authority and the issue of Aadhaar numbers. The committee's report, presented in December 2011, raised objections to the Bill and the wider UID scheme.
 
-The UIDAI continued to operate under executive authority until Parliament enacted the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act in 2016. The concerns in the 2011 report about enrolment practices, private contractors and the handling of personal information therefore belong to the early phase of a programme whose legal and institutional framework continued to develop over the following years. citeturn382815search1turn382815search28
+The UIDAI continued to operate under executive authority until Parliament enacted the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act in 2016. The concerns in the 2011 report about enrolment practices, private contractors and the handling of personal information therefore belong to the early phase of a programme whose legal and institutional framework continued to develop over the following years.
 
 ## External Link
 
