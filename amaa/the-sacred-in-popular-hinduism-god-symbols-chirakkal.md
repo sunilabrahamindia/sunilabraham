@@ -6,6 +6,7 @@ categories: [A. M. A. Ayrookuzhiel, "The Sacred in Popular Hinduism"]
 description: "Chapter 1 of A. M. A. Ayrookuzhiel's The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar (1983)."
 authors: ["A. M. A. Ayrookuzhiel"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar (Bangalore: CISRS, 1983)"
+page_id: TSAP-1420
 created: 2026-12-18
 homepage_featured: true
 ---
