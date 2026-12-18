@@ -48,6 +48,8 @@ As for the Nair community, Sri Krishna is said to be their *daivam*. He is local
 
 In conclusion we should say that each of the five communities in Chirakkal, namely Pulayas, Tiyyas, Vāṇias, Chaliyas and Nairs have their own places of worship and their own special gods. These help them to keep their separate communal identities. On the other hand, a number of gods are common to all, both because of the interactions described above, and because of the fact that all important Teyyam-s are identified in their myths and stories as different forms or children of Siva, Vishnu or Bhagavati. Therefore, while it is possible to say that the gods in Chirakkal are largely common to all people, the question remains whether the meanings these gods have for different people are the same. The following chapters explore this question.
 
+{% include navbox-sacred-in-popular-hinduism.html %}
+
 ## Endnotes
 
 [^1]: *Teyyangal* is the plural form of *Teyyam*.
@@ -87,5 +89,3 @@ In conclusion we should say that each of the five communities in Chirakkal, name
 [^17]: Chirakkal T. Balakrishnan Nair, *op. cit.*, pp. 129–130.
 
 [^18]: Sri Kurumba is also known as Cirumba and Cirma. Mariamma is another name of Sri Kurumba. It is believed that she 'sows' smallpox, and Putiya Bhagavati, her sister, 'reaps' or removes it. Sri Kurumba does not have a *Teyya kolam*, a visible form in worship, though she is found with other gods in places of Teyyam worship.
-
-{% include navbox-sacred-in-popular-hinduism.html %}
