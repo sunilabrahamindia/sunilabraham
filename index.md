@@ -31,10 +31,12 @@ created: 2025-10-19
       <span class="link-icon">🎥</span>
       <span>Featured media</span>
     </a>
+{% comment %}
     <a href="#featured-cartoon" class="content-link">
       <span class="link-icon">🖼️</span>
       <span>Featured cartoon</span>
     </a>
+{% endcomment %}
     <a href="#newest-pages" class="content-link">
       <span class="link-icon">🆕</span>
       <span>Newest pages</span>
@@ -57,7 +59,9 @@ created: 2025-10-19
 
 {% include featured-media.html %}
 
-<! -- {% include featured-cartoon.html %} -->
+{% comment %}
+{% include featured-cartoon.html %}
+{% endcomment %}
 
 {% include newest-section.html %}
 
