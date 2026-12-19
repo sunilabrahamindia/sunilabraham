@@ -7,6 +7,7 @@ description: "Appendix I, 'Non-believers', from A. M. A. Ayrookuzhiel's The Sacr
 authors: ["A. M. A. Ayrookuzhiel"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar (Bangalore: CISRS, 1983)"
 created: 2026-12-19
+homepage_featured: true
 ---
 
 This page reproduces Appendix I, "Non-believers", from [*The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*](/amaa/the-sacred-in-popular-hinduism-chirakkal-north-malabar/) (1983), by [A. M. A. Ayrookuzhiel](/amaa/).
