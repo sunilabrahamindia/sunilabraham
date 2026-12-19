@@ -79,7 +79,7 @@ def load_markdown_source(path, expected_title):
     if not path.is_file():
         raise SystemExit(f"Missing source: {path}")
     raw = path.read_text(encoding="utf-8")
-    match = re.match(r"\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*\r?\n(.*)\Z", raw, re.S)
+    match = re.match(r"\\A---[ \\t]*\\r?\\n(.*?)\\r?\\n---[ \\t]*\\r?\\n(.*)\\Z", raw, re.S)
     if not match:
         raise SystemExit(f"Missing or malformed YAML front matter: {path}")
     metadata = yaml.safe_load(match.group(1)) or {}
