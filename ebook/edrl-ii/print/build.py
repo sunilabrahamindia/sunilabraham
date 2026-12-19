@@ -14,6 +14,7 @@ from copy import deepcopy
 ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / "ebook" / "edrl-ii"
 FOREWORD_SOURCE = BASE / "foreword.md"
+ABOUT_AUTHOR_SOURCE = BASE / "about-the-author.md"
 PRINT = BASE / "print"
 OUT = PRINT / "output"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -71,6 +72,23 @@ BACK_COVER_URL = "https://raw.githubusercontent.com/sunilabrahamindia/sunilabrah
 BACK_COVER = OUT / "edrl-ii-back-cover.png"
 
 BODY_PAR = "#set par(justify: true, justification-limits: (spacing: (min: 85%, max: 120%), tracking: (min: 0pt, max: 0.01em)), leading: 9pt, first-line-indent: 12.1pt, hanging-indent: 0pt, spacing: 10pt)"
+
+
+def load_markdown_source(path, expected_title):
+    """Load an EDRL-II Markdown source and validate its YAML front matter."""
+    if not path.is_file():
+        raise SystemExit(f"Missing source: {path}")
+    raw = path.read_text(encoding="utf-8")
+    match = re.match(r"\\A---[ \\t]*\\r?\\n(.*?)\\r?\\n---[ \\t]*\\r?\\n(.*)\\Z", raw, re.S)
+    if not match:
+        raise SystemExit(f"Missing or malformed YAML front matter: {path}")
+    metadata = yaml.safe_load(match.group(1)) or {}
+    if metadata.get("title") != expected_title:
+        raise SystemExit(f"Unexpected title in {path}: {metadata.get('title')!r}")
+    body = match.group(2).strip()
+    if not body:
+        raise SystemExit(f"Empty Markdown body: {path}")
+    return body
 
 def run(args):
     subprocess.run(args, cwd=ROOT, check=True)
@@ -1093,6 +1111,9 @@ if signature_source not in foreword_markdown:
     raise SystemExit("Original foreword signature not found")
 foreword_markdown = foreword_markdown.replace(signature_source, "TSAPFOREWORDSIGNATURETOKEN")
 foreword_typst = md_to_typst(foreword_markdown, "foreword")
+
+about_author_markdown = load_markdown_source(ABOUT_AUTHOR_SOURCE, "About the Author")
+about_author_typst = md_to_typst(about_author_markdown, "about-the-author")
 signature_typst = r"""#block(width: 100%, breakable: false)[
   #align(right)[
     #set par(justify: false, first-line-indent: 0pt, leading: 8.25pt, spacing: 0pt)
@@ -1338,17 +1359,7 @@ I personally take this opportunity to express my gratitude to the family of A. M
 #v(5pt)
 #image("frontmatter-divider.svg", width: 100%)
 #v(6pt)
-A. M. Abraham Ayrookuzhiel (18 September 1933 – 29 November 1996) was an Indian theologian, scholar and researcher whose work brought questions of religion into close conversation with the social and cultural realities of marginalised communities. Born in Chengannur, Kerala, he grew up in a region with a deep Christian heritage. His early schooling was in the villages around Puthenkavu. He later entered seminary formation in Thiruvananthapuram and pursued higher studies in philosophy and theology in Pune. He continued his academic formation in Rome and the United Kingdom, and was ordained in 1963.
-
-Abraham Ayrookuzhiel's academic and professional journey took him across different church traditions and cultural settings. After his studies abroad, he joined the Anglican Church and served as a curate at St. Paul High Anglican Church in Wokingham, Berkshire, from 1970 to 1973. His time in the United Kingdom brought him into contact with wider ecumenical conversations and debates about the place of religion and the church in a changing society. He married Ponnamma Thekedath during this period. They returned to India in 1973.
-
-In 1974, Abraham Ayrookuzhiel joined the Christian Institute for the Study of Religion and Society (CISRS) in Bangalore. He later became Associate Director, contributing to the institute's research, seminars and wider theological engagement. At CISRS, he turned sustained attention to the religious and cultural lives of Dalit communities and to the ways caste and social hierarchy shape religious identity. His research brought field studies into conversation with theological and social analysis, taking the experiences and cultural expressions of marginalised people seriously as sources for understanding religion.
-
-A central concern in Abraham Ayrookuzhiel's writing was the relationship between faith and social emancipation. He questioned accounts of religion that obscured caste oppression or treated inherited social arrangements as natural. His studies explored Dalit identity, popular religious traditions, oral culture and forms of resistance expressed through stories, songs, myths and festivals. He argued that theology must engage with the lives and struggles of the oppressed, rather than remain confined to doctrine and institutional practice. His work therefore crossed the boundaries of theology, sociology and cultural study.
-
-His publications include _The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar_ (1983) and _Swami Anand Thirth: Untouchability, Gandhian Solution on Trial_ (1987). He edited _The Dalit Desiyata: The Kerala Experience in Development and Class Struggle_ (1990), and later co-edited and co-authored works on Dalit poetry and literature. His essays addressed Dalit theology, religious identity and interfaith dialogue.
-
-At the time of his death on 29 November 1996, Abraham Ayrookuzhiel was working on a study of Dalit and Hindu religious identity that remained incomplete. His writings brought together academic research, theological reflection and close attention to the social realities of his time. This volume makes a further part of his work available to readers.
+@@ABOUT_AUTHOR_BODY@@
 #pagebreak()
 #set heading(outlined: false)
 = Contents
@@ -1512,6 +1523,9 @@ for essay in essays:
 if len(parts) < 2 or "@@FOREWORD_BODY@@" not in parts[1]:
     raise SystemExit("Foreword insertion point missing from print template.")
 parts[1] = parts[1].replace("@@FOREWORD_BODY@@", foreword_typst)
+if "@@ABOUT_AUTHOR_BODY@@" not in parts[1]:
+    raise SystemExit("About the Author insertion point missing from print template.")
+parts[1] = parts[1].replace("@@ABOUT_AUTHOR_BODY@@", about_author_typst)
 
 write_heading_dividers()
 interior_text = "\n".join(parts)
