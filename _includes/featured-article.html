@@ -3,9 +3,10 @@
   <div class="article-card">
 <div class="ama-image-wrapper">
   <img 
-    src="/amaa/images/A.%20M.%20A.%20Ayrookuzhiel%20photo%20low%20resolution.png"
-    alt="Photograph of Rev. A. M. A. Ayrookuzhiel, Indian theologian and scholar known for his work on Dalit theology and popular Hinduism."
+    src="/amaa/images/swami-anand-thirth-and-a-ma-ayrookuzhiel-1986.png"
+    alt="Black-and-white photograph of Swami Anand Thirth seated on the left and A. M. A. Ayrookuzhiel seated on the right, taken on 2 January 1986."
     class="ama-image">
+  <p class="ama-image-caption">Swami Anand Thirth (left) and A. M. A. Ayrookuzhiel (right), 2 January 1986.</p>
 </div>
     <p><strong>Rev. Athanasius Mathen Abraham Ayrookuzhiel</strong> (1933–1996) was an Indian theologian, priest, and scholar whose work bridged faith, culture, and social justice. Educated in philosophy and theology in Pune, Rome, and Oxford, he combined pastoral life with a deep interest in the moral and social struggles of ordinary people. His ministry in the Church of England and later in India reflected a conviction that religion must respond to the realities of oppression and inequality.</p>
 
@@ -30,10 +31,19 @@
 }
 
 .ama-image {
+  display: block;
   width: 100%;
   height: auto;
-  border-radius: 12px;
+  border-radius: 4px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.ama-image-caption {
+  margin: 0.45rem 0 0;
+  color: #444;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
 }
 
 /* Mobile adjustments */
@@ -43,6 +53,9 @@
     width: 100%;
     max-width: 320px;
     margin: 0 auto 1.5rem auto;
+    text-align: center;
+  }
+  .ama-image-caption {
     text-align: center;
   }
 }
