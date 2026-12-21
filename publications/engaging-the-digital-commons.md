@@ -2,7 +2,7 @@
 layout: default
 title: "Engaging on the Digital Commons"
 description: "A co-authored article by Pranesh Prakash and Sunil Abraham in Common Voices (Issue 4), exploring IPR reform, open licensing, spectrum, and Internet governance through the lens of commons theory."
-categories: [Publications]
+categories: [Publications, Pranesh Prakash]
 date: 2011-01-01
 authors: ["Pranesh Prakash", "Sunil Abraham"]
 source: "Common Voices, Issue 4"
