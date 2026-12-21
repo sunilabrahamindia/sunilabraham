@@ -496,6 +496,273 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Paridhi</dt><dd>limit, boundary</dd>
 </dl>
 
+
+### P (continued)
+
+<dl class="glossary">
+  <dt>Parihāram</dt><dd>remedy</dd>
+  <dt>Parihāsam</dt><dd>ridicule</dd>
+  <dt>Parikarmi</dt><dd>priest</dd>
+  <dt>Parikṣhikkān</dt><dd>test</dd>
+  <dt>Pariṣkāram</dt><dd>culture, fashion</dd>
+  <dt>Pariśramam</dt><dd>effort</dd>
+  <dt>Pariśudham</dt><dd>holy</dd>
+  <dt>Paṭachon (dialect)</dt><dd>creator</dd>
+  <dt>Paṭa vīran</dt><dd>Teyyam of a war hero</dd>
+  <dt>Pāvaṅgaḷ</dt><dd>the poor</dd>
+  <dt>Phalam</dt><dd>result</dd>
+  <dt>Piḷḷaśuṇi</dt><dd>female spirit which kills children</dd>
+  <dt>Piṇḍam</dt><dd>rice ball offered to the deceased</dd>
+  <dt>Piśāsu</dt><dd>goblin, evil spirit</dd>
+  <dt>Pitrikkaḷ</dt><dd>ancestors</dd>
+  <dt>Prabhāvam</dt><dd>power</dd>
+  <dt>Pradhāna</dt><dd>great</dd>
+  <dt>Pradakṣiṇam</dt><dd>circumambulation</dd>
+  <dt>Prakṛti</dt><dd>nature, universe</dd>
+  <dt>Prakṛtyatīta</dt><dd>transcendent</dd>
+  <dt>Pralayakāla</dt><dd>time of the great dissolution</dd>
+  <dt>Prāṇi</dt><dd>creature</dd>
+  <dt>Prapañca śakti</dt><dd>universal force</dd>
+  <dt>Prapañca satyam</dt><dd>universal truth of being or goodness</dd>
+  <dt>Prapañjam</dt><dd>Universe</dd>
+  <dt>Prārthana</dt><dd>prayer</dd>
+  <dt>Prasādam</dt><dd>offerings</dd>
+  <dt>Praśnam</dt><dd>ritual dice</dd>
+  <dt>Pratibimbaṅgaḷ</dt><dd>reflections</dd>
+  <dt>Prati-phalam</dt><dd>reward</dd>
+  <dt>Pratima</dt><dd>idol</dd>
+  <dt>Pratyēka</dt><dd>particular</dd>
+  <dt>Pravartanam</dt><dd>work</dd>
+  <dt>Pravṛtti</dt><dd>work</dd>
+  <dt>Prēraṇa</dt><dd>impelled</dd>
+  <dt>Pūjā</dt><dd>worship</dd>
+  <dt>Pūjā karmaṅgaḷ</dt><dd>acts of worship</dd>
+  <dt>Pūjāri</dt><dd>priest</dd>
+  <dt>Pūjikkuka</dt><dd>to worship</dd>
+  <dt>Pula</dt><dd>pollution</dd>
+  <dt>Punarjanmam</dt><dd>rebirth</dd>
+  <dt>Puṇya nadi</dt><dd>holy river</dd>
+  <dt>Puṇya puruṣa</dt><dd>holy man</dd>
+  <dt>Puṇyāham</dt><dd>purification ceremony, holy water</dd>
+  <dt>Puṇyam</dt><dd>virtue, good deed, merit</dd>
+  <dt>Pūra kuṭṭi</dt><dd>girl of marriageable age who takes the lead role in the play on Pīram festival</dd>
+  <dt>Purohitan</dt><dd>priest</dd>
+  <dt>Puruṣa</dt><dd>male</dd>
+  <dt>Pūti</dt><dd>desire</dd>
+  <dt>Puttari Vellāṭṭam</dt><dd>offerings of newly harvested rice</dd>
+  <dt>Puttari nivedyam</dt><dd>offerings of newly harvested rice</dd>
+</dl>
+
+### R
+
+<dl class="glossary">
+  <dt>Rahasyam</dt><dd>mystery</dd>
+  <dt>Rāhu kālam</dt><dd>inauspicious time</dd>
+  <dt>Rakṣa</dt><dd>protection</dd>
+  <dt>Rākṣas/Rākṣas</dt><dd>evil spirit, demon</dd>
+  <dt>Rakṣikkaṇē</dt><dd>save (me)</dd>
+  <dt>Rāśi</dt><dd>astrological house</dd>
+  <dt>Ṛṣi</dt><dd>a sage, seer</dd>
+  <dt>Rūpabhēdaṅgaḷ</dt><dd>parts, divisions, manifestations</dd>
+  <dt>Rūpam/rūpaṅgaḷ (pl)</dt><dd>form</dd>
+</dl>
+
+### S
+
+<dl class="glossary">
+  <dt>Sādhāraṇa</dt><dd>natural</dd>
+  <dt>Sādhukkaḷ</dt><dd>the poor</dd>
+  <dt>Sahāyam</dt><dd>help</dd>
+  <dt>Sakala</dt><dd>all</dd>
+  <dt>Sākṣāt</dt><dd>true, genuine</dd>
+  <dt>Sākṣi</dt><dd>witness</dd>
+  <dt>Śaktamāya vidhattil</dt><dd>more effective</dd>
+  <dt>Śakti</dt><dd>Power, Force, Spirit</dd>
+  <dt>Satkarmam</dt><dd>virtuous act, good deed</dd>
+  <dt>Satpravṛtti</dt><dd>virtuous act</dd>
+  <dt>Samabhāvana</dt><dd>feeling of equality with all</dd>
+  <dt>Samādhānam</dt><dd>consolation, peace</dd>
+  <dt>Samādhi</dt><dd>sanctuary or tomb of a saint</dd>
+  <dt>Samājam</dt><dd>association</dd>
+  <dt>Sāmarthyam</dt><dd>skill, cleverness</dd>
+  <dt>Samayadōṣam</dt><dd>bad times</dd>
+  <dt>Samayam</dt><dd>time</dd>
+  <dt>Sampradāyam</dt><dd>tradition, custom</dd>
+  <dt>Saṃhārakan</dt><dd>destroyer</dd>
+  <dt>Saṃkalpa kathā pātraṅgaḷ</dt><dd>characters of poetic imagination</dd>
+  <dt>Saṃkalpam</dt><dd>symbol</dd>
+  <dt>Sampradāyam</dt><dd>traditions</dd>
+  <dt>Saṃskāram</dt><dd>culture</dd>
+  <dt>Samudāyam</dt><dd>communities according to religion or caste</dd>
+  <dt>Samudram</dt><dd>ocean</dd>
+  <dt>Sāmūhika vyavasthiti</dt><dd>social organisation</dd>
+  <dt>Sandhyā vilakku</dt><dd>evening lamp</dd>
+  <dt>Saṃhāram</dt><dd>destruction</dd>
+  <dt>Śanidōṣam</dt><dd>harm from the planet Śani</dd>
+  <dt>Sānnidhyam</dt><dd>presence</dd>
+  <dt>Śānti</dt><dd>peace</dd>
+  <dt>Santōṣam (tṛpti)</dt><dd>satisfaction</dd>
+  <dt>Śāpam</dt><dd>curse</dd>
+  <dt>Sari</dt><dd>right, correct, true</dd>
+  <dt>Sariyāya bhakti</dt><dd>true devotion</dd>
+  <dt>Sarpabali</dt><dd>offerings to the snake god</dd>
+  <dt>Sarpakōpam</dt><dd>anger of snake</dd>
+  <dt>Sarpam</dt><dd>snake</dd>
+  <dt>Sarpapratima</dt><dd>idol of snake</dd>
+  <dt>Sarparūpam</dt><dd>form of snake</dd>
+  <dt>Sarva carācaram</dt><dd>all living and non-living things</dd>
+  <dt>Sarva śaktan</dt><dd>omnipotent</dd>
+  <dt>Sarva vyāpi</dt><dd>omnipresent</dd>
+  <dt>Sātvika pūjā</dt><dd>offerings with flower, milk, etc.</dd>
+  <dt>Satya Sai Bāba</dt><dd>one of the popular gurus in contemporary India living in Whitefield near Bangalore</dd>
+  <dt>Satya sandata</dt><dd>truthfulness</dd>
+  <dt>Satyabōdham</dt><dd>truthfulness</dd>
+  <dt>Satyam</dt><dd>truth</dd>
+  <dt>Saukaryam</dt><dd>convenience</dd>
+  <dt>Śavam</dt><dd>corpse</dd>
+  <dt>Savarṇa jāti</dt><dd>high caste</dd>
+  <dt>Śēṣakriya</dt><dd>oblations, etc., after the death of a person</dd>
+  <dt>Seva</dt><dd>service, worship</dd>
+  <dt>Siddhi</dt><dd>spiritual attainments/achievements, cf. Ch. III</dd>
+  <dt>Śikṣa</dt><dd>punishment</dd>
+  <dt>Śīlam</dt><dd>habit</dd>
+  <dt>Śiṣṭaparipālanam</dt><dd>protection of the good</dd>
+  <dt>Śmaśānam</dt><dd>cemetery</dd>
+  <dt>Śrēṣṭam</dt><dd>fortunate, noble</dd>
+  <dt>Śrēyas</dt><dd>fortune; prosperity</dd>
+  <dt>Sṛṣṭi</dt><dd>creation</dd>
+</dl>
+
+### S (continued)
+
+<dl class="glossary">
+  <dt>Stānam</dt><dd>abode</dd>
+  <dt>Sthalakālam</dt><dd>place and time</dd>
+  <dt>Sthalamāhātmyam</dt><dd>books written in praise of shrine or temple</dd>
+  <dt>Stōtram</dt><dd>hymn of praise cf. Tottam (see text p. 2)</dd>
+  <dt>Śubham</dt><dd>auspicious</dd>
+  <dt>Śucitvam</dt><dd>cleanliness</dd>
+  <dt>Śuddham</dt><dd>pure</dd>
+  <dt>Śuddhi</dt><dd>purification</dd>
+  <dt>Śuddhikalasam/Śuddhikarmam</dt><dd>purificatory ceremony</dd>
+  <dt>Śuddha</dt><dd>utter</dd>
+  <dt>Sukham</dt><dd>happiness</dd>
+  <dt>Śukradasa</dt><dd>period under the influence of the planet Śukra</dd>
+  <dt>Sūryan</dt><dd>sun</dd>
+  <dt>Svabhāvam</dt><dd>habits</dd>
+  <dt>Svarūpa dhyānam</dt><dd>worship of gods in their own forms</dd>
+  <dt>Svargam</dt><dd>heaven</dd>
+</dl>
+
+### T
+
+<dl class="glossary">
+  <dt>Talēvara/Tale yilezhutt/Tale vidhi</dt><dd>What is written on one's head, fate, destiny</dd>
+  <dt>Tali</dt><dd>sprinkling</dd>
+  <dt>Tamāśa</dt><dd>fun, joke</dd>
+  <dt>Tāmasika pūjā</dt><dd>offerings with blood, alcohol, etc.</dd>
+  <dt>Taṇajāti</dt><dd>low caste</dd>
+  <dt>Taṇṇi</dt><dd>water</dd>
+  <dt>Tapas</dt><dd>penance</dd>
+  <dt>Tara</dt><dd>platform</dd>
+  <dt>Taravad manōbhāvam</dt><dd>status conscious</dd>
+  <dt>Taravāḍukaḷ</dt><dd>families</dd>
+  <dt>Taravāṭ daivam</dt><dd>family god</dd>
+  <dt>Taravāṭ</dt><dd>ancestral house</dd>
+  <dt>Taṭṭipukāran</dt><dd>trickster</dd>
+  <dt>Tattvam</dt><dd>principle</dd>
+  <dt>Tāzhe</dt><dd>lower</dd>
+  <dt>Teḷivu</dt><dd>evidence</dd>
+  <dt>Teṭṭ</dt><dd>wrong</dd>
+  <dt>Teyyam</dt><dd>corrupt form of Daivam (God)</dd>
+  <dt>Tiṇḍal</dt><dd>untouchability</dd>
+  <dt>Tiṇma</dt><dd>evil</dd>
+  <dt>Tinnu</dt><dd>eat</dd>
+  <dt>Tira</dt><dd>dance</dd>
+  <dt>Tiri</dt><dd>light</dd>
+  <dt>Tīrtha jalam</dt><dd>holy water</dd>
+  <dt>Tīrtha yātra</dt><dd>pilgrimage</dd>
+  <dt>Tīrtham</dt><dd>Holy water</dd>
+  <dt>Toṇṇūrāyiratteṭṭupadachonmār</dt><dd>an infinite number of gods</dd>
+  <dt>Tozhal</dt><dd>worship</dd>
+  <dt>Tozhil</dt><dd>work</dd>
+  <dt>Trimūrti</dt><dd>Hindu Trinity of Brahma, Vishnu, Maheswar</dd>
+  <dt>Tṛpti</dt><dd>satisfaction of mind</dd>
+  <dt>Tullal</dt><dd>dance</dd>
+  <dt>Tullya</dt><dd>equally</dd>
+  <dt>Tiṇilum turumpilum</dt><dd>present in pillar as well as in blade of grass</dd>
+</dl>
+
+### U
+
+<dl class="glossary">
+  <dt>Uddhēśam</dt><dd>intention, purpose</dd>
+  <dt>Ullāsa yātra</dt><dd>pleasure trip</dd>
+  <dt>Upadravam</dt><dd>harm</dd>
+  <dt>Upajīvana mārgam</dt><dd>means of livelihood</dd>
+  <dt>Upakāram</dt><dd>help</dd>
+  <dt>Upāsana</dt><dd>service, worship</dd>
+  <dt>Upāsikkuka</dt><dd>worship</dd>
+  <dt>Uppan</dt><dd>A bird</dd>
+  <dt>Uracha</dt><dd>firm</dd>
+  <dt>Urachil</dt><dd>descent, possession</dd>
+  <dt>Uruk</dt><dd>charm, spell</dd>
+  <dt>Utsavam</dt><dd>festival</dd>
+</dl>
+
+### V
+
+<dl class="glossary">
+  <dt>Vāk</dt><dd>speech</dd>
+  <dt>Vākabhēdaṅgaḷ</dt><dd>forms</dd>
+  <dt>Valaina (pula)</dt><dd>pollution</dd>
+  <dt>Valamkai</dt><dd>right hand</dd>
+  <dt>Valarthu mṛgam</dt><dd>domestic animal</dd>
+  <dt>Valiyat</dt><dd>great</dd>
+  <dt>Vallaṭṭa śaktikaḷ</dt><dd>malignant spirit</dd>
+  <dt>Vālnakṣatram</dt><dd>comet</dd>
+  <dt>Vanaṅgaḷ</dt><dd>acts of worship</dd>
+  <dt>Vañcana</dt><dd>betrayal</dd>
+  <dt>Vasūri</dt><dd>small pox</dd>
+  <dt>Vazhakkam</dt><dd>custom</dd>
+  <dt>Vazhipāṭ</dt><dd>prayer</dd>
+  <dt>Velichapāḍ</dt><dd>oracle</dd>
+  <dt>Vellam</dt><dd>water</dd>
+  <dt>Vere tanne/Vevvere</dt><dd>separate cf. pala, bahu, aneka, pratyeka, svatantar (see text p. 23)</dd>
+  <dt>Vere vere śakti</dt><dd>different powers</dd>
+  <dt>Verum</dt><dd>only, mere</dd>
+  <dt>Vēṭan</dt><dd>medicine man, hunter</dd>
+  <dt>Vicārikkuka</dt><dd>invocation, call</dd>
+  <dt>Viḍḍittam</dt><dd>foolishness</dd>
+  <dt>Vidhi</dt><dd>fate</dd>
+  <dt>Vidyā</dt><dd>knowledge</dd>
+  <dt>Vidyā dhanaṃ sarvadhanaṃ pradhānam</dt><dd>among all riches knowledge is supreme</dd>
+  <dt>Vidyā ārambham</dt><dd>the beginning of schooling</dd>
+  <dt>Vighnam</dt><dd>obstacle</dd>
+  <dt>Vila</dt><dd>value</dd>
+  <dt>Vilayāṭal</dt><dd>play, dance</dd>
+  <dt>Vili</dt><dd>cry, invocation</dd>
+  <dt>Vilvu</dt><dd>crops</dd>
+  <dt>Vimarśanam</dt><dd>criticism</dd>
+  <dt>Viṣamaghāṭṭaṅgaḷ</dt><dd>difficult times</dd>
+  <dt>Viṣu</dt><dd>Malayalam New Year's festival</dd>
+  <dt>Viṣukkaṇi</dt><dd>a ritual on the festival Vishu (see text p. 101)</dd>
+  <dt>Viśvās</dt><dd>to believe, see Ch. II footnote 17</dd>
+  <dt>Viśvāsa śakti</dt><dd>power born of belief</dd>
+  <dt>Viśvāsam</dt><dd>belief</dd>
+  <dt>Viśvāsi</dt><dd>believer</dd>
+  <dt>Viṭṭi tīrkkānam</dt><dd>expiated</dd>
+  <dt>Viṭṭuguṇam paṭṭuguṇam</dt><dd>the nature of the seed always persists</dd>
+  <dt>Vivēka buddhi</dt><dd>discernment</dd>
+  <dt>Vratam</dt><dd>vow</dd>
+  <dt>Vṛkṣa ārādhana</dt><dd>tree worship</dd>
+  <dt>Vṛtti</dt><dd>cleanness</dd>
+  <dt>Vyasta-sta</dt><dd>distinct, many</dd>
+  <dt>Vyasta daivaṅgaḷ</dt><dd>different gods</dd>
+  <dt>Vyasta rūpattil</dt><dd>in many ways</dd>
+  <dt>Vyasta śakti</dt><dd>many distinct powers</dd>
+</dl>
+
 <style>
 .glossary { display: grid; grid-template-columns: minmax(12rem, 0.42fr) minmax(0, 1fr); column-gap: 1.25rem; row-gap: 0.35rem; }
 .glossary dt { margin: 0; font-style: italic; font-weight: 600; }
