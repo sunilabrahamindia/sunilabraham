@@ -26,6 +26,13 @@ The book was published by [The Sunil Abraham Project](/articles/sunil-abraham-pr
 
 ## Summary
 
+<figure class="edrl-launch-photo">
+  <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-edrl-ii-book-launch.jpg"
+       alt="Five participants holding copies of Essays on Dalits, Religion and Liberation II at the book launch during the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel.">
+  <figcaption>Launch of <em>Essays on Dalits, Religion and Liberation II</em> on 29 November 2026.</figcaption>
+</figure>
+
+
 The volume continues the work of collecting and preserving the writings of A. M. Abraham Ayrookuzhiel. It brings together nine essays that appeared across different publications over several decades, making them available in a single collection.
 
 The essays address the relationship between religion and society, the aspirations and religious consciousness of ordinary people, the study of religion, and the ideological questions surrounding Dalit identity and liberation. Together, they reflect Ayrookuzhiel's sustained engagement with the religious experiences of marginalised communities and the search for an authentic theology and ideology of Dalit liberation.
@@ -82,3 +89,40 @@ The paperback is designed in A5 format. The production workflow maintains the bo
 - *Towards a Dalit Theology* (1988).
 
 {% include navbox-edrl-ii.html %}
+
+
+<style>
+.edrl-launch-photo {
+  float: right;
+  width: 200px;
+  max-width: 38%;
+  margin: 0.25rem 0 1rem 1.25rem;
+  text-align: center;
+}
+.edrl-launch-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #767676;
+}
+.edrl-launch-photo figcaption {
+  margin-top: 0.4rem;
+  color: #444;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+@media (max-width: 600px) {
+  .edrl-launch-photo {
+    float: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 1rem auto 1.25rem;
+  }
+  .edrl-launch-photo img {
+    width: 100%;
+  }
+}
+body.tsap-dark-mode .edrl-launch-photo figcaption {
+  color: #cbd5e1;
+}
+</style>
