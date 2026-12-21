@@ -35,3 +35,41 @@ When she returned to India in 1973, she joined the United Theological College Nu
 On 20 April 1971, she married Athanasius Mathen Abraham Ayrookuzhiel (A. M. A. Ayrookuzhiel) at the Catholic Church in Königsdorf, near Munich in what was then West Germany. Their engagement took place in September 1970 at the Werner Lehmann family home in the Black Forest (Schwarzwald). They had three sons: [Sunil Abraham](/sunil/) (born 17 June 1973), Matthew Abraham (born 3 January 1976), and Jacob Abraham (born 5 March 1980). Jacob married Vini Susan on 7 January 2012. Over the years, the family kept strong ties with both Kerala and Bangalore, staying connected to relatives, local congregations, and the communities where Ayrookuzhiel had spent his life and work. She currently resides in Bangalore.
 
 {% include navbox-amaa.html %}
+
+
+<style>
+/* Portrait: float right on desktop, centred on mobile */
+.person-photo {
+  float: right;
+  width: 260px;
+  margin: 0 0 1rem 1.5rem;
+}
+.person-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.15);
+}
+.person-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #444;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .person-photo {
+    float: none;
+    width: 100%;
+    max-width: 420px;
+    margin: 1rem auto 1.5rem;
+  }
+}
+body.tsap-dark-mode .person-photo figcaption {
+  color: #cbd5e1 !important;
+}
+body.tsap-dark-mode .person-photo img {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5) !important;
+}
+</style>
