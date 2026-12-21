@@ -64,6 +64,23 @@ On Friday, 8 May 2026, the following image was featured on the home page.
 Front cover of the [Centre for Internet and Society Annual Report 2009–10](/cis/annual-report-2009-10/). Cover photograph by Michael Greenwood.
 
 
+
+## 22 December 2026
+
+On Tuesday, 22 December 2026, the following photograph was featured on the home page.
+
+### Launch of *Essays on Dalits, Religion and Liberation II*
+
+<div class="fmd-archive-image-wrapper">
+  <img
+    src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-edrl-ii-book-launch.jpg"
+    alt="Five participants holding copies of Essays on Dalits, Religion and Liberation II at its launch during the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel."
+    loading="lazy">
+</div>
+
+On 29 November 2026, during the 30th death anniversary of A. M. A. Ayrookuzhiel, the book [*Essays on Dalits, Religion and Liberation II*](/amaa/edrl-ii/) was launched. This photograph captures the book launch moment.
+
+
 {% include navbox-tsap.html %}
 
 <style>
