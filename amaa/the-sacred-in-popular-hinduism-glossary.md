@@ -275,6 +275,227 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Janmitvam</dt><dd>Feudalism</dd>
 </dl>
 
+ 
+### J (continued)
+
+<dl class="glossary">
+  <dt>Janthu himsa</dt><dd>killing of animals</dd>
+  <dt>Japam</dt><dd>prayer</dd>
+  <dt>Jaṭa</dt><dd>matted hair</dd>
+  <dt>Jātakam</dt><dd>practice of consulting horoscope</dd>
+  <dt>Jāti</dt><dd>caste</dd>
+  <dt>Jāti Devata</dt><dd>god of a particular community</dd>
+  <dt>Jāti cinta</dt><dd>Caste consciousness</dd>
+  <dt>Jāti guṇam</dt><dd>characteristic nature of a caste</dd>
+  <dt>Jāti mahima</dt><dd>status according to caste</dd>
+  <dt>Jāti matam illātta samūham</dt><dd>a society not divided according to caste and religion</dd>
+  <dt>Jāti sampradāyam</dt><dd>Caste system</dd>
+  <dt>Jīvajālaṅgaḷ</dt><dd>living beings</dd>
+  <dt>Jīvi</dt><dd>being, creature</dd>
+  <dt>Jīvita rīti</dt><dd>life-style</dd>
+  <dt>Jīvita sampradāyam</dt><dd>life-style</dd>
+  <dt>Jyōtiṣan</dt><dd>astrologer</dd>
+</dl>
+
+### K
+
+<dl class="glossary">
+  <dt>Kaṭākṣam</dt><dd>favour</dd>
+  <dt>Kāla paripāṭi</dt><dd>cultural programmes</dd>
+  <dt>Kāladevi</dt><dd>Goddess of art</dd>
+  <dt>Kalaham</dt><dd>quarrel</dd>
+  <dt>Kālam</dt><dd>design</dd>
+  <dt>Kālam</dt><dd>Era, time, age</dd>
+  <dt>Kalāśam</dt><dd>bathing of the idol (with water, curd, etc.)</dd>
+  <dt>Kalavu</dt><dd>theft</dd>
+  <dt>Kallam</dt><dd>lie</dd>
+  <dt>Kallara</dt><dd>cement tomb</dd>
+  <dt>Kalli</dt><dd>trick</dd>
+  <dt>Kallimul</dt><dd>plant of cactus family used to ward off evil spirit</dd>
+  <dt>Kāliyāmardhan</dt><dd>subjugation of the serpent Kalia</dd>
+  <dt>Kalikālam</dt><dd>an era leading to total world destruction</dd>
+  <dt>Kamandalu</dt><dd>water-pot</dd>
+  <dt>Kāmavikāram</dt><dd>sexual desire</dd>
+  <dt>Kāṇapeṭatta</dt><dd>invisible, unmanifest</dd>
+  <dt>Kaṇiṣan</dt><dd>astrologer</dd>
+  <dt>Kanji</dt><dd>rice gruel</dd>
+  <dt>Kañjiram</dt><dd>name of a tree</dd>
+  <dt>Kaṇkeṭṭu</dt><dd>magic</dd>
+  <dt>Kaṇṇēru/bādha dōṣam</dt><dd>evil eye</dd>
+  <dt>Kapaṭa bhakti</dt><dd>hypocritical piety</dd>
+  <dt>Kāraṇavar</dt><dd>respected elder</dd>
+  <dt>Karmam</dt><dd>see page 110</dd>
+  <dt>Karmapanthavu</dt><dd>the way or direction as determined by Karma</dd>
+  <dt>Karmaphalam</dt><dd>the fruit of Karma</dd>
+  <dt>Karma vazhi</dt><dd>the same as Karmapanthavu, see above</dd>
+  <dt>Kartāvu</dt><dd>Creator</dd>
+  <dt>Karutt</dt><dd>courage</dd>
+  <dt>Kaṣṭapāḍ</dt><dd>sufferings</dd>
+  <dt>Kaṭākṣam</dt><dd>favour</dd>
+  <dt>Kaṭalāyi Krishnan</dt><dd>Sri Krishna worshipped at Katalayi temple in Chirakkal</dd>
+  <dt>Kaṭama</dt><dd>obligation</dd>
+  <dt>Katha</dt><dd>fable, story</dd>
+  <dt>Kāṭṭu</dt><dd>breath</dd>
+  <dt>Kāṭṭurakṣikkaṇē</dt><dd>protect and save me</dd>
+  <dt>Kaṭutta</dt><dd>terrible</dd>
+  <dt>Kāvu</dt><dd>a shrine</dd>
+  <dt>Kazhivu</dt><dd>ability, power</dd>
+  <dt>Keṭṭa śaktikaḷ</dt><dd>malignant spirits</dd>
+  <dt>Kirāta</dt><dd>an aboriginal</dd>
+  <dt>Kōmaram</dt><dd>oracle</dd>
+  <dt>Kōṭṭam</dt><dd>a place of worship</dd>
+  <dt>Kṛpā</dt><dd>grace, mercy</dd>
+  <dt>Kriyā</dt><dd>function, activity, work</dd>
+  <dt>Krūra svabhāvam</dt><dd>animal nature</dd>
+  <dt>Kṣētram</dt><dd>sacred spot, temple</dd>
+  <dt>Kṣīṇam</dt><dd>exhaustion</dd>
+  <dt>Kuḍacil</dt><dd>sprinkling</dd>
+  <dt>Kula devata daivam</dt><dd>family deity</dd>
+  <dt>Kula tozhil</dt><dd>family trade</dd>
+  <dt>Kūli</dt><dd>wage</dd>
+  <dt>Kumbidal</dt><dd>act of prostration in worship</dd>
+  <dt>Kurip</dt><dd>small pox</dd>
+  <dt>Kuṣṭam</dt><dd>leprosy</dd>
+  <dt>Kūṭi</dt><dd>entered</dd>
+  <dt>Kuṭi</dt><dd>a hut, cottage</dd>
+  <dt>Kuṭi-kolluka</dt><dd>present in a particular place</dd>
+  <dt>Kuṭi viran teyyam</dt><dd>Teyyam of deceased member of the family (see text p. 1 for description of Teyyam)</dd>
+  <dt>Kuṭiyiruttal tara</dt><dd>place of abode of a god</dd>
+  <dt>Kuṭiyiruttuka</dt><dd>make to be present</dd>
+  <dt>Kūvalam</dt><dd>name of sacred tree, Vilva</dd>
+</dl>
+
+### L
+
+<dl class="glossary">
+  <dt>Lābham</dt><dd>profit</dd>
+  <dt>Lakṣaṇam</dt><dd>signs</dd>
+</dl>
+
+### M
+
+<dl class="glossary">
+  <dt>Mahān</dt><dd>great soul</dd>
+  <dt>Māhātmyam</dt><dd>exalted state or position, the peculiar efficacy or virtue of any divinity or sacred shrine</dd>
+  <dt>Malar</dt><dd>fried rice</dd>
+  <dt>Malayan keṭṭ</dt><dd>a rite performed by Malayans, Teyyam dancing community, to drive away evil spirit</dd>
+  <dt>Malinam</dt><dd>polluted</dd>
+  <dt>Manas</dt><dd>mind</dd>
+  <dt>Manakarutt</dt><dd>mental courage</dd>
+  <dt>Mānam</dt><dd>self respect</dd>
+  <dt>Manasānti</dt><dd>peace of mind</dd>
+  <dt>Mana śakti</dt><dd>mental courage, mental power</dd>
+  <dt>Mānasikarogam</dt><dd>mental illness</dd>
+  <dt>Mana śuddhi</dt><dd>Purity of the mind</dd>
+  <dt>Maṇḍala kālam</dt><dd>the period when one prepares for the pilgrimage or religious festival</dd>
+  <dt>Maṇḍapam</dt><dd>shrine</dd>
+  <dt>Maṇitara</dt><dd>the sacred spot</dd>
+  <dt>Mañjal</dt><dd>turmeric</dd>
+  <dt>Manōbhāvam</dt><dd>attitude of mind, state of mind</dd>
+  <dt>Manōdhairyam</dt><dd>courage</dd>
+  <dt>Mantrakoḷ</dt><dd>magician's ward</dd>
+  <dt>Mantram</dt><dd>Prayer, sacred formula, spell</dd>
+  <dt>Mantravādi</dt><dd>black magician, expert in spells and charms</dd>
+  <dt>Manuṣya rūpam</dt><dd>human form</dd>
+  <dt>Manuṣyātītaśakti</dt><dd>a power above man</dd>
+  <dt>Manuṣyatvam</dt><dd>humanness</dd>
+  <dt>Māraṇam</dt><dd>a magical ceremony having for its object the destruction of an enemy</dd>
+  <dt>Maryāda</dt><dd>good conduct</dd>
+  <dt>Matam</dt><dd>religion</dd>
+  <dt>Mātāvu</dt><dd>mother</dd>
+  <dt>Mauna</dt><dd>vow of silence</dd>
+  <dt>Melil-kūṭuka</dt><dd>possession</dd>
+  <dt>Moham</dt><dd>desire</dd>
+  <dt>Mokṣa</dt><dd>salvation</dd>
+  <dt>Mōḷam</dt><dd>sacred spot</dd>
+  <dt>Mṛtyudṛṣṭi</dt><dd>the eye of death</dd>
+  <dt>Muhūrtam</dt><dd>the auspicious moment of time</dd>
+  <dt>Mukhya</dt><dd>great, chief</dd>
+  <dt>Mura</dt><dd>tradition</dd>
+  <dt>Mūrti/Mūrtikaḷ (pl)</dt><dd>external form, manifestation</dd>
+  <dt>Muṭakkam</dt><dd>obstacles</dd>
+  <dt>Muthalali</dt><dd>employer</dd>
+</dl>
+
+### N
+
+<dl class="glossary">
+  <dt>Nāga</dt><dd>snake, serpent</dd>
+  <dt>Nāga dōṣam</dt><dd>harm from the snake</dd>
+  <dt>Nāga pratima</dt><dd>idol of Nāga</dd>
+  <dt>Nakṣatram</dt><dd>a star</dd>
+  <dt>Nalla anuṣṭhānam</dt><dd>good practice</dd>
+  <dt>Nalla divasam</dt><dd>auspicious day</dd>
+  <dt>Nalla kālam</dt><dd>auspicious time, good times</dd>
+  <dt>Nalla pāmp</dt><dd>good snake</dd>
+  <dt>Nalla śaktikaḷ</dt><dd>good powers</dd>
+  <dt>Nallathu varuṭane</dt><dd>make every thing good, successful</dd>
+  <dt>Namaskāram</dt><dd>worship</dd>
+  <dt>Nanma</dt><dd>blessings, well-being, goodness</dd>
+  <dt>Narakam</dt><dd>hell</dd>
+  <dt>Naramburōgam</dt><dd>nervous disorder</dd>
+  <dt>Nāśam</dt><dd>destruction, ruin</dd>
+  <dt>Naṭakkukayilla</dt><dd>will not happen</dd>
+  <dt>Nāthan</dt><dd>Lord</dd>
+  <dt>Nāṭṭumaryāda</dt><dd>convention of the place, tradition</dd>
+  <dt>Nava grahaṅgaḷ</dt><dd>nine planets</dd>
+  <dt>Nēkkal</dt><dd>removal, expulsion</dd>
+  <dt>Nerambok</dt><dd>fun, joke, passing time</dd>
+  <dt>Nērcha</dt><dd>offerings</dd>
+  <dt>Nērvazhi</dt><dd>the right path</dd>
+  <dt>Nilavilakku</dt><dd>oil lamp</dd>
+  <dt>Niṇa piśāsu</dt><dd>an evil spirit</dd>
+  <dt>Nira para</dt><dd>a measure filled with rice</dd>
+  <dt>Niraṇāzhi</dt><dd>a measure of rice</dd>
+  <dt>Nirāṇṇu Nilkunnu</dt><dd>pervasive</dd>
+  <dt>Nirguṇabhāvam</dt><dd>the state of being without qualities</dd>
+  <dt>Nīti</dt><dd>justice</dd>
+  <dt>Nitya śānti</dt><dd>eternal happiness</dd>
+</dl>
+
+### O
+
+<dl class="glossary">
+  <dt>Niyamam</dt><dd>law</dd>
+  <dt>Niyanthrikuka</dt><dd>control</dd>
+  <dt>Niyōgam</dt><dd>command, purpose</dd>
+  <dt>Nivēdyam</dt><dd>sweet rice offered to the deity</dd>
+  <dt>Nomb</dt><dd>fasting and abstinence</dd>
+  <dt>Nṛtam</dt><dd>dance</dd>
+  <dt>Oṇakoṭi</dt><dd>New clothes purchased at the time of the festival Onam</dd>
+  <dt>Onni mātram</dt><dd>only one</dd>
+  <dt>Ore oru</dt><dd>only one</dd>
+  <dt>Oru</dt><dd>one</dd>
+  <dt>Oru Daivam Oru jāti Oru-matam</dt><dd>one God, one community, one religion</dd>
+  <dt>Oru śakti</dt><dd>one power</dd>
+  <dt>Orupāṭ</dt><dd>many</dd>
+  <dt>Auṣadhaguṇam</dt><dd>Medicinal property</dd>
+</dl>
+
+### P
+
+<dl class="glossary">
+  <dt>Pacchil</dt><dd>passing through</dd>
+  <dt>Pala</dt><dd>many</dd>
+  <dt>Pala māṭiri</dt><dd>in many ways</dd>
+  <dt>Pala rūpathil</dt><dd>in many forms</dd>
+  <dt>Paḷḷiyara</dt><dd>shrine, sacred spot</dd>
+  <dt>Pāmp</dt><dd>snake</dd>
+  <dt>Pampin puttu</dt><dd>ant hill</dd>
+  <dt>Paṇakkār</dt><dd>the rich</dd>
+  <dt>Pañcagavya</dt><dd>the five products of the cow (viz. milk, curd, butter, urine and dung)</dd>
+  <dt>Pañcāṅgam</dt><dd>calendar</dd>
+  <dt>Pāni (Hindi) (Taṇṇi, Vellam)</dt><dd>water</dd>
+  <dt>Paṇivāyudhaṅgaḷ</dt><dd>tools of work</dd>
+  <dt>Pāpam</dt><dd>sin, evil deed</dd>
+  <dt>Paraduṣaṇam</dt><dd>calumny</dd>
+  <dt>Paramāmāya</dt><dd>supreme</dd>
+  <dt>Paramāṇu</dt><dd>atom</dd>
+  <dt>Pārambaryam</dt><dd>tradition</dd>
+  <dt>Parameśvari</dt><dd>the great Goddess, a name of Durga</dd>
+  <dt>Paridhi</dt><dd>limit, boundary</dd>
+</dl>
+
 <style>
 .glossary { display: grid; grid-template-columns: minmax(12rem, 0.42fr) minmax(0, 1fr); column-gap: 1.25rem; row-gap: 0.35rem; }
 .glossary dt { margin: 0; font-style: italic; font-weight: 600; }
