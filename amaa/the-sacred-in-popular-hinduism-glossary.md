@@ -63,7 +63,7 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Archikuka</dt><dd>to worship</dd>
   <dt>Arūpa dhyānam</dt><dd>meditation on the formless</dd>
   <dt>Arūpi</dt><dd>without form</dd>
-  <dt>Āśāgraham</dt><dd>desire, wish</dd>
+  <dt>Āśā/Āgraham</dt><dd>desire, wish</dd>
   <dt>Āsāri</dt><dd>carpenter</dd>
   <dt>Aṣṭamirohiṇi</dt><dd>the festival of Sri Krishna's birth</dd>
   <dt>Aṣṭāvasukaḷ</dt><dd>believed to be children of the River Ganges</dd>
