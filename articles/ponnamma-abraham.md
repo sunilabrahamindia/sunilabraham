@@ -8,6 +8,16 @@ page_id: TSAP-0131
 created: 2025-11-29
 ---
 
+
+<figure class="person-photo">
+  <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-ponnamma-abraham-2026.jpg"
+       alt="Ponnamma Abraham speaking at the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel, standing behind a lectern with a framed photograph of the couple.">
+  <figcaption>
+    <strong>Ponnamma Abraham</strong><br>
+    Speaking at the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel (2026).
+  </figcaption>
+</figure>
+
 **Ponnamma Abraham** (born 17 June 1944) is an Indian nurse and a teacher. She undertook nursing training at the Universitätskliniken in Bonn Venusberg. She worked in hospitals in Reading before returning to India in 1973 to join the United Theological College Nursery School, where she eventually retired as Principal. She married [Rev. A. M. A. Ayrookuzhiel](/amaa/) in 1971, and they have three sons.
 
 ## Early life and Education
