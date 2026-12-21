@@ -451,17 +451,17 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Nirguṇabhāvam</dt><dd>the state of being without qualities</dd>
   <dt>Nīti</dt><dd>justice</dd>
   <dt>Nitya śānti</dt><dd>eternal happiness</dd>
-</dl>
-
-### O
-
-<dl class="glossary">
   <dt>Niyamam</dt><dd>law</dd>
   <dt>Niyanthrikuka</dt><dd>control</dd>
   <dt>Niyōgam</dt><dd>command, purpose</dd>
   <dt>Nivēdyam</dt><dd>sweet rice offered to the deity</dd>
   <dt>Nomb</dt><dd>fasting and abstinence</dd>
   <dt>Nṛtam</dt><dd>dance</dd>
+</dl>
+
+### O
+
+<dl class="glossary">
   <dt>Oṇakoṭi</dt><dd>New clothes purchased at the time of the festival Onam</dd>
   <dt>Onni mātram</dt><dd>only one</dd>
   <dt>Ore oru</dt><dd>only one</dd>
@@ -469,7 +469,7 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Oru Daivam Oru jāti Oru-matam</dt><dd>one God, one community, one religion</dd>
   <dt>Oru śakti</dt><dd>one power</dd>
   <dt>Orupāṭ</dt><dd>many</dd>
-  <dt>Auṣadhaguṇam</dt><dd>Medicinal property</dd>
+  <dt>Oushadhaguṇam</dt><dd>Medicinal property</dd>
 </dl>
 
 ### P
