@@ -7,6 +7,7 @@ description: "Glossary from A. M. A. Ayrookuzhiel's The Sacred in Popular Hindui
 authors: ["A. M. A. Ayrookuzhiel"]
 source: "The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar (Bangalore: CISRS, 1983)"
 created: 2026-12-21
+homepage_featured: true
 ---
 
 This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar*](/amaa/the-sacred-in-popular-hinduism-chirakkal-north-malabar/) (1983), by [A. M. A. Ayrookuzhiel](/amaa/). The transcription begins with the letter A and will be continued as further glossary pages are provided.
