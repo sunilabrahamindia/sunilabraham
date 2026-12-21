@@ -13,7 +13,6 @@ created: 2025-11-29
   <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-ponnamma-abraham-2026.jpg"
        alt="Ponnamma Abraham speaking at the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel, standing behind a lectern with a framed photograph of the couple.">
   <figcaption>
-    <strong>Ponnamma Abraham</strong><br>
     Speaking at the 30th death anniversary commemoration of A. M. A. Ayrookuzhiel (2026).
   </figcaption>
 </figure>
