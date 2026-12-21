@@ -31,24 +31,20 @@ On Tuesday, 22 December 2026, the following photograph was featured on the home 
 
 On 29 November 2026, during the 30th death anniversary of A. M. A. Ayrookuzhiel, the book [*Essays on Dalits, Religion and Liberation II*](/amaa/edrl-ii/) was launched. This photograph captures the book launch moment.
 
-## 25 November 2025
+## 8 May 2026
 
-On Tuesday, 25 November 2025, the following video was featured on the home page. This was the first ever featured media on TSAP.
+On Friday, 8 May 2026, the following image was featured on the home page.
 
-### Aadhaar by Numbers
+### Annual Report 2009–10: Front Cover
 
-<div class="fmd-archive-video-wrapper">
-  <iframe
-    src="https://www.youtube.com/embed/Y9uOBAqjIMg"
-    title="Aadhaar by Numbers by Sunil Abraham"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-  </iframe>
+<div class="fmd-archive-image-wrapper">
+  <img
+    src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/cis/annual-report-2009-10-front-cover.jpg"
+    alt="Front cover of the Centre for Internet and Society Annual Report 2009–10, featuring a photograph by Michael Greenwood of an elderly man walking past a shop advertising high-speed internet, CD burning, and photo-making services."
+    loading="lazy">
 </div>
 
-This talk explores Aadhaar from a technical angle. It examines how biometrics work as identification and authentication tools, looks at the UIDAI's claims of openness, and discusses alternative identity system designs that could offer the benefits of digital identity without the risks of centralised biometric databases.
-
-Sunil [posted this video on 𝕏](https://x.com/sunil_abraham/status/788018356209197058) (*then known as Twitter*) on 17 October 2016 with the note: "Dear #FriendWithoutAadhaar — If you have an hour to waste. Please watch this:". It has remained pinned since then, as the debate around Aadhaar continues to be relevant and important.
+Front cover of the [Centre for Internet and Society Annual Report 2009–10](/cis/annual-report-2009-10/). Cover photograph by Michael Greenwood.
 
 ## 25 April 2026
 
@@ -67,22 +63,24 @@ This University of Oxford Master of Arts certificate was awarded to **Athanasius
 
 The certificate, formally attested on 4 December 1975 by the Assistant Registrar, is preserved as part of the family archive connected to Sunil Abraham.
 
-## 8 May 2026
+## 25 November 2025
 
-On Friday, 8 May 2026, the following image was featured on the home page.
+On Tuesday, 25 November 2025, the following video was featured on the home page. This was the first ever featured media on TSAP.
 
-### Annual Report 2009–10: Front Cover
+### Aadhaar by Numbers
 
-<div class="fmd-archive-image-wrapper">
-  <img
-    src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/cis/annual-report-2009-10-front-cover.jpg"
-    alt="Front cover of the Centre for Internet and Society Annual Report 2009–10, featuring a photograph by Michael Greenwood of an elderly man walking past a shop advertising high-speed internet, CD burning, and photo-making services."
-    loading="lazy">
+<div class="fmd-archive-video-wrapper">
+  <iframe
+    src="https://www.youtube.com/embed/Y9uOBAqjIMg"
+    title="Aadhaar by Numbers by Sunil Abraham"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
 </div>
 
-Front cover of the [Centre for Internet and Society Annual Report 2009–10](/cis/annual-report-2009-10/). Cover photograph by Michael Greenwood.
+This talk explores Aadhaar from a technical angle. It examines how biometrics work as identification and authentication tools, looks at the UIDAI's claims of openness, and discusses alternative identity system designs that could offer the benefits of digital identity without the risks of centralised biometric databases.
 
-
+Sunil [posted this video on 𝕏](https://x.com/sunil_abraham/status/788018356209197058) (*then known as Twitter*) on 17 October 2016 with the note: "Dear #FriendWithoutAadhaar — If you have an hour to waste. Please watch this:". It has remained pinned since then, as the debate around Aadhaar continues to be relevant and important.
 
 
 {% include navbox-tsap.html %}
