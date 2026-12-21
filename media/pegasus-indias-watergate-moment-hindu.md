@@ -2,7 +2,7 @@
 layout: default
 title: "Pegasus Is India's Watergate Moment"
 description: "Pranesh Prakash argues that intelligence gathering needs to be professionalised, parliamentary oversight introduced, and liberties and law protected."
-categories: [Media mentions]
+categories: [Media mentions, Pranesh Prakash]
 date: 2021-07-21
 authors: ["Pranesh Prakash"]
 source: "The Hindu"
