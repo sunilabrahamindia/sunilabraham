@@ -223,6 +223,12 @@ Beyond linking to individual publications, the portal also provides short summar
          alt="Illustration-style black-and-white portrait of a man wearing glasses.">
     <figcaption>Illustrated portrait</figcaption>
   </figure>
+
+  <figure class="gallery-item">
+    <img src="/amaa/images/swami-anand-thirth-and-a-ma-ayrookuzhiel-1986.png"
+         alt="Black-and-white photograph of Swami Anand Thirth seated on the left and A. M. A. Ayrookuzhiel seated on the right, taken on 2 January 1986.">
+    <figcaption>Swami Anand Thirth (left) and A. M. A. Ayrookuzhiel (right), 2 January 1986.</figcaption>
+  </figure>
 </div>
 
 <script>
