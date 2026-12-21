@@ -12,11 +12,7 @@ created: 2025-10-27
 Abraham is currently a Public Policy Director at Meta India, where his work focuses on technology policy, data, and emerging technologies. His wider work has addressed free and open-source software, Internet governance, digital rights, privacy, accessibility, open data, and the social and policy implications of digital technologies. He has contributed to books, research reports, policy discussions, and public commentary on technology and society, and has received fellowships including an Ashoka Fellowship and the Sarai FLOSS Fellowship.
 
 
-<figure class="sunil-event-photo">
-  <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-sunil-abraham-event-photo.png"
-       alt="Sunil Abraham speaking at the 30th death anniversary commemoration of his father, A. M. A. Ayrookuzhiel; a portrait of his father is displayed in the background.">
-  <figcaption>Sunil Abraham speaking at the 30th death anniversary commemoration of his father, A. M. A. Ayrookuzhiel (29 November 2026).</figcaption>
-</figure>
+
 
 ## Early life and education
 
@@ -134,6 +130,12 @@ In 1999, Sunil was selected as an [Ashoka Fellow](/sunil/ashoka-fellowship/) for
 %}
 
 Sunil has been actively involved in designing and leading collaborative events that connect technology practitioners, researchers, and activists. He co-organised Asia Source in 2005 and 2007, and the Asia Commons conference, which focused on knowledge sharing and the digital commons. He has spoken at the [Internet Governance Forum](https://www.intgovforum.org/), the Open World Forum, and various academic institutions in India and abroad. His public engagements often combine technical workshops with discussions on law, ethics, and social justice in the digital age.
+
+<figure class="sunil-event-photo">
+  <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-sunil-abraham-event-photo.png"
+       alt="Sunil Abraham speaking at the 30th death anniversary commemoration of his father, A. M. A. Ayrookuzhiel; a portrait of his father is displayed in the background.">
+  <figcaption>Sunil Abraham speaking at the 30th death anniversary commemoration of his father, A. M. A. Ayrookuzhiel (29 November 2026).</figcaption>
+</figure>
 
 <div class="content-image-wrapper">
   <iframe 
@@ -266,16 +268,17 @@ body.tsap-dark-mode .wikimedia-embed-frame {
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.5) !important;
 }
 
-/* 30th anniversary event photograph */
+
 .sunil-event-photo {
-  float: right;
-  width: min(42%, 360px);
-  margin: 0.25rem 0 1.25rem 1.5rem;
+  max-width: 620px;
+  margin: 1.5rem auto;
+  text-align: center;
 }
 .sunil-event-photo img {
   display: block;
   width: 100%;
   height: auto;
+  margin: 0 auto;
   border-radius: 4px;
 }
 .sunil-event-photo figcaption {
@@ -284,14 +287,6 @@ body.tsap-dark-mode .wikimedia-embed-frame {
   font-size: 0.85rem;
   line-height: 1.45;
   text-align: center;
-}
-@media (max-width: 650px) {
-  .sunil-event-photo {
-    float: none;
-    width: 100%;
-    max-width: 420px;
-    margin: 1.25rem auto;
-  }
 }
 body.tsap-dark-mode .sunil-event-photo figcaption {
   color: #cbd5e1;
