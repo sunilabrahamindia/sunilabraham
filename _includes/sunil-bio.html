@@ -7,6 +7,7 @@
         src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-sunil-abraham-event-photo.png"
         alt="Sunil Abraham speaking at the 30th death anniversary commemoration of his father, A. M. A. Ayrookuzhiel; a portrait of his father is displayed in the background."
         class="bio-image">
+      <p class="bio-image-caption">Sunil Abraham, November 2026.</p>
     </div>
 
     <div class="bio-content">
@@ -41,13 +42,22 @@
 .bio-image {
   display: block;
   width: 100%;
-  max-width: 330px;
-  max-height: 620px;
+  max-width: 250px;
+  max-height: 430px;
   height: auto;
   object-fit: contain;
   margin: 0 auto;
   border-radius: 4px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+
+.bio-image-caption {
+  margin: 0.45rem auto 0;
+  color: #444;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  text-align: center;
 }
 
 .bio-content p {
@@ -64,14 +74,15 @@
 
   .bio-image-wrapper {
     float: right;
-    width: 40%;
-    max-width: 350px;
+    width: 30%;
+    max-width: 250px;
     margin-left: 2rem;
     margin-bottom: 1rem;
   }
 
   .bio-image {
     width: 100%;
+    max-height: 430px;
     height: auto;
   }
 }
@@ -95,5 +106,9 @@ body.tsap-dark-mode .bio-card {
 
 body.tsap-dark-mode .bio-content p {
   color: #e5e7eb !important;
+}
+
+body.tsap-dark-mode .bio-image-caption {
+  color: #cbd5e1 !important;
 }
 </style>
