@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Glossary"
+title: "Glossary (The Sacred in Popular Hinduism)"
 permalink: /amaa/the-sacred-in-popular-hinduism-glossary/
 categories: [A. M. A. Ayrookuzhiel, "The Sacred in Popular Hinduism"]
 description: "Glossary from A. M. A. Ayrookuzhiel's The Sacred in Popular Hinduism: An Empirical Study in Chirakkal, North Malabar (1983)."
@@ -725,7 +725,7 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Vañcana</dt><dd>betrayal</dd>
   <dt>Vasūri</dt><dd>small pox</dd>
   <dt>Vazhakkam</dt><dd>custom</dd>
-  <dt>Vazhipāṭ</dt><dd>prayer</dd>
+  <dt>Vazhipād</dt><dd>prayer</dd>
   <dt>Velichapāḍ</dt><dd>oracle</dd>
   <dt>Vellam</dt><dd>water</dd>
   <dt>Vere tanne/Vevvere</dt><dd>separate cf. pala, bahu, aneka, pratyeka, svatantar (see text p. 23)</dd>
