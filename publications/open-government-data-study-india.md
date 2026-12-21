@@ -2,7 +2,7 @@
 layout: default
 title: "Report on Open Government Data in India"
 description: "A detailed study examining transparency, data-sharing, and open data policy frameworks within Indian public institutions, evaluating their alignment with global best practices."
-categories: [Publications]
+categories: [Publications, Pranesh Prakash]
 date: 2010-01-01
 authors: ["Glover Wright", "Pranesh Prakash", "Sunil Abraham", "Nishant Shah"]
 source: "Transparency & Accountability Initiative"
