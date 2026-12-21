@@ -195,7 +195,7 @@ Beyond linking to individual publications, the portal also provides short summar
   </figure>
 
   <figure class="gallery-item">
-    <img src="/amaa/images/amaa-30-colour-university-photo.png"
+    <img src="https://raw.githubusercontent.com/sunilabrahamindia/sunilabrahammedia/main/amaa/amaa-30-colour-university-photo.png"
          alt="Colourised university portrait of Rev. A. M. A. Ayrookuzhiel in academic gown and mortarboard, prepared by professional editors for the 30th death anniversary commemoration.">
     <figcaption>Colourised university portrait, prepared by professional editors for the 30th death anniversary commemoration (2026).</figcaption>
   </figure>
