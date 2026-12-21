@@ -92,4 +92,14 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Āyudhapūjā</dt><dd>a festival of goddess Durga</dd>
 </dl>
 
+<style>
+.glossary { display: grid; grid-template-columns: minmax(12rem, 0.42fr) minmax(0, 1fr); column-gap: 1.25rem; row-gap: 0.35rem; }
+.glossary dt { margin: 0; font-style: italic; font-weight: 600; }
+.glossary dd { margin: 0; }
+@media (max-width: 600px) {
+  .glossary { grid-template-columns: 1fr; row-gap: 0.1rem; }
+  .glossary dd { margin: 0 0 0.65rem 1rem; }
+}
+</style>
+
 {% include navbox-sacred-in-popular-hinduism.html %}
