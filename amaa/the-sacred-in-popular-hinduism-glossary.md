@@ -90,13 +90,13 @@ This page reproduces the glossary of [*The Sacred in Popular Hinduism: An Empiri
   <dt>Ayam ātmā Brahmam</dt><dd>this self is divine</dd>
   <dt>Āyattan</dt><dd>oracle</dd>
   <dt>Āyudhapūjā</dt><dd>a festival of goddess Durga</dd>
+  <dt>Āyus</dt><dd>life, duration of life</dd>
+  <dt>Ayyappan</dt><dd>Name of a god, a pilgrim going to Sabarimala the central shrine of this god</dd>
 </dl>
 
 ### B
 
 <dl class="glossary">
-  <dt>Āyus</dt><dd>life, duration of life</dd>
-  <dt>Ayyappan</dt><dd>Name of a god, a pilgrim going to Sabarimala the central shrine of this god</dd>
   <dt>Bādha</dt><dd>evil possession, evil spirit</dd>
   <dt>Bahu</dt><dd>many</dd>
   <dt>Bahumānam</dt><dd>high esteem, great respect or regard</dd>
