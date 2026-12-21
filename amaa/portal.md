@@ -194,13 +194,19 @@ Beyond linking to individual publications, the portal also provides short summar
     <figcaption>Graduation photograph</figcaption>
   </figure>
 
-    <figure class="gallery-item">
+  <figure class="gallery-item">
+    <img src="/amaa/images/amaa-30-colour-university-photo.png"
+         alt="Colourised university portrait of Rev. A. M. A. Ayrookuzhiel in academic gown and mortarboard, prepared by professional editors for the 30th death anniversary commemoration.">
+    <figcaption>Colourised university portrait, prepared by professional editors for the 30th death anniversary commemoration (2026).</figcaption>
+  </figure>
+
+  <figure class="gallery-item">
     <img src="/amaa/images/A.%20M.%20A.%20Ayrookuzhiel%2006.jpeg"
          alt="A man in a suit standing beside a woman in a wedding sari and veil, both smiling.">
     <figcaption>Wedding photograph</figcaption>
   </figure>
   
-    <figure class="gallery-item">
+  <figure class="gallery-item">
     <img src="/amaa/images/A.%20M.%20A.%20Ayrookuzhiel%2002.jpeg"
          alt="Indoor scene with a man leaning forward, a woman behind him, and another man with a long beard looking at the camera.">
     <figcaption>Early ministry gathering</figcaption>
