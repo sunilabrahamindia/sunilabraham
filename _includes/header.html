@@ -12,8 +12,7 @@
   }
 
   /* =========================================================
-     Temporary 30th death anniversary commemorative ornament
-     Visible only on 29 November 2026 (India time).
+     Permanent commemorative ornament
      ========================================================= */
 
   .site-header .commemoration-mark {
@@ -178,15 +177,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const header = document.querySelector('.site-header');
   if (!header) return;
 
-  const indiaDate = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Kolkata',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit'
-  }).format(new Date());
-
-  if (indiaDate >= '2026-11-28' && indiaDate <= '2026-12-01') {
-    header.classList.add('is-commemorative');
-  }
+  header.classList.add('is-commemorative');
 })();
 </script>
