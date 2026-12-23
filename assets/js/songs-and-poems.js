@@ -127,7 +127,7 @@
     function render() {
       const query = searchInput.value.trim().toLocaleLowerCase();
       const active = Boolean(query || authorFilter.value || languageFilter.value ||
-        formFilter.value || bookFilter.value || essayFilter.value);
+        formFilter.value || bookFilter.value || essayFilter.value || groupSelect.value);
       const matching = records.filter(function (record) {
         return entries.has(record.id) && matches(record, query);
       });
