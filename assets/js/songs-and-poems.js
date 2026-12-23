@@ -57,6 +57,8 @@
         record.original_language || "",
         record.form || "",
         record.source_book || "",
+        record.attribution_status || "",
+        record.language_status || "",
         (record.source_essays || []).map(function (essay) { return essay.title; }).join(" "),
         (record.translators || []).join(" "),
         wrapper.textContent
