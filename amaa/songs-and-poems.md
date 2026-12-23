@@ -33,7 +33,7 @@ Among the water monster I am the crocodile
 Among the rivers I am the Ganges
 </div>
 
-**Where it appears:** "A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations", under "Objects of Worship". Ayrookuzhiel reproduces this extract in the main text and identifies its source in footnote 3.
+**Where it appears:** ["A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations"](/amaa/proposal-study-religious-heritage-dalits/), under "Objects of Worship". Ayrookuzhiel reproduces this extract in the main text and identifies its source in footnote 3.
 
 **Translation cited by the author:** R. C. Zaehner, *The Bhagavad-Gita* (Oxford: The Clarendon Press, 1969), Chapter 10, verses 20–31, pp. 297–299.
 
@@ -89,7 +89,7 @@ The following Sanskrit text is supplied as additional reference material. It is 
 Mankind is one and God is one.
 </div>
 
-**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the discussion of the South Indian Siddhar tradition.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.
 
 **Source cited by the author:** K. Kailaspathy, "The Writings of the Tamil Siddhas", in *Saints, Studies in the Devotional Tradition of India*, edited by Karine Schomer and W. H. McLeod, pp. 385–411 (footnote 17). Ayrookuzhiel attributes the line to Tirumular.
 
@@ -101,7 +101,7 @@ Mankind is one and God is one.
 Who is an untouchable woman and who is a Brahmin woman? Is there any mark put on their flesh, skin or bone? Is the sexual desire of the untouchable woman different from that of the Brahmin woman? The difference between an untouchable woman and Brahmin woman is only in your mind.
 </div>
 
-**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the discussion of the South Indian Siddhar tradition.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.
 
 **Source cited by the author:** Ta Koventan, *Cittar Patalkal* (Siddar Songs), Pumpuhar Prasaram, Madras, 1976, verse 10, p. 4, as quoted by Eugene F. Irschick, *Tamil Revivalism in the 1930s*, Cre-A, Madras, p. 14 (footnote 18). Ayrookuzhiel attributes the verse to Sivavakkiyar.
 
@@ -118,7 +118,7 @@ Who is an untouchable woman and who is a Brahmin woman? Is there any mark put on
 *This is wisdom supreme: do not repay with evil, for the evil done to you.*
 </div>
 
-**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the discussion of the Tirukkural and the Tamil literary tradition.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the Tirukkural and the Tamil literary tradition.
 
 **Source cited by the author:** *The Tirukkural*, in Tamil, with English translations by G. U. Pope, W. H. Drew, J. Lazarus and F. W. Ellis, South India Saiva Siddhanta Works Publishing Society, Tinnevelly, 1962 (footnote 19). The essay does not identify which translator supplied each of the selected passages.
 
@@ -185,7 +185,7 @@ As we cross the river and reach the other side
 We may see a Valluvan in bliss."
 </div>
 
-**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", under the numbered discussion of traditional untouchable communities, point 1.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), under the numbered discussion of traditional untouchable communities, point 1.
 
 **Source cited by the author:** A. M. Abraham Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22). The essay identifies this as part of the dance song of Pottan.
 
@@ -199,7 +199,7 @@ We have joined together both ruling caste and servant.
 We desire to be saved by the Guru. This is the time."
 </div>
 
-**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the account of the Sakti worship ritual among the Madigas.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the account of the Sakti worship ritual among the Madigas.
 
 **Source cited by the author:** Emma Rauschenbusch-Clough, *While Sewing Sandals or Tales of a Telugu Pariah Tribe*, Hodder and Stoughton, London, 1899, pp. 104–195 (footnote 23). The essay identifies these words as a song sung by the participants during the ritual.
 
@@ -222,7 +222,7 @@ Should I be born
 Should I be born into this land.
 </div>
 
-**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, in the discussion of anger in Dalit literature.
+**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the Introduction, in the discussion of anger in Dalit literature.
 
 **Source cited by the author:** L. S. Rokade, "To be or Not to be Born", translated by Shanta Gokhale, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, pp. 1–2 (footnote 1).
 
@@ -248,7 +248,7 @@ must now rectify it: either leave the country,
 or make war.
 </div>
 
-**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, following the poem by L. S. Rokade.
+**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the Introduction, following the poem by L. S. Rokade.
 
 **Source cited by the author:** Baburao Bagul, "You who have made the mistake", translated by Vilas Sarang, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 70 (footnote 2).
 
@@ -271,7 +271,7 @@ I'll uproot the scripture like railway tracks.
 Burn like a city bus your lawless laws...
 </div>
 
-**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, in the discussion of the scriptural roots of caste consciousness.
+**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the Introduction, in the discussion of the scriptural roots of caste consciousness.
 
 **Source cited by the author:** Sharankumar Limbale, "White Paper", translated by Priya Adarkar, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 64 (footnote 4).
 
@@ -295,7 +295,7 @@ and turn, here and now,
 a rebel.
 </div>
 
-**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, after the discussion of Dalit revolt against traditional values.
+**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the Introduction, after the discussion of Dalit revolt against traditional values.
 
 **Source cited by the author:** Jyoti Lanjewar, "Caves", translated by Shanta Gokhale, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 22 (footnote 6).
 
@@ -312,7 +312,7 @@ Regained our lost faith
 All are equal here.
 </div>
 
-**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the section "Indigenous Religious Resources for anti-Caste Consciousness", in the discussion of contemporary Dalit poets.
+**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the section "Indigenous Religious Resources for anti-Caste Consciousness", in the discussion of contemporary Dalit poets.
 
 **Source cited by the author:** The essay's footnote 9 attributes the quotation to "Harish Bonso de", quoted by Gangadhar Pantawane in "Evolving an Identity: The Development of a Dalit Culture", in *Untouchable: Voice of the Dalit Liberation Movement*, edited by Barbara Joshi, Select Book Service Syndicate, New Delhi, 1986, p. 85.
 
