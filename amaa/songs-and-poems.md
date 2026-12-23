@@ -14,11 +14,11 @@ created: 2026-12-24
 
 ## Methodology
 
-This collection has been compiled by examining essays in [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/). So far, eleven essays from this volume have been examined and their quoted songs, poems, verses and folk compositions identified and organised. The text on Swami Anand Thirth, *Untouchability: Gandhian Solution on Trial*, has not yet been examined for this collection.
+This collection is being developed book by book. For each book, we study the texts, identify the songs, poems, verses and folk compositions quoted in them, and compile and group the material by composition. Where a composition appears in more than one text, its different appearances and versions are brought together.
 
-Only compositions actually quoted or reproduced in the essays are included. Where a composition appears in more than one essay, the quotations are grouped under a single entry, with textual variations and separate appearances identified where necessary. The quoted text and its lineation are preserved as closely as possible, along with the source references provided by the author. Supplementary versions or additional material are distinguished from Ayrookuzhiel's own quotations.
+We began with [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/). So far, we have examined eleven essays from this book and compiled and grouped the songs and poems found in them. We have not yet examined [*Swami Anand Thirth: Untouchability, Gandhian Solution on Trial*](/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/).
 
-This is an evolving methodology. The selection criteria, arrangement and editorial practices will be reviewed and expanded as more of Ayrookuzhiel's writings are examined and the collection develops.
+This is an evolving methodology. We will continue developing and refining it as we work through the remaining texts in this book and then proceed to other books.
 
 ## Songs and Poems
 
