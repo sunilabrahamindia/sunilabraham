@@ -81,5 +81,127 @@ The following Sanskrit text is supplied as additional reference material. It is 
 
 **Sanskrit text reference:** [Heritage IIT Kanpur - Śrīmad Bhagavad Gītā, Chapter 10](https://heritage.iitk.ac.in/SBG/10.20).
 
+### Tirumular: "Mankind is one and God is one" {#tirumular-mankind-one}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Mankind is one and God is one.
+</div>
+
+**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the discussion of the South Indian Siddhar tradition.
+
+**Source cited by the author:** K. Kailaspathy, "The Writings of the Tamil Siddhas", in *Saints, Studies in the Devotional Tradition of India*, edited by Karine Schomer and W. H. McLeod, pp. 385–411 (footnote 17). Ayrookuzhiel attributes the line to Tirumular.
+
+### Sivavakkiyar: Verse 10 {#sivavakkiyar-verse-10}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Who is an untouchable woman and who is a Brahmin woman? Is there any mark put on their flesh, skin or bone? Is the sexual desire of the untouchable woman different from that of the Brahmin woman? The difference between an untouchable woman and Brahmin woman is only in your mind.
+</div>
+
+**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the discussion of the South Indian Siddhar tradition.
+
+**Source cited by the author:** Ta Koventan, *Cittar Patalkal* (Siddar Songs), Pumpuhar Prasaram, Madras, 1976, verse 10, p. 4, as quoted by Eugene F. Irschick, *Tamil Revivalism in the 1930s*, Cre-A, Madras, p. 14 (footnote 18). Ayrookuzhiel attributes the verse to Sivavakkiyar.
+
+### Tirukkural: Selected Verses {#tirukkural-selected-verses}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+*People without love think only of themselves;*  
+*People who have love free themselves of themselves for the sake of others.*  
+*Heaven and earth are not enough reward for a friendly service that is given without any thought of gain.*  
+*The joy of the revengeful lasts but a single day, but the peace lover's joy lasts forever.*  
+*Those who fast and mortify themselves are great, but greater are they who forgive wrong doing.*  
+*This is wisdom supreme: do not repay with evil, for the evil done to you.*
+</div>
+
+**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the discussion of the Tirukkural and the Tamil literary tradition.
+
+**Source cited by the author:** *The Tirukkural*, in Tamil, with English translations by G. U. Pope, W. H. Drew, J. Lazarus and F. W. Ellis, South India Saiva Siddhanta Works Publishing Society, Tinnevelly, 1962 (footnote 19). The essay does not identify which translator supplied each of the selected passages.
+
+### Pottan Teyyam Dance Song {#pottan-teyyam-dance-song}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+"Give way, give way, Chinna Pulaya."  
+But out came the retort.  
+"I have my child on my arm  
+And pot of toddy on my head  
+On one side of the road  
+You see the thorn.  
+On the other side, you see the thicket  
+How can then we give way?  
+When Chovar rides an elephant  
+We ride a buffalo,  
+If so, why quarrel over caste?  
+When your body or ours is hurt  
+It is human blood that gushes out.  
+The blood is the same  
+Why then quarrel over caste?
+
+When Chovar wears a garland of lotus  
+We wear a garland of Poothali  
+When Chovar dances holding the bronze idol  
+We dance holding vessels of prawns  
+And the rice they eat, and the rice we eat  
+Isn't it of the same stuff?  
+Why then, do Chovars quarrel over caste distinctions?  
+Suppose Chovar and we break a coconut shan't we find inside the same kernel?  
+The knives of the Chovar are sharp  
+And so also are our knives.  
+When you are wounded blood comes out  
+When we are wounded blood comes out  
+When we are wounded too blood comes out  
+Why then do they quarrel over caste distinctions?
+
+We planted a plantain tree  
+In the heap of refuse.  
+With the fruit thereof  
+You make offerings to God  
+Yes, we planted a Tulasi  
+In the heap of refuse.  
+With the leaves and flowers thereof  
+You make offerings to God.  
+If so what distinctions are there  
+Between us?
+
+The time when they planted  
+Thirty-three trees,  
+Three trees didn't flourish  
+But I remember  
+The flower of the trees,  
+If so what difference is there between them and us?  
+When a boat comes from the other bank to this bank,  
+Another boat goes from here to the other bank.  
+Aren't we too going in the same boat?  
+The boat will move  
+Whether it be you who row, or whether it be we.  
+If so what difference is there?  
+As we cross the river and reach the other side  
+We may see a Valluvan in bliss."
+</div>
+
+**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", under the numbered discussion of traditional untouchable communities, point 1.
+
+**Source cited by the author:** A. M. Abraham Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22). The essay identifies this as part of the dance song of Pottan.
+
+### Madiga Ritual Song {#madiga-ritual-song}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+"We have now severed both caste and family connections.  
+We have joined together both ruling caste and servant.  
+We desire to be saved by the Guru. This is the time."
+</div>
+
+**Where it appears:** "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective", in the account of the Sakti worship ritual among the Madigas.
+
+**Source cited by the author:** Emma Rauschenbusch-Clough, *While Sewing Sandals or Tales of a Telugu Pariah Tribe*, Hodder and Stoughton, London, 1899, pp. 104–195 (footnote 23). The essay identifies these words as a song sung by the participants during the ritual.
+
 <!-- ALL ENTRIES AND TEXT ABOVE THIS LINE -->
 {% include navbox-amaa.html %}
