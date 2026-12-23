@@ -13,7 +13,7 @@ created: 2026-12-24
 
 ## Songs and Poems
 
-### Bhagavad Gita 10.20-31 {#gita-10-20}
+### Bhagavad Gita 10.20–31 {#gita-10-20}
 
 **As quoted by A. M. A. Ayrookuzhiel**
 
@@ -35,9 +35,9 @@ Among the rivers I am the Ganges
 
 **Where it appears:** "A Proposal for the Study of the Religious Heritage of the Dalits: Some Methodological Considerations", under "Objects of Worship". Ayrookuzhiel reproduces this extract in the main text and identifies its source in footnote 3.
 
-**Translation cited by the author:** R. C. Zaehner, *The Bhagavad-Gita* (Oxford: The Clarendon Press, 1969), Chapter 10, verses 20-31, pp. 297-299.
+**Translation cited by the author:** R. C. Zaehner, *The Bhagavad-Gita* (Oxford: The Clarendon Press, 1969), Chapter 10, verses 20–31, pp. 297–299.
 
-**Original Sanskrit (Chapter 10, verses 20-31)**
+**Original Sanskrit (Chapter 10, verses 20–31)**
 
 The following Sanskrit text is supplied as additional reference material. It is not reproduced in Ayrookuzhiel's essay. The English extract above is the wording quoted by the author.
 
