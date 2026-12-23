@@ -576,6 +576,153 @@ We desire to be saved by the Guru. This is the time."
 
 **Source cited by the author:** Emma Rauschenbusch-Clough, *While Sewing Sandals or Tales of a Telugu Pariah Tribe*, Hodder and Stoughton, London, 1899, pp. 104–195 (footnote 23). The essay identifies these words as a song sung by the participants during the ritual.
 
+
+### V. L. Kalekar: "I reject your culture" {#vl-kalekar-reject-culture}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+I reject your culture  
+I reject your Parmeshwar-centred traditions  
+I reject your religion-based literature.
+</div>
+
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+
+**Source cited by the author:** V. L. Kalekar, quoted in Barbara Joshi, *Untouchable: Voice of the Dalit Liberation Movement* (New Delhi: Select Book Service Syndicate). The essay gives no page number (footnote 13).
+
+### Siddalingaiah: "Thousands of Rivers" {#siddalingaiah-thousands-of-rivers}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+They rushed and flowed like water  
+when my people began to speak  
+......  
+(description of Dalit Revolution and change)  
+......  
+Vedas, Puranas, Shastras and godown of guns  
+floated like leaves and garbage  
+and were carried to the sea  
+for the sea-like struggle. (Thousands of Rivers).
+</div>
+
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+
+**Source cited by the author:** Siddalingaiah, *Thousands of Rivers*, translated from Kannada by Sumatindra Nadig, published in *Deccan Herald Weekly Magazine*, Sunday Herald, 6 January 1980 (footnote 14).
+
+### Siddalingaiah: "Dalitaru Baruvaru" {#siddalingaiah-dalitaru-baruvaru}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Dalitaru baruvaru dari bidi  
+Dalitara kaige rajya kodi  
+The Dalits are coming, give way, give power to their hands  
+......  
+(how)  
+Brushing aside gods and gurus to dunghill  
+Pushing ministers and legislatures to gutter,  
+Dalits went in procession on the way  
+They themselves found.  
+
+................  
+................  
+
+holding torch in the hands  
+sparks a revolution in the eyes  
+exploded the burning charcoal  
+they became thorns  
+to the bush of caste and religions  
+they became sky to the seven oceans  
+that swallowed them  
+Dalits killed the Hindu religion  
+did not leave landlords  
+No lenience to any one.....
+</div>
+
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+
+**Source cited by the author:** Siddalingaiah, "Dalitaru Baruvaru", in *Dali Songs*, p. 14 (Hosadikku Prakashana, S. A. Vani Institute of Commerce, Journalists Colony, Bangalore 560 002), translated from Kannada by A. Lakshman Rao Kadam (footnotes 15–16).
+
+### Buddha: Vasalasutta, Verse 21 {#buddha-vasalasutta-21}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Not by birth does one become an outcaste  
+Not by birth does one become a Brahmana,  
+By deeds one becomes an outcaste  
+By deeds one becomes a Brahmana.
+</div>
+
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+
+**Source cited by the author:** *Vasalasutta*, verse 21 (footnote 17).
+
+### Pambatti Cittar: Song on the Vedas, Knowledge and Caste Divisions {#pambatti-cittar-song}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+The four Vedas, Six kinds of Shastras,  
+The many Tantras and Puranas,  
+The Agamas which speak of the arts,  
+And various kinds of other books  
+Are of no use, just in vain.  
+So dance Snake, dance!  
+
+In a statue of stone changed with a chisel  
+D'ya think there's understanding?  
+D'ya think the idiots of the world  
+Have any understanding?  
+Will a flaw in a pan go away  
+If you rule it with tamarind?  
+Ignorance won't go away from the idiots  
+So dance Snake, dance!  
+
+We'll set fire to divisions of caste,  
+We'll debate philosophical questions in the market place,  
+We'll have dealing with despised households,  
+We'll go around in different paths.
+</div>
+
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism"; and ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(c), "They rejected the authority of the Vedas and other Brahmanical books".
+
+**Source cited by the author:** Pambatti Cittar, quoted by K. Kailaspathy in "The Writings of the Tamil Siddhas", in Karine Schomer and W. H. McLeod (eds.), *The Santa – Studies in Devotional Tradition of India* (Delhi: Motilal Banarsidass, 1987), p. 390 (footnote 12).
+
+
+#### Extract quoted in "Dalits' Challenges to Religious Systems — A People Ignored by Church History"
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+The Four Vedas, six kinds of Shastras,  
+The many Tantras and Puranas,  
+The Agamas which speak of the arts,  
+And various kinds of other books  
+Are of no use; just in vain  
+So dance snake, dance!  
+
+In a statue of stone whacked with a chisel  
+D'ye think there's understanding?  
+D'ye think the idiots of the world  
+Have any understanding?  
+Will a flaw in a pan go away  
+If you rub it with tamarind?  
+Ignorance won't go away from the idiots  
+So dance snake, dance!  
+
+We'll set fire to divisions of caste,  
+We'll debate philosophical questions in the market place;  
+We'll have dealings with despised households,  
+We'll go around in different paths.
+</div>
+
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+
+**Source cited by the author:** Pambatti Cittar, first two stanzas cited from David Buck, *Dance, Oh, Snake Dance*, pp. 107–109 (footnote 19); final stanza cited from *Cittar Gnanakkovai*, Pambatti Cittar, verse 123 (footnote 20).
+
 ### Sharankumar Limbale: "White Paper" {#sharankumar-limbale-white-paper}
 
 **As quoted by A. M. A. Ayrookuzhiel**
@@ -725,36 +872,6 @@ Who doth dwell in all we see?
 
 **Source cited by the author:** "Telugu Folk Song on 'Caste'", in Charles E. Gover, *The Folk-Songs of Southern India*, p. 275 (footnote 11).
 
-### Pambatti Cittar: Song on the Vedas, Knowledge and Caste Divisions {#pambatti-cittar-song}
-
-**As quoted by A. M. A. Ayrookuzhiel**
-
-<div class="poem" markdown="1">
-The four Vedas, Six kinds of Shastras,  
-The many Tantras and Puranas,  
-The Agamas which speak of the arts,  
-And various kinds of other books  
-Are of no use, just in vain.  
-So dance Snake, dance!  
-
-In a statue of stone changed with a chisel  
-D'ya think there's understanding?  
-D'ya think the idiots of the world  
-Have any understanding?  
-Will a flaw in a pan go away  
-If you rule it with tamarind?  
-Ignorance won't go away from the idiots  
-So dance Snake, dance!  
-
-We'll set fire to divisions of caste,  
-We'll debate philosophical questions in the market place,  
-We'll have dealing with despised households,  
-We'll go around in different paths.
-</div>
-
-**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(c), "They rejected the authority of the Vedas and other Brahmanical books".
-
-**Source cited by the author:** Pambatti Cittar, quoted by K. Kailaspathy in "The Writings of the Tamil Siddhas", in Karine Schomer and W. H. McLeod (eds.), *The Santa – Studies in Devotional Tradition of India* (Delhi: Motilal Banarsidass, 1987), p. 390 (footnote 12).
 
 ### Charles E. Gover: "Not in the smoke of sacrifice" {#gover-not-in-smoke-sacrifice}
 
