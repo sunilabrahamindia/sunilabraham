@@ -5,6 +5,7 @@ permalink: /amaa/songs-and-poems/
 description: "A collection of songs, poems, folk compositions and verses quoted in the writings of A. M. Abraham Ayrookuzhiel, with details of their authorship, sources and textual variations."
 categories: [A. M. A. Ayrookuzhiel]
 created: 2026-12-24
+homepage_featured: true
 ---
 
 <style>
