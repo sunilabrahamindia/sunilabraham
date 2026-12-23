@@ -644,7 +644,7 @@ I'll uproot the scripture like railway tracks.
 Burn like a city bus your lawless laws...
 </div>
 
-**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the Introduction, in the discussion of the scriptural roots of caste consciousness.
+**Where it appears:** ["The Religious Factor in Dalit Liberation: Some Reflections"](/amaa/religious-factor-dalit-liberation/), in the Introduction, in the discussion of the scriptural roots of caste consciousness; and ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit Liberation Movement", where the opening lines are quoted again.
 
 **Source cited by the author:** Sharankumar Limbale, "White Paper", translated by Priya Adarkar, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 64 (footnote 4).
 
@@ -690,6 +690,240 @@ All are equal here.
 **Source cited by the author:** The essay's footnote 9 attributes the quotation to "Harish Bonso de", quoted by Gangadhar Pantawane in "Evolving an Identity: The Development of a Dalit Culture", in *Untouchable: Voice of the Dalit Liberation Movement*, edited by Barbara Joshi, Select Book Service Syndicate, New Delhi, 1986, p. 85.
 
 **Attribution note:** Ayrookuzhiel's footnote prints the name as "Harish Bonso de". Other references to this four-line poem identify the poet as Harish Bansode. See, for example, [Prakash Louis, "Regaining our lost faith"](https://www.india-seminar.com/2001/508/508%20prakash%20louis.htm) and the [IDSN report](https://idsn.org/wp-content/uploads/user_folder/pdf/New_files/Other_documents/LENNOX_C_FINAL_Nov_2009.pdf). The heading uses the more widely attested spelling, while the original footnote spelling is recorded here.
+
+
+### Kapila: "The Brotherhood of Man" {#kapila-brotherhood-of-man}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Do rain and wind avoid  
+some men among the rest  
+Because their caste is low?  
+When such men tread the earth  
+Hast it quaked with rage?  
+Or does the brilliant sun  
+Refuse them its rays?  
+
+Oh Brahmans, has our God  
+E'er bid the teeming fields  
+Bring forth the fruit and flowers  
+For men of caste alone?  
+Or made the forest green  
+To gratify the eyes  
+of none but Pariahs?  
+
+Oh Brahmans, list to me!  
+In all this blessed land  
+There is but one great caste,  
+One tribe and brotherhood  
+One God doth dwell above,  
+And he hath made us one  
+In birth and frame and tongue.
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(a), "The essential unity of humankind and the oneness of God".
+
+**Source cited by the author:** "The Brotherhood of Man", attributed to Kapila, in Charles E. Gover, *The Folk-Songs of Southern India*, translated and commented upon by Charles E. Gover (Madras: Higginbothams and Co., 1971), pp. 168–169 (footnote 7).
+
+### Patira Kiriyar: "When shall our race be one great brotherhood" {#patira-kiriyar-brotherhood}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+When shall our race be one great brotherhood  
+Unbroken by the tyranny of caste,  
+which Kapila in early days withstood  
+And taught that men were one in times now passed?
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(a).
+
+**Source cited by the author:** Charles E. Gover, *The Folk-Songs of Southern India*, p. 159 (footnote 8). The essay attributes the lines to Patira Kiriyar.
+
+### Vemana: "Why does thou again and again abuse a paraiar?" {#vemana-abuse-paraiar}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Why does thou again and again abuse a paraiar?  
+Are not his blood and flesh and thine one?  
+Of what caste is he who is inmingled with him?  
+The deity animates his entire works.......  
+They do not see that all castes are in fact one.
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(a).
+
+**Source cited by the author:** C. P. Brown, *Verses of Vemana*, Asian Educational Services, 1986 (1829), pp. 210–215 (footnote 10).
+
+### Telugu Folk Song on "Caste" {#telugu-folk-song-caste}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+If we look through all the earth  
+Men, we see, have equal birth.  
+Made in one great brotherhood,  
+Equal in the sight of God.  
+Food or caste or place of birth  
+Cannot alter human worth  
+Why let caste be so supreme?  
+'Tis but folly's passing stream.  
+
+While the iron age doth last,  
+Men are good in every caste  
+Blustering fools all men despise;  
+None are good in such men's eyes.  
+Viler than the meanest race  
+Is the man before whose face  
+Others only Sudras are.  
+Hell for him shall ne'er unbar.  
+
+Empty is the caste-dispute:  
+All the castes have but one root  
+Who on earth can ever decide  
+Whom to praise and whom to deride?  
+Why should we the pariah scorn,  
+When his flesh and blood were born  
+Like to ours? What caste is He  
+Who doth dwell in all we see?
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(b), "They condemned caste in unequivocal terms".
+
+**Source cited by the author:** "Telugu Folk Song on 'Caste'", in Charles E. Gover, *The Folk-Songs of Southern India*, p. 275 (footnote 11).
+
+### Pambatti Cittar: Song on the Vedas, Knowledge and Caste Divisions {#pambatti-cittar-song}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+The four Vedas, Six kinds of Shastras,  
+The many Tantras and Puranas,  
+The Agamas which speak of the arts,  
+And various kinds of other books  
+Are of no use, just in vain.  
+So dance Snake, dance!  
+
+In a statue of stone changed with a chisel  
+D'ya think there's understanding?  
+D'ya think the idiots of the world  
+Have any understanding?  
+Will a flaw in a pan go away  
+If you rule it with tamarind?  
+Ignorance won't go away from the idiots  
+So dance Snake, dance!  
+
+We'll set fire to divisions of caste,  
+We'll debate philosophical questions in the market place,  
+We'll have dealing with despised households,  
+We'll go around in different paths.
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(c), "They rejected the authority of the Vedas and other Brahmanical books".
+
+**Source cited by the author:** Pambatti Cittar, quoted by K. Kailaspathy in "The Writings of the Tamil Siddhas", in Karine Schomer and W. H. McLeod (eds.), *The Santa – Studies in Devotional Tradition of India* (Delhi: Motilal Banarsidass, 1987), p. 390 (footnote 12).
+
+### Charles E. Gover: "Not in the smoke of sacrifice" {#gover-not-in-smoke-sacrifice}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Not in the smoke of sacrifice,  
+Nor in the chant of Vedic hymns  
+Does God look for the lowly mind  
+That fitly enters into bliss  
+The fiery God is found by those  
+Who lust no more - who feel no pride -  
+Whose sense close against sin and self-  
+Who humbly walk before their God.
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(d), "Against Ritualism".
+
+**Source cited by the author:** Charles E. Gover, *The Folk-Songs of Southern India*, p. 31 (footnote 16).
+
+### Sivavakkiyar: Verses on Rituals and Temples {#sivavakkiyar-rituals-temples}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+The chanting of the four Vedas  
+The meticulous study of the sacred scripts,  
+The smearing of the holy ashes,  
+And the muttering of prayers,  
+Will not lead you to the Lord!  
+Let your heart melt within you.  
+And if you can be true to yourself  
+Then you will join the limitless light  
+and lead an endless life.  
+You dumb fools performing the rituals  
+with care and in leisureliness  
+Do gods ever become stone?  
+What can I do but laugh?  
+
+Of what use are temples,  
+And of what use are sacred tanks?  
+Slavishly you gather to worship  
+In temples and tanks.
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(d), "Against Ritualism".
+
+**Source cited by the author:** Sivavakkiyar, as cited by K. Kailaspathy, "The Writings of the Tamil Siddhas", pp. 390–391 (footnote 17). The essay prints the name as "Civavakkiyar" in the note.
+
+### "Thou art unclean! O touch me not!" {#thou-art-unclean}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+"Thou art unclean! O touch me not!"  
+They cry. But who can draw the line?  
+What man was born without a spot?  
+In each man's flesh sin has a shrine.
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(f), "They denounced the idea of purity and pollution".
+
+**Source cited by the author:** Charles E. Gover, *The Folk-Songs of Southern India*, p. 272 (footnote 18).
+
+### Chokhamela: Verses on Purity and Impurity {#chokhamela-purity-impurity}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+All the five elements are equally impure  
+The same impurity pervades the whole world!  
+If that be so, what is it which may be called pure or impure?  
+The body itself is the very source of filth!  
+At the beginning and at the end, it is full of filth:  
+Who is it then who could get pure? I do not know!  
+Says Chokha, I myself wonder;  
+How could anyone ever get rid of impurity?  
+
+Who is pure, who is impure?  
+My Vittal is beyond both!  
+Who was ever polluted and by whom?  
+He alone is totally pure, by His very nature!  
+The impurity of all the five elements is present in all bodies:  
+Who can ever be pure in this world?  
+Says Chokha, my Vittal alone is pure.  
+He the formless - yet standing on the brick!  
+
+In impurity they were born, in impurity they died:  
+Steeped in impurity, all of them passed away!  
+While mourning others, they'll soon fall dead in their turn  
+Yet, in their foolishness, they do not invoke the Name!  
+How can they take pleasure in this body of theirs?  
+In the end, it will remain bare.  
+Says Chokha, do not put trust in your body  
+At the end Yamas's noose will fall on your neck!
+</div>
+
+**Where it appears:** ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(f).
+
+**Source cited by the author:** "Chokhamela, an Untouchable Saint of Maharashtra", by Charlotte Vaudeville, in Gunther D. Sontheimer (ed.), *Bhakti in South Asian Regional Literatures* (Heidelberg: South Asia Institute, University of Heidelberg, 1981), p. 67 (footnote 20).
 
 <!-- ALL ENTRIES AND TEXT ABOVE THIS LINE -->
 {% include navbox-amaa.html %}
