@@ -203,5 +203,120 @@ We desire to be saved by the Guru. This is the time."
 
 **Source cited by the author:** Emma Rauschenbusch-Clough, *While Sewing Sandals or Tales of a Telugu Pariah Tribe*, Hodder and Stoughton, London, 1899, pp. 104–195 (footnote 23). The essay identifies these words as a song sung by the participants during the ritual.
 
+### L. S. Rokade: "To be or Not to be Born" {#ls-rokade-to-be-born}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+I spit on this great civilisation  
+Is this land yours, mother  
+because you were born here?  
+Is it mine  
+because I was born to you?  
+Must I call this great land mine  
+love it  
+Sing its glory?  
+Sorry, mother, but the truth to tell  
+I must confess I wondered  
+Should I be born  
+Should I be born into this land.
+</div>
+
+**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, in the discussion of anger in Dalit literature.
+
+**Source cited by the author:** L. S. Rokade, "To be or Not to be Born", translated by Shanta Gokhale, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, pp. 1–2 (footnote 1).
+
+**Online reference checked:** Shanta Gokhale discusses the poem and reproduces its opening and closing lines in ["Fire in the Belly"](https://shantagokhale.com/articles/features/10). The extract above follows Ayrookuzhiel's quotation, not the longer version available elsewhere.
+
+### Baburao Bagul: "You who have made the mistake" {#baburao-bagul-made-mistake}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+What is an untouchable like? What does he look like?  
+Does he look like the very image of leprosy?  
+Or like the prophet's enemy  
+Does he look like a heretic, a sinner, a profligate,  
+or an atheist?  
+Tell me,  
+What will your answer be?  
+Will you reply without hesitation:  
+'Untouchable' - that's me?  
+That's why I say -  
+You who have made the mistake of being born in this country  
+must now rectify it: either leave the country,  
+or make war.
+</div>
+
+**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, following the poem by L. S. Rokade.
+
+**Source cited by the author:** Baburao Bagul, "You who have made the mistake", translated by Vilas Sarang, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 70 (footnote 2).
+
+**Online reference checked:** The poem and its translator are also identified in [Marathi Dalit Poetry in English Translation](https://marathidalitpoetry.blogspot.com/2014/07/you-who-have-made-mistakebaburao-bagul.html). The entry here preserves only the extract quoted by Ayrookuzhiel.
+
+### Sharankumar Limbale: "White Paper" {#sharankumar-limbale-white-paper}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+I ask for  
+my rights as a man  
+Each breath from my lungs  
+set off a violent trembling  
+in your texts and tradition  
+your hell and heaven  
+fearing pollution  
+......  
+I'll uproot the scripture like railway tracks.  
+Burn like a city bus your lawless laws...
+</div>
+
+**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, in the discussion of the scriptural roots of caste consciousness.
+
+**Source cited by the author:** Sharankumar Limbale, "White Paper", translated by Priya Adarkar, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 64 (footnote 4).
+
+**Online references checked:** The poem and its translation are reproduced in [Sabrang India's archive](https://sabrangindia.in/theme-info/india-at-60/). A version of the collection is also excerpted in [*The Dalit Brahmin and Other Stories*](https://dokumen.pub/the-dalit-brahmin-and-other-stories-1.html). The extract above preserves Ayrookuzhiel's wording and ellipsis; it is not the complete poem.
+
+### Jyoti Lanjewar: "Caves" {#jyoti-lanjewar-caves}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+I have been silent all these days  
+listening to the voice of right and wrong  
+But now I will fan the flames  
+for human rights.  
+How did we ever get to this place  
+this land which was never mother to us?  
+Which never gave us even  
+the life of cats and dogs  
+I hold their unpardonable sins as witness  
+and turn, here and now,  
+a rebel.
+</div>
+
+**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the Introduction, after the discussion of Dalit revolt against traditional values.
+
+**Source cited by the author:** Jyoti Lanjewar, "Caves", translated by Shanta Gokhale, in *Poisoned Bread*, edited by Arjun Dangle, Orient Longman, Bombay, 1992, p. 22 (footnote 6).
+
+**Online references checked:** Shanta Gokhale's discussion of the poem appears in the [Goethe-Institut article "Poets translating Poets"](https://www.goethe.de/ins/in/lp/prj/ptp/mag/en15726454.htm). The poem is also reproduced in [Marathi Dalit Poetry in English Translation](https://marathidalitpoetry.blogspot.com/2014/07/cavesjyoti-lanjewar.html). Some online versions read "all these years"; this entry retains "all these days", as printed in Ayrookuzhiel's essay.
+
+### Harish Bansode: Untitled Poem {#harish-bansode-untitled}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+We have begun a new life  
+We have found our own temples  
+Regained our lost faith  
+All are equal here.
+</div>
+
+**Where it appears:** "The Religious Factor in Dalit Liberation: Some Reflections", in the section "Indigenous Religious Resources for anti-Caste Consciousness", in the discussion of contemporary Dalit poets.
+
+**Source cited by the author:** The essay's footnote 9 attributes the quotation to "Harish Bonso de", quoted by Gangadhar Pantawane in "Evolving an Identity: The Development of a Dalit Culture", in *Untouchable: Voice of the Dalit Liberation Movement*, edited by Barbara Joshi, Select Book Service Syndicate, New Delhi, 1986, p. 85.
+
+**Attribution note:** Ayrookuzhiel's footnote prints the name as "Harish Bonso de". Other references to this four-line poem identify the poet as Harish Bansode. See, for example, [Prakash Louis, "Regaining our lost faith"](https://www.india-seminar.com/2001/508/508%20prakash%20louis.htm) and the [IDSN report](https://idsn.org/wp-content/uploads/user_folder/pdf/New_files/Other_documents/LENNOX_C_FINAL_Nov_2009.pdf). The heading uses the more widely attested spelling, while the original footnote spelling is recorded here.
+
 <!-- ALL ENTRIES AND TEXT ABOVE THIS LINE -->
 {% include navbox-amaa.html %}
