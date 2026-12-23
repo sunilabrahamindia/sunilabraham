@@ -124,6 +124,10 @@ Who is an untouchable woman and who is a Brahmin woman? Is there any mark put on
 
 ### Pottan Teyyam Dance Song {#pottan-teyyam-dance-song}
 
+This entry brings together the shorter extract quoted in "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste)" and the two versions reproduced in "Chinna Pulayan: The Dalit Teacher of Sankaracharya". The texts are kept distinct because the essays reproduce different selections and textual forms.
+
+#### 1. Extract quoted in "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste)"
+
 **As quoted by A. M. A. Ayrookuzhiel**
 
 <div class="poem" markdown="1">
@@ -185,9 +189,378 @@ As we cross the river and reach the other side
 We may see a Valluvan in bliss."
 </div>
 
-**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), under the numbered discussion of traditional untouchable communities, point 1.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the traditional untouchable communities, point 1. Ayrookuzhiel introduces this as part of the dance song of Pottan.
 
-**Source cited by the author:** A. M. Abraham Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22). The essay identifies this as part of the dance song of Pottan.
+**Source cited by the author:** A. M. Abraham Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22).
+
+#### 2. The Song of God Pottan – Pulaya Version
+
+**As reproduced by A. M. A. Ayrookuzhiel in "Chinna Pulayan: The Dalit Teacher of Sankaracharya"**
+
+The essay first gives an introductory announcement associated with the song. Ayrookuzhiel notes that the preceding narrative introduction is prose and may have been added later; the following announcement is reproduced in verse in the essay.
+
+**Introductory announcement**
+
+<div class="poem" markdown="1">
+Bearer of the Moons<sup>5</sup>  
+Circling down from Kailasa  
+Wearing a Kolam  
+That bemuses the spectators  
+Came down to the land of hills  
+In the company of Pulamarut<sup>6</sup>  
+And his mother Pulachamundi<sup>7</sup>  
+
+At first he entered the place  
+Kondath Thummikkara  
+And saw the festival there and  
+Pottan Teyyam dancing  
+In the form of Kolam (effigy)  
+He went to the Kottams<sup>8</sup>  
+At Kayyath and Kavubayyu  
+
+And at many other places  
+He received the offerings  
+Made by the Pathillam Pulayar  
+And with his wife he entered  
+The gate of Pulingoth  
+Granted the Nair there  
+The privileges to celebrate His festival
+</div>
+
+**Invocation to Pottan**
+
+<div class="poem" markdown="1">
+Oh, Pottan Teyyam who brings relief  
+To all the sufferers  
+Come into this place  
+Receive the rites and  
+Make this Kolam Dance effective  
+Kindly ward off all epidemics  
+And shower blessings upon us  
+And destroy all mischievous enemies  
+In my heart no support but God  
+I bow to your Lotus Feet  
+Remove my afflictions
+</div>
+
+**Varavil: Praise and prayer**
+
+<div class="poem" markdown="1">
+Grow in strength, O Lord  
+Grow, Grow, Grow in strength  
+Let the rice offered at first grow  
+Let the burning lamp glow  
+Let the village prosper, the world prosper  
+Let the state prosper, the city prosper  
+Let this one Pandal in the village prosper  
+Let the Pandal and the Gate prosper  
+Let the house and pedestal prosper  
+Let the hall for Ganapathy prosper  
+Let the four bulls for Saraswathi prosper  
+Let Ponnan and Poliyan, Manian and Manikandan prosper
+</div>
+
+**The agricultural community and Pottan**
+
+<div class="poem" markdown="1">
+Ponnan came, and Poliyan came  
+Manian came, and Manikandan came  
+Ponnan in the left Poliyan in the right  
+Manian in the left Manikandan in the right  
+
+We ploughed seven times  
+With the yoke that is Ganapathy  
+And plough-shaft that is Saraswathi  
+We sowed the wet land Vayanad  
+No seed is needed, no nurture needed  
+The wet lands yield good crop  
+By itself  
+
+No one to chase away the birds  
+No one to tend the cattle  
+Who watches over the crop?  
+It is the Pottan who guards the crop
+</div>
+
+**The Chinnapulayan–Chovar exchange**
+
+<div class="poem" markdown="1">
+As he kept watch on the wet land,  
+From the distance comes a Chovar (Ezhava)  
+There is with him a Machurer  
+And another, it is an Elango (Nair)  
+Along with Elango is a Thandyan  
+With the Thandyan is a Koil  
+As they saw Pottan  
+On the bund of the wet land,  
+The Chovar sternly said to him  
+"Give way, give way Chinnapulaya  
+Give way, give way Chinnapulaya"  
+
+But out came the retort  
+"I have my child on my arm  
+And a pot of toddy on my head  
+On one side of the road  
+You see the thorn  
+On the other side, you see the thicket  
+How can then we give way?  
+When the Chovar rides the elephant  
+We ride the buffalo  
+If so, why quarrel over caste,  
+When your body or ours is wounded  
+It is the same blood that gushes out.  
+Why then quarrel over caste?  
+When Chovar wears a garland of lotus  
+We wear a garland of Poothali  
+When Chovar dances holding the bronze idol  
+We dance holding vessels of prawns.  
+And the rice you cook, and the rice we cook  
+Is the same  
+Why you Chovar quarrel over caste?  
+Suppose Chovar and we break a coconut  
+Shan't we find inside the same kernel?  
+The knives of the Chovar are sharp  
+And also are our knives.  
+When you are wounded blood comes out  
+When we are wounded blood comes out  
+Why you Chovar quarrel over caste?  
+We planted a plantain tree  
+In the rubbish heap  
+With the fruit thereof  
+You make offering to god.  
+Yes, we planted a Tulasi  
+In the rubbish heap  
+With the same Tulasi  
+You make offerings to god.  
+Why then distinctions  
+Between us."
+</div>
+
+**The thirty-three trees**
+
+<div class="poem" markdown="1">
+In that time they planted  
+Thirty-three trees  
+Three trees<sup>10</sup> did sprout of them  
+But I have in hand  
+The flower of the trees.  
+If so what difference, Oh Chovar?
+</div>
+
+**The boat and Valluvan**
+
+<div class="poem" markdown="1">
+When a boat comes from the other bank to this bank  
+Another boat goes from here to the other bank.  
+Isn't it in the same boat you go  
+Isn't it in the same boat we go  
+If you row, the boat will move  
+If we row, the boat will move<sup>12</sup>  
+If so what difference, O Chovar?  
+As we cross the river and reach the other shore  
+We may see Valluvan in bliss  
+As we see him pleased with flowers  
+And food offerings made at Managing  
+And at the different Kottams  
+At Kayyath, Muyyath, Kyumboyyu  
+Mungath, MuZhangath, Pattani and Parangi,  
+Oh gods come again to hear the praises  
+Come Marut, Pottan and Chamundi of the Pulayas.
+</div>
+
+**The Chala: The human body as a dwelling**
+
+<div class="poem" markdown="1">
+He made beautifully this Chala long ago  
+There are four pillars<sup>13</sup> of equal length  
+Measured by the master  
+At the four corners.  
+On either side are the beams  
+This Chala has nine<sup>14</sup> doors  
+And in addition there are two<sup>15</sup> doors  
+One of exit, one for entrance.  
+With rafters<sup>16</sup> joined and firmed up to the long beam<sup>17</sup>  
+They are covered with ninety-six<sup>18</sup> coconut leaves  
+The leaves are further covered with grass  
+And it is roofed with tile.<sup>19</sup>  
+
+What may be its main prop  
+Is that it is strengthened with fifty-one<sup>20</sup> nails  
+Now, who are to inhabit this house?  
+Twenty-one thousand and six-hundred Pulayas  
+When will this house collapse  
+No one knows when?
+</div>
+
+**Concluding appeal to Pottan**
+
+<div class="poem" markdown="1">
+Oh Chovar of Vayanad, the Kuttan<sup>21</sup> is on the field  
+Let it graze on the crop of the field  
+Oh, Pottan do not kill my Kuttan  
+Be pleased with my offerings  
+As with the offerings made by  
+The Ettukuttam Pathillam Pulayar  
+Oh - Pottan accompanied  
+By the Pottan Teyyam, Pula Marut and Pula Chamundi  
+Come, O Come.
+</div>
+
+**Where it appears:** ["Chinna Pulayan: The Dalit Teacher of Sankaracharya"](/amaa/chinnapulayan-the-dalit-teacher-of-sankaracharya/), under "The Song of God Pottan – Pulaya Version".
+
+**Source cited in the essay:** The introductory announcement is referenced to *Kerala Bhasha Garungal*, compiled by Chirakkal T. Balakrishnan Nair (Trichur: Kerala Sahitya Academy, 1976), translated by Paul Chirakkarode and Abraham Ayrookuzhiel (footnote 5). The essay does not give a separate bibliographic citation for each of the remaining Pulaya-version sections reproduced above. Explanatory notes 6–21 are in the source essay.
+
+**Editorial note:** Ayrookuzhiel suggests that the Chala passage may have originated as an independent Dalit song before becoming part of the Pottan worship song. It is retained here as a section of the Pulaya version because that is how the essay presents it.
+
+#### 3. The Song of God Pottan – The Brahminised Version
+
+**As reproduced by A. M. A. Ayrookuzhiel in "Chinna Pulayan: The Dalit Teacher of Sankaracharya"**
+
+**Sankaracharya's address to the Chandala**
+
+<div class="poem" markdown="1">
+The sage asked the low caste<sup>23</sup>  
+To get out of the way,  
+"You, Chandala (low born)  
+Haven't you the sense  
+To recognise the learned from a distance  
+Those who belong to any  
+Of the four castes,  
+To sense the gait of a Brahmin  
+Instantly?
+
+"You have no knowledge of time  
+The past, the present and the future  
+You have no caste  
+You are beyond law,  
+You don't wash  
+You smell of fish and beef  
+Doing Theology  
+With Poetic Traditions of India  
+You are naturals  
+With no knowledge of God."
+
+"You seem bent upon  
+Obstructing our path  
+Abandon reckless ventures  
+You ignoramus,  
+With no idea of higher knowledge."
+
+"You so mean, devil of the first water  
+Get out of the way  
+If you plan to defy,  
+You shall be treated  
+To a sound beating.  
+Don't be standing on the path  
+You evil minded man."
+</div>
+
+**The Chandala's reply**
+
+<div class="poem" markdown="1">
+At this the chandala in reply  
+Asked the learned scholar  
+"What do you mean by the path,  
+And who should get himself out of the path?"
+
+"Can you discriminate between  
+Truth and Untruth  
+The perennial and the ephemeral,  
+The sacred and the profane  
+The clean conscience and the unclean."
+
+"The female and the eunuch  
+The abstract and the concrete  
+The learned and the low born?  
+Please show us the path of justice  
+In what respects do  
+We differ, If you are omniscient  
+Please tell us."
+
+"Senses are five, six and nine,  
+Elements are five,  
+Mandala's are three, Eshanas (desires) are three  
+Dushanas (Evils) are three  
+Gods are three, bodies are three  
+Nerves are three.  
+States (of sleep, dream and awakeness) are three  
+Pranas (life-breaths) are five  
+Upapranas (sub-life-breaths) are seven  
+Adharas (bases) are six  
+Kosas (cells) are five  
+Dadhus (constituents of the body) are seven.  
+Is it with full knowledge of these  
+That you ordered us out?  
+Cut our bodies and see.  
+Any difference of colour in the blood of a Brahmin  
+and mine?
+
+The inviolable master  
+Who has rid himself of the burden  
+Of the rope of desire,  
+Stands in the heart of Advaita.  
+It lights itself in you and me,  
+In this earth and in the sky.  
+If you could reach the original centre,  
+And through its nervous system,  
+Cross the six centres,  
+And ascend up to the cranium-lotus,  
+And from there merge  
+In the central nerve (that leads from the original  
+Centre to the Brahma Randra)  
+You reach the sphere of the moon  
+And drink nectar,  
+You experience sheer ecstasy  
+And the sense of duality dissolves,  
+And you experience non-duality.
+
+You know not yourself, and yet  
+You are cross with me.  
+It is a matter of pity  
+That you have asked me to get away.  
+Poor me, holding the pot of toddy on my head  
+And managing a little family.
+
+See, on either side  
+There are woods of thorn  
+And things movable and immovable;  
+God is the essence of all.  
+With thoughts of his glories in mind  
+How may you ask us  
+To move out? How may you abuse us?  
+Darkness of ignorance  
+Clouds your mind  
+Or else, you would not have erred this way.
+
+Your shouts asking us to give way  
+Sprang out of pride of the flesh  
+Should we tremble at these shouts  
+And take to our heels  
+The moon on its way across the sky  
+Reflects itself in the water in the earthen pot  
+As bright as in a golden pot.  
+He who frees himself from the pride of flesh  
+Has no cause to outrage me.  
+He who is clean of heart and thought  
+Is not likely to talk low in this manner."
+</div>
+
+**Sankara's realisation**
+
+<div class="poem" markdown="1">
+As Sankara heard the talk of the low born  
+He knew that the man was no low born  
+The realisation came to him  
+That he was the destroyer of the God of Lust  
+He fell upon his feet  
+And with piety praised him high.
+</div>
+
+**Where it appears:** ["Chinna Pulayan: The Dalit Teacher of Sankaracharya"](/amaa/chinnapulayan-the-dalit-teacher-of-sankaracharya/), under "The Song of God Pottan – The Brahminised Version".
+
+**Source cited by the author:** *Kerala Bhasha Ganangal*, compiled by Chirakkal T. Balakrishnan Nair (Trichur: Kerala Sahitya Academy, 1976) (footnote 23).
+
+**Textual note:** This is the Brahminised variant in which the Pulaya version's Chinnapulayan and Chovar are replaced by Chandala Siva and Sankaracharya. It is presented separately and is not conflated with the Pulaya version.
 
 ### Madiga Ritual Song {#madiga-ritual-song}
 
