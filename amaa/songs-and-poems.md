@@ -88,6 +88,8 @@ This is an evolving methodology. We will continue developing and refining it as 
     </div>
   </div>
 
+  <p class="song-finder__note">The language filter refers to the original language where it is established. The quoted text may be in translation. Uncertain or unavailable details are left unidentified rather than guessed.</p>
+
   <div class="song-finder__actions">
     <p id="song-search-status" role="status" aria-live="polite">Loading the collection index...</p>
     <button type="button" id="song-filter-clear">Clear search and filters</button>
