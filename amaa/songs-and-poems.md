@@ -145,6 +145,12 @@ This is an evolving methodology. We will continue developing and refining it as 
   gap: 0.85rem 1rem;
 }
 
+.song-finder__note {
+  margin: 0.8rem 0 0;
+  color: #444444;
+  font-size: 0.92rem;
+}
+
 .song-finder__actions {
   display: flex;
   align-items: center;
