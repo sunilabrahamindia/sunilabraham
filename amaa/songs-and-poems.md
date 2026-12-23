@@ -35,6 +35,206 @@ We began with [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/). So far
 
 This is an evolving methodology. We will continue developing and refining it as we work through the remaining texts in this book and then proceed to other books.
 
+
+<section class="song-finder" aria-labelledby="song-finder-heading">
+  <h3 id="song-finder-heading">Find a Song or Poem</h3>
+
+  <div class="song-finder__search" role="search" aria-label="Search songs and poems">
+    <label for="song-search-input">Search the collection</label>
+    <input type="search" id="song-search-input" placeholder="Search titles, poem lines, authors, languages or sources" autocomplete="off">
+  </div>
+
+  <div class="song-finder__filters">
+    <div>
+      <label for="song-filter-author">Author</label>
+      <select id="song-filter-author">
+        <option value="">All authors</option>
+      </select>
+    </div>
+    <div>
+      <label for="song-filter-language">Original language</label>
+      <select id="song-filter-language">
+        <option value="">All languages</option>
+      </select>
+    </div>
+    <div>
+      <label for="song-filter-form">Form</label>
+      <select id="song-filter-form">
+        <option value="">All forms</option>
+      </select>
+    </div>
+    <div>
+      <label for="song-filter-book">Source book</label>
+      <select id="song-filter-book">
+        <option value="">All books</option>
+      </select>
+    </div>
+    <div>
+      <label for="song-filter-essay">Source essay</label>
+      <select id="song-filter-essay">
+        <option value="">All essays</option>
+      </select>
+    </div>
+    <div>
+      <label for="song-group-by">Group matching results by</label>
+      <select id="song-group-by">
+        <option value="">No grouping</option>
+        <option value="author">Author</option>
+        <option value="original_language">Original language</option>
+        <option value="form">Form</option>
+        <option value="source_book">Source book</option>
+        <option value="source_essay">Source essay</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="song-finder__actions">
+    <p id="song-search-status" role="status" aria-live="polite">Loading the collection index...</p>
+    <button type="button" id="song-filter-clear">Clear search and filters</button>
+  </div>
+  <div id="song-search-results" class="song-search-results" aria-label="Matching compositions"></div>
+  <noscript><p>Search and filters require JavaScript. All compositions remain available below in the collection.</p></noscript>
+</section>
+
+<script type="application/json" id="songs-poems-index">{{ site.data.songs_and_poems | jsonify }}</script>
+<script src="{{ '/assets/js/songs-and-poems.js' | relative_url }}" defer></script>
+
+<style>
+.song-finder {
+  box-sizing: border-box;
+  margin: 1.5rem 0 2rem;
+  padding: 1.1rem;
+  border: 1px solid var(--border-sub, #d8dee4);
+  border-radius: 8px;
+  background: var(--bg-surface, #ffffff);
+  color: var(--text-main, #1a1a1a);
+}
+
+.song-finder h3 {
+  margin-top: 0;
+}
+
+.song-finder label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+.song-finder__search {
+  margin-bottom: 1rem;
+}
+
+.song-finder input,
+.song-finder select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #6b7280;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #1f2937;
+  font: inherit;
+}
+
+.song-finder__filters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem 1rem;
+}
+
+.song-finder__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.song-finder__actions p {
+  margin: 0;
+  color: #444444;
+}
+
+#song-filter-clear {
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid #1f5fbf;
+  border-radius: 5px;
+  background: #1f5fbf;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#song-filter-clear:hover {
+  background: #184c99;
+  border-color: #184c99;
+}
+
+.song-finder input:focus-visible,
+.song-finder select:focus-visible,
+#song-filter-clear:focus-visible {
+  outline: 3px solid #1f5fbf;
+  outline-offset: 3px;
+}
+
+.song-search-results {
+  margin-top: 0.8rem;
+}
+
+.song-search-group {
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-sub, #d8dee4);
+}
+
+.song-search-group h4 {
+  margin: 0.6rem 0 0.25rem;
+}
+
+.song-search-group ul {
+  margin: 0.25rem 0 0.8rem;
+  padding-left: 1.3rem;
+}
+
+.song-entry {
+  scroll-margin-top: 5rem;
+}
+
+.song-entry[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  .song-finder {
+    padding: 0.85rem;
+  }
+
+  .song-finder__filters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .song-finder__actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #song-filter-clear {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .song-finder *,
+  .song-search-results * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+
 ## Songs and Poems
 
 ### Bhagavad Gita 10.20–31 {#gita-10-20}
