@@ -655,6 +655,7 @@ body.tsap-dark-mode .song-finder input::placeholder {
   opacity: 1;
 }
 
+body.tsap-dark-mode .song-finder__note,
 body.tsap-dark-mode .song-finder__actions p,
 body.tsap-dark-mode .song-finder noscript p {
   color: #d1d5db !important;
