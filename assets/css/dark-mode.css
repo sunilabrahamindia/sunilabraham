@@ -628,4 +628,65 @@ body.tsap-dark-mode .preservation-status.status-not-started {
   border-color: #a34c54 !important;
 }
 
+/* =========================================================
+   Songs and Poems Collection
+   ========================================================= */
+body.tsap-dark-mode .song-finder {
+  background: #1f2937 !important;
+  border-color: #475569 !important;
+  color: #e5e7eb !important;
+}
+
+body.tsap-dark-mode .song-finder h3,
+body.tsap-dark-mode .song-finder h4,
+body.tsap-dark-mode .song-finder label {
+  color: #f3f4f6 !important;
+}
+
+body.tsap-dark-mode .song-finder input,
+body.tsap-dark-mode .song-finder select {
+  background: #111827 !important;
+  border-color: #64748b !important;
+  color: #f9fafb !important;
+}
+
+body.tsap-dark-mode .song-finder input::placeholder {
+  color: #cbd5e1 !important;
+  opacity: 1;
+}
+
+body.tsap-dark-mode .song-finder__actions p,
+body.tsap-dark-mode .song-finder noscript p {
+  color: #d1d5db !important;
+}
+
+body.tsap-dark-mode #song-filter-clear {
+  background: #1f5fbf !important;
+  border-color: #60a5fa !important;
+  color: #ffffff !important;
+}
+
+body.tsap-dark-mode #song-filter-clear:hover {
+  background: #184c99 !important;
+  border-color: #93c5fd !important;
+}
+
+body.tsap-dark-mode .song-finder input:focus-visible,
+body.tsap-dark-mode .song-finder select:focus-visible,
+body.tsap-dark-mode #song-filter-clear:focus-visible {
+  outline-color: #93c5fd !important;
+}
+
+body.tsap-dark-mode .song-search-group {
+  border-top-color: #475569 !important;
+}
+
+body.tsap-dark-mode .song-search-group a {
+  color: #93c5fd !important;
+}
+
+body.tsap-dark-mode .song-search-group a:hover,
+body.tsap-dark-mode .song-search-group a:focus {
+  color: #bfdbfe !important;
+}
 
