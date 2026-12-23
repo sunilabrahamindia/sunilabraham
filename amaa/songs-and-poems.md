@@ -126,7 +126,7 @@ Who is an untouchable woman and who is a Brahmin woman? Is there any mark put on
 
 This entry brings together the shorter extract quoted in "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste)" and the two versions reproduced in "Chinna Pulayan: The Dalit Teacher of Sankaracharya". The texts are kept distinct because the essays reproduce different selections and textual forms.
 
-#### 1. Extract quoted in "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste)"
+#### Extract quoted in "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste)"
 
 **As quoted by A. M. A. Ayrookuzhiel**
 
@@ -193,7 +193,7 @@ We may see a Valluvan in bliss."
 
 **Source cited by the author:** A. M. Abraham Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22).
 
-#### 2. The Song of God Pottan – Pulaya Version
+#### The Song of God Pottan – Pulaya Version
 
 **As reproduced by A. M. A. Ayrookuzhiel in "Chinna Pulayan: The Dalit Teacher of Sankaracharya"**
 
@@ -412,7 +412,7 @@ Come, O Come.
 
 **Editorial note:** Ayrookuzhiel suggests that the Chala passage may have originated as an independent Dalit song before becoming part of the Pottan worship song. It is retained here as a section of the Pulaya version because that is how the essay presents it.
 
-#### 3. The Song of God Pottan – The Brahminised Version
+#### The Song of God Pottan – The Brahminised Version
 
 **As reproduced by A. M. A. Ayrookuzhiel in "Chinna Pulayan: The Dalit Teacher of Sankaracharya"**
 
