@@ -122,8 +122,22 @@ Mankind is one and God is one.
 **As quoted by A. M. A. Ayrookuzhiel**
 
 <div class="poem" markdown="1">
-Who is an untouchable woman and who is a Brahmin woman? Is there any mark put on their flesh, skin or bone? Is the sexual desire of the untouchable woman different from that of the Brahmin woman? The difference between an untouchable woman and Brahmin woman is only in your mind.
+Who is an untouchable woman  
+and who is a Brahmin woman?
+
+Is there any mark put on their  
+flesh, skin or bone?
+
+Is the sexual desire of the  
+untouchable woman different  
+from that of the Brahmin woman?
+
+The difference between an  
+untouchable woman and Brahmin woman  
+is only in your mind.
 </div>
+
+*Editorial note: The line breaks have been introduced for presentation in this collection. The wording and content of the quoted verse have not been changed.*
 
 **Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.
 
