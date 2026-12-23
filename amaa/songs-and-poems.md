@@ -11,6 +11,15 @@ created: 2026-12-24
 
 **Songs and poems** play an important role in the writings of [A. M. Abraham Ayrookuzhiel](/amaa/). Across his essays, he draws upon literary works, folk traditions, devotional compositions and the poetry of writers from different social and cultural backgrounds. These quotations illuminate the themes explored in his writings, including religion, caste, identity, social inequality and liberation. This collection brings together the songs and poems quoted in his essays, identifying their authors, sources and contexts wherever possible.
 
+
+## Methodology
+
+This collection has been compiled by examining essays in [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/). So far, eleven essays from this volume have been examined and their quoted songs, poems, verses and folk compositions identified and organised. The text on Swami Anand Thirth, *Untouchability: Gandhian Solution on Trial*, has not yet been examined for this collection.
+
+Only compositions actually quoted or reproduced in the essays are included. Where a composition appears in more than one essay, the quotations are grouped under a single entry, with textual variations and separate appearances identified where necessary. The quoted text and its lineation are preserved as closely as possible, along with the source references provided by the author. Supplementary versions or additional material are distinguished from Ayrookuzhiel's own quotations.
+
+This is an evolving methodology. The selection criteria, arrangement and editorial practices will be reviewed and expanded as more of Ayrookuzhiel's writings are examined and the collection develops.
+
 ## Songs and Poems
 
 ### Bhagavad Gita 10.20–31 {#gita-10-20}
