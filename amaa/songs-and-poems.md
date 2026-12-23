@@ -37,7 +37,7 @@ Among the rivers I am the Ganges
 
 **Translation cited by the author:** R. C. Zaehner, *The Bhagavad-Gita* (Oxford: The Clarendon Press, 1969), Chapter 10, verses 20-31, pp. 297-299.
 
-**Additional source text: Original Sanskrit (Chapter 10, verses 20-31)**
+**Original Sanskrit (Chapter 10, verses 20-31)**
 
 The following Sanskrit text is supplied as additional reference material. It is not reproduced in Ayrookuzhiel's essay. The English extract above is the wording quoted by the author.
 
