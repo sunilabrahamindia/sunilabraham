@@ -554,5 +554,28 @@
     "metadata_status": "Initial catalogue record; uncertain details are left blank.",
     "attribution_status": "The heading uses Harish Bansode; the essay's footnote gives the spelling 'Harish Bonso de'.",
     "language_status": "Catalogue identification; consult the entry's source references for context."
+  },
+  {
+    "id": "punthanam-rise-and-fall",
+    "title": "Punthanam: Verse on the Rise and Fall of Human Fortune",
+    "author": "Punthanam",
+    "original_language": "Malayalam",
+    "form": "Verse",
+    "quoted_languages": [
+      "Malayalam (transliteration)",
+      "English"
+    ],
+    "translators": [],
+    "source_book": "Essays on Dalits, Religion and Liberation II",
+    "source_book_id": "edrl-ii",
+    "source_essays": [
+      {
+        "title": "The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue",
+        "url": "/amaa/living-hindu-popular-religious-consciousness/"
+      }
+    ],
+    "metadata_status": "The essay identifies Punthanam as the poet; no further bibliographic details are supplied.",
+    "attribution_status": "Attributed to Punthanam by A. M. A. Ayrookuzhiel.",
+    "language_status": "Malayalam transliteration is quoted; an English translation is supplied in the full-text transcription. The essay's note says this translation was added for the present publication."
   }
 ]
