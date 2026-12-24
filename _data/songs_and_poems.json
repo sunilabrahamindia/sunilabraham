@@ -38,6 +38,10 @@
       {
         "title": "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective",
         "url": "/amaa/religious-legitimation-delegitimations-social-relations-power/"
+      },
+      {
+        "title": "Dalit Theology: A Movement of Counter-Culture",
+        "url": "/amaa/dalit-theology-movement-counter-culture-full-text/"
       }
     ],
     "metadata_status": "Initial catalogue record; uncertain details are left blank.",
@@ -60,6 +64,10 @@
       {
         "title": "Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective",
         "url": "/amaa/religious-legitimation-delegitimations-social-relations-power/"
+      },
+      {
+        "title": "Dalit Theology: A Movement of Counter-Culture",
+        "url": "/amaa/dalit-theology-movement-counter-culture-full-text/"
       }
     ],
     "metadata_status": "Initial catalogue record; uncertain details are left blank.",
@@ -152,6 +160,10 @@
       {
         "title": "Dalits' Challenges to Religious Systems — A People Ignored by Church History",
         "url": "/amaa/dalits-challenges-religious-systems/"
+      },
+      {
+        "title": "Dalit Theology: A Movement of Counter-Culture",
+        "url": "/amaa/dalit-theology-movement-counter-culture-full-text/"
       }
     ],
     "metadata_status": "Initial catalogue record; uncertain details are left blank.",
@@ -223,6 +235,10 @@
       {
         "title": "Dalits' Challenges to Religious Systems — A People Ignored by Church History",
         "url": "/amaa/dalits-challenges-religious-systems/"
+      },
+      {
+        "title": "Dalit Theology: A Movement of Counter-Culture",
+        "url": "/amaa/dalit-theology-movement-counter-culture-full-text/"
       }
     ],
     "metadata_status": "Initial catalogue record; uncertain details are left blank.",
@@ -577,5 +593,27 @@
     "metadata_status": "The essay identifies Punthanam as the poet; no further bibliographic details are supplied.",
     "attribution_status": "Attributed to Punthanam by A. M. A. Ayrookuzhiel.",
     "language_status": "Malayalam transliteration is quoted; an English translation is supplied in the full-text transcription. The essay's note says this translation was added for the present publication."
+  },
+  {
+    "id": "unidentified-dalit-poet-heirs-of-manu",
+    "title": "Unidentified Dalit Poet: \"O heirs of Manu\"",
+    "author": null,
+    "original_language": null,
+    "form": "Poem",
+    "quoted_languages": [
+      "English"
+    ],
+    "translators": [],
+    "source_book": "Towards a Dalit Theology (1988)",
+    "source_book_id": "towards-a-dalit-theology",
+    "source_essays": [
+      {
+        "title": "Dalit Theology: A Movement of Counter-Culture",
+        "url": "/amaa/dalit-theology-movement-counter-culture-full-text/"
+      }
+    ],
+    "metadata_status": "The essay identifies the writer only as a Dalit poet; no further bibliographic details are supplied.",
+    "attribution_status": "Unidentified Dalit poet; quoted by A. M. A. Ayrookuzhiel.",
+    "language_status": "The quoted text is in English; the original language is not established."
   }
 ]
