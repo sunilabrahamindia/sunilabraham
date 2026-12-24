@@ -25,16 +25,16 @@ homepage_featured: true
 
 {% include under-construction.html %}
 
-Songs and poems play an important role in the writings of [A. M. A. Ayrookuzhiel](/amaa/). Drawing from literary, devotional and folk traditions across different regions and languages, he uses them to illuminate questions of caste, social inequality, human dignity, religious authority and liberation. Some give voice to the experiences, struggles and aspirations of communities subjected to social exclusion; others challenge caste distinctions, question established religious practices and affirm the shared humanity of all people. These compositions also preserve elements of oral and cultural traditions that might otherwise remain scattered across his writings. This collection brings together the songs, poems, verses and folk compositions quoted in his work, documenting their authorship, sources, contexts and textual variations wherever these can be established.
+Songs and poems play an important role in the writings of [A. M. A. Ayrookuzhiel](/amaa/). Drawing from literary, devotional and folk traditions across different regions and languages, he uses them to illuminate questions of caste, social inequality, human dignity, religious authority and liberation. Some give voice to the experiences, struggles and aspirations of communities subjected to social exclusion; others challenge caste distinctions, question established religious practices and affirm the shared humanity of all people. These compositions also preserve elements of oral and cultural traditions that might otherwise remain scattered across his writings. This collection brings together the songs, poems, verses and folk compositions quoted in his work, documenting their authorship, sources, contexts and textual variations wherever these can be established. The collection is a work in progress and will continue to develop as further writings are examined.
 
 
 ## Methodology
 
 This collection is being developed book by book. For each book, we study the texts, identify the songs, poems, verses and folk compositions quoted in them, and compile and group the material by composition. Where a composition appears in more than one text, its different appearances and versions are brought together.
 
-We began with [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/). So far, we have examined eleven essays from this book and compiled and grouped the songs and poems found in them. We have not yet examined [*Swami Anand Thirth: Untouchability, Gandhian Solution on Trial*](/amaa/swami-anand-thirth-untouchability-gandhian-solution-on-trial/).
+We began with [*Essays on Dalits, Religion and Liberation*](/amaa/edrl/), from which we have examined eleven essays and compiled and grouped the songs and poems found in them. We have also completed our examination of [*Essays on Dalits, Religion and Liberation II*](/amaa/edrl-ii/) and incorporated the compositions identified in that book.
 
-This is an evolving methodology. We will continue developing and refining it as we work through the remaining texts in this book and then proceed to other books.
+The collection as a whole remains a work in progress. We will continue examining Ayrookuzhiel's writings and adding relevant compositions as the work proceeds.
 
 
 <section class="song-finder" aria-labelledby="song-finder-heading">
@@ -834,7 +834,7 @@ I reject your Parmeshwar-centred traditions
 I reject your religion-based literature.
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted.
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted; and ["The Ideological Nature of the Emerging Dalit Consciousness"](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), where the composition is quoted.
 
 **Source cited by the author:** V. L. Kalekar, quoted in Barbara Joshi, *Untouchable: Voice of the Dalit Liberation Movement* (New Delhi: Select Book Service Syndicate). The essay gives no page number (footnote 13).
 
@@ -854,7 +854,7 @@ and were carried to the sea
 for the sea-like struggle. (Thousands of Rivers).
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism"; and ["The Ideological Nature of the Emerging Dalit Consciousness"](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), where the composition is quoted.
 
 **Source cited by the author:** Siddalingaiah, *Thousands of Rivers*, translated from Kannada by Sumatindra Nadig, published in *Deccan Herald Weekly Magazine*, Sunday Herald, 6 January 1980 (footnote 14).
 
@@ -888,7 +888,7 @@ did not leave landlords
 No lenience to any one.....
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism"; and ["The Ideological Nature of the Emerging Dalit Consciousness"](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), where the composition is quoted.
 
 **Source cited by the author:** Siddalingaiah, "Dalitaru Baruvaru", in *Dali Songs*, p. 14 (Hosadikku Prakashana, S. A. Vani Institute of Commerce, Journalists Colony, Bangalore 560 002), translated from Kannada by A. Lakshman Rao Kadam (footnotes 15–16).
 
@@ -903,7 +903,7 @@ By deeds one becomes an outcaste
 By deeds one becomes a Brahmana.
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted.
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted; and ["The Ideological Nature of the Emerging Dalit Consciousness"](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), where the composition is quoted.
 
 **Source cited by the author:** *Vasalasutta*, verse 21 (footnote 17).
 
@@ -934,7 +934,7 @@ We'll have dealing with despised households,
 We'll go around in different paths.
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism"; and ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(c), "They rejected the authority of the Vedas and other Brahmanical books".
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism"; and ["Dalits, Religions and Inter-faith Dialogue"](/amaa/dalits-religions-inter-faith-dialogue/), under "The Dalit and Inter-religious Dialogue", point 2(c), "They rejected the authority of the Vedas and other Brahmanical books"; and ["The Ideological Nature of the Emerging Dalit Consciousness"](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), where the composition is quoted.
 
 **Source cited by the author:** Pambatti Cittar, quoted by K. Kailaspathy in "The Writings of the Tamil Siddhas", in Karine Schomer and W. H. McLeod (eds.), *The Santa – Studies in Devotional Tradition of India* (Delhi: Motilal Banarsidass, 1987), p. 390 (footnote 12).
 
