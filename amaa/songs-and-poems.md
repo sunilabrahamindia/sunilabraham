@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Songs and Poems Quoted in the Writings of A. M. Abraham Ayrookuzhiel"
+title: "Songs and Poems Quoted in the Writings of A. M. A. Ayrookuzhiel"
 permalink: /amaa/songs-and-poems/
 description: "A collection of songs, poems, folk compositions and verses quoted in the writings of A. M. Abraham Ayrookuzhiel, with details of their authorship, sources and textual variations."
 categories: [A. M. A. Ayrookuzhiel]
@@ -25,7 +25,7 @@ homepage_featured: true
 
 {% include under-construction.html %}
 
-**Songs and poems** play an important role in the writings of [A. M. Abraham Ayrookuzhiel](/amaa/). Across his essays, he draws upon literary works, folk traditions, devotional compositions and the poetry of writers from different social and cultural backgrounds. These quotations illuminate the themes explored in his writings, including religion, caste, identity, social inequality and liberation. This collection brings together the songs and poems quoted in his essays, identifying their authors, sources and contexts wherever possible.
+Songs and poems play an important role in the writings of [A. M. A. Ayrookuzhiel](/amaa/). Drawing from literary, devotional and folk traditions across different regions and languages, he uses them to illuminate questions of caste, social inequality, human dignity, religious authority and liberation. Some give voice to the experiences, struggles and aspirations of communities subjected to social exclusion; others challenge caste distinctions, question established religious practices and affirm the shared humanity of all people. These compositions also preserve elements of oral and cultural traditions that might otherwise remain scattered across his writings. This collection brings together the songs, poems, verses and folk compositions quoted in his work, documenting their authorship, sources, contexts and textual variations wherever these can be established.
 
 
 ## Methodology
