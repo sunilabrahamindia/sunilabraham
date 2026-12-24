@@ -21,6 +21,51 @@ I may also be lazy about maintaining this list and might not add every film or s
 
 <div class="watching-log">
 
+  <article class="watching-entry" aria-labelledby="hanuman-ansh">
+    <p class="watching-status watching-status-watched">Watched</p>
+
+    <h2 id="hanuman-ansh">Hanuman Ansh</h2>
+
+    <dl class="watching-details">
+      <div>
+        <dt>Release year</dt>
+        <dd>2026</dd>
+      </div>
+      <div>
+        <dt>Director</dt>
+        <dd>Vishal Chaturvedi</dd>
+      </div>
+      <div>
+        <dt>Cast</dt>
+        <dd>Shobhinaw Satyaa, Vihaan Shedge, Chandan Anand, Purnima Tiwari, Anil Rastogi and Gulshan Pandey</dd>
+      </div>
+      <div>
+        <dt>Genre</dt>
+        <dd>Biography, devotional drama</dd>
+      </div>
+      <div>
+        <dt>Runtime</dt>
+        <dd>2 hours 30 minutes</dd>
+      </div>
+      <div>
+        <dt>Language</dt>
+        <dd>Hindi</dd>
+      </div>
+      <div>
+        <dt>Date watched</dt>
+        <dd>Thursday, 24 December 2026</dd>
+      </div>
+      <div>
+        <dt>My rating</dt>
+        <dd><span class="watching-stars" role="img" aria-label="4 out of 5 stars">★★★★<span class="watching-empty-stars">★</span></span> (4/5)</dd>
+      </div>
+      <div>
+        <dt>IMDb</dt>
+        <dd><a href="https://www.imdb.com/title/tt39390582/"><em>Hanuman Ansh</em></a> on IMDb</dd>
+      </div>
+    </dl>
+  </article>
+
   <article class="watching-entry" aria-labelledby="welcome-to-the-jungle">
     <p class="watching-status watching-status-watched">Watched</p>
 
