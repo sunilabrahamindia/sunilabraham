@@ -1316,5 +1316,22 @@ All are equal here.
 
 
 
+### Punthanam: Verse on the Rise and Fall of Human Fortune {#punthanam-rise-and-fall}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+Randu nalu dinamkondu oruttane tandilletti nadattunnatum Bhavan,  
+Malika mukaliker iya mannante tolil marapu kettunatum Bhavan.
+
+(Within just two or four days, You have a man carried on a bier;  
+You place a burden on the shoulders of a king who has risen to the heights of his palace.)
+</div>
+
+**Where it appears:** ["The Living Hindu Popular Religious Consciousness and Some Reflections on It in the Context of Hindu-Christian Dialogue"](/amaa/living-hindu-popular-religious-consciousness/), section I.B. (2), in the discussion of how awareness of human vulnerability leads people to affirm religious faith.
+
+**Attribution and translation:** Ayrookuzhiel introduces the lines as a quotation from Punthanam. The essay's note 1 states that the English translation was not included in the original journal publication and was added for the present publication. No further bibliographic details for the quoted verse are supplied in the essay.
+
+
 <!-- ALL ENTRIES AND TEXT ABOVE THIS LINE -->
 {% include navbox-amaa.html %}
