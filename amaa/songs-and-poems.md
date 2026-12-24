@@ -1333,5 +1333,24 @@ You place a burden on the shoulders of a king who has risen to the heights of hi
 **Attribution and translation:** Ayrookuzhiel introduces the lines as a quotation from Punthanam. The essay's note 1 states that the English translation was not included in the original journal publication and was added for the present publication. No further bibliographic details for the quoted verse are supplied in the essay.
 
 
+
+
+### Unidentified Dalit Poet: "O heirs of Manu" {#unidentified-dalit-poet-heirs-of-manu}
+
+**As quoted by A. M. A. Ayrookuzhiel**
+
+<div class="poem" markdown="1">
+O heirs of Manu  
+For millennia we have watched  
+Our own naked evening  
+In half a dozen huts on the village boundary.  
+Our countless bodies have been burning  
+Set afire by your feeble thoughts.
+</div>
+
+**Where it appears:** ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), in the discussion of Dalit poetry and the rejection of Brahmanical culture.
+
+**Source cited by the author:** A Dalit poet, quoted in Barbara R. Joshi, *Untouchable: Voice of the Dalit Liberation Movement* (Select Book Service Syndicate, New Delhi, 1986), p. 83 (footnote 24). The poet is not identified in the essay.
+
 <!-- ALL ENTRIES AND TEXT ABOVE THIS LINE -->
 {% include navbox-amaa.html %}
