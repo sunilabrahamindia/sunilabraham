@@ -322,7 +322,7 @@ The following Sanskrit text is supplied as additional reference material. It is 
 Mankind is one and God is one.
 </div>
 
-**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted.
 
 **Source cited by the author:** K. Kailaspathy, "The Writings of the Tamil Siddhas", in *Saints, Studies in the Devotional Tradition of India*, edited by Karine Schomer and W. H. McLeod, pp. 385–411 (footnote 17). Ayrookuzhiel attributes the line to Tirumular.
 
@@ -348,7 +348,7 @@ is only in your mind.
 
 *Editorial note: The line breaks have been introduced for presentation in this collection. The wording and content of the quoted verse have not been changed.*
 
-**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.
+**Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the South Indian Siddhar tradition.; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted.
 
 **Source cited by the author:** Ta Koventan, *Cittar Patalkal* (Siddar Songs), Pumpuhar Prasaram, Madras, 1976, verse 10, p. 4, as quoted by Eugene F. Irschick, *Tamil Revivalism in the 1930s*, Cre-A, Madras, p. 14 (footnote 18). Ayrookuzhiel attributes the verse to Sivavakkiyar.
 
@@ -834,7 +834,7 @@ I reject your Parmeshwar-centred traditions
 I reject your religion-based literature.
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted.
 
 **Source cited by the author:** V. L. Kalekar, quoted in Barbara Joshi, *Untouchable: Voice of the Dalit Liberation Movement* (New Delhi: Select Book Service Syndicate). The essay gives no page number (footnote 13).
 
@@ -903,7 +903,7 @@ By deeds one becomes an outcaste
 By deeds one becomes a Brahmana.
 </div>
 
-**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".
+**Where it appears:** ["Dalits' Challenges to Religious Systems — A People Ignored by Church History"](/amaa/dalits-challenges-religious-systems/), under "The Cultural Expression of the Movement is Anti-Brahminism".; and ["Dalit Theology: A Movement of Counter-Culture"](/amaa/dalit-theology-movement-counter-culture-full-text/), where the composition is quoted.
 
 **Source cited by the author:** *Vasalasutta*, verse 21 (footnote 17).
 
