@@ -2,7 +2,7 @@
 layout: default
 title: "Songs and Poems Quoted in the Writings of A. M. A. Ayrookuzhiel"
 permalink: /amaa/songs-and-poems/
-description: "A collection of songs, poems, folk compositions and verses quoted in the writings of A. M. Abraham Ayrookuzhiel, with details of their authorship, sources and textual variations."
+description: "A collection of songs, poems, folk compositions and verses quoted in the writings of A. M. A. Ayrookuzhiel, with details of their authorship, sources and textual variations."
 categories: [A. M. A. Ayrookuzhiel]
 created: 2026-12-24
 homepage_featured: true
@@ -438,7 +438,7 @@ We may see a Valluvan in bliss."
 
 **Where it appears:** ["Religious Legitimation and Delegitimations of Social Relations of Power (of Caste): The Case of the Dalits in Historical Perspective"](/amaa/religious-legitimation-delegitimations-social-relations-power/), in the discussion of the traditional untouchable communities, point 1. Ayrookuzhiel introduces this as part of the dance song of Pottan.
 
-**Source cited by the author:** A. M. Abraham Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22).
+**Source cited by the author:** A. M. A. Ayrookuzhiel, *The Sacred in Popular Hinduism*, CISRS–CLS, 1983, pp. 179–180 (footnote 22).
 
 #### The Song of God Pottan – Pulaya Version
 
