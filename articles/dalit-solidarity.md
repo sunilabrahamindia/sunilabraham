@@ -6,6 +6,7 @@ description: An overview of the 1995 book Dalit Solidarity, edited by Bhagwan Da
 permalink: /articles/dalit-solidarity/
 publication_year: 1995
 created: 2026-12-25
+homepage_featured: true
 ---
 
 ***Dalit Solidarity*** is a book edited by Bhagwan Das and James Massey and published in Delhi in 1995 by the [Indian Society for Promoting Christian Knowledge (ISPCK)](/articles/ispck/). It brings together papers and presentations associated with the first national consultation of the Dalit Solidarity Programme, held in Nagpur in December 1992. The contributors include scholars, activists, theologians and writers who examine questions of Dalit identity, caste discrimination, economic and educational inequality, religious oppression, women's experiences and Dalit literature.
