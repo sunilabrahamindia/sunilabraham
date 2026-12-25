@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Dalit Solidarity"
-categories: ["Books", "Dalit studies", "A. M. A. Ayrookuzhiel"]
+categories: ["Books", "A. M. A. Ayrookuzhiel"]
 description: An overview of the 1995 book Dalit Solidarity, edited by Bhagwan Das and James Massey, its origins in the first national consultation of the Dalit Solidarity Programme, its contributors, and its engagement with Dalit identity, liberation, religion, education and social justice.
 permalink: /articles/dalit-solidarity/
 publication_year: 1995
