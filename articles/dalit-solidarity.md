@@ -132,11 +132,8 @@ The range of contributions records this effort through discussions of history, e
 The title page identifies Bhagwan Das and James Massey as editors and gives ISPCK, Delhi, as the publisher. The copyright page records copyright with ISPCK in 1995. The book's ISBN and total length are corroborated by the Google Books bibliographic record.
 
 ## References {#references}
-
 1. Bhagwan Das and James Massey, eds. *Dalit Solidarity*. Delhi: Indian Society for Promoting Christian Knowledge (ISPCK), 1995. The book is the primary source for its contents, contributors, consultation history and publication details.
-
 2. Google Books. "[Dalit Solidarity](https://books.google.com/books?id=zwRuAAAAMAAJ)." Bibliographic record listing the editors, publisher, year, ISBN and page count. Accessed 25 December 2026.
-
 3. Shailaja Paik. "[Mahar–Dalit–Buddhist: The History and Politics of Naming in Maharashtra](https://doi.org/10.1177/006996671104500203)." *Contributions to Indian Sociology* 45, no. 2 (2011): 217–241. The article cites James Massey's chapter, "History and Dalit Identity", in *Dalit Solidarity*, edited by Bhagwan Das and James Massey, pages 1–33. Accessed 25 December 2026.
 
 {% include navbox-amaa.html %}
