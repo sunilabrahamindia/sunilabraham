@@ -6,6 +6,7 @@ description: An overview of A Reader in Dalit Theology, edited by Arvind P. Nirm
 permalink: /articles/a-reader-in-dalit-theology/
 publication_year: 1990
 created: 2026-12-26
+homepage_featured: true
 ---
 
 ***A Reader in Dalit Theology*** is an edited collection published in Madras in 1990 by Gurukul Lutheran Theological College & Research Institute for its Department of Dalit Theology. Arvind P. Nirmal is the editor and V. Devasahayam the associate editor. The volume is 180 pages long and brings together contributions on Dalit theology and the social and religious questions surrounding Dalit life in India.
