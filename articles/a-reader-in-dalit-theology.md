@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "A Reader in Dalit Theology"
-categories: ["Books", "Dalit studies", "A. M. A. Ayrookuzhiel"]
+categories: ["Books", "A. M. A. Ayrookuzhiel"]
 description: An overview of A Reader in Dalit Theology, edited by Arvind P. Nirmal with V. Devasahayam as associate editor and published by Gurukul Lutheran Theological College & Research Institute in 1990.
 permalink: /articles/a-reader-in-dalit-theology/
 publication_year: 1990
@@ -10,7 +10,7 @@ created: 2026-12-26
 
 ***A Reader in Dalit Theology*** is an edited collection published in Madras in 1990 by Gurukul Lutheran Theological College & Research Institute for its Department of Dalit Theology. Arvind P. Nirmal is the editor and V. Devasahayam the associate editor. The volume is 180 pages long and brings together contributions on Dalit theology and the social and religious questions surrounding Dalit life in India.
 
-The collection includes [A. M. Abraham Ayrookuzhiel](/amaa/)'s paper, "Dalits Move Towards the Ideology of Nationality", listed on page 169 and cited as extending from pages 169 to 180. The contribution can be read alongside his [The Ideological Nature of the Emerging Dalit Consciousness](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), which also examines Dalit consciousness and the idea of an oppressed nationality.
+The collection includes [A. M. Abraham Ayrookuzhiel](/amaa/)'s paper, "Dalits Move Towards the Ideology of Nationality", listed on page 169 and cited as extending from pages 169 to 180. 
 
 ## Background {#background}
 
