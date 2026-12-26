@@ -24,9 +24,9 @@ The range of subjects represented in these titles includes the social conditions
 
 ## A. M. Abraham Ayrookuzhiel's contribution {#ayrookuzhiel-contribution}
 
-The collection includes A. M. Abraham Ayrookuzhiel's paper, "Dalits Move Towards the Ideology of Nationality", on pages 169–180. The essay is also cited in Paulson Pulikottil's *Beyond Dalit Theology: Searching for New Frontiers*.
+The collection includes a paper by [A. M. Abraham Ayrookuzhiel](/amaa/), "Dalits Move Towards the Ideology of Nationality", on pages 169–180. The essay is also cited in Paulson Pulikottil's *Beyond Dalit Theology: Searching for New Frontiers*.
 
-The title places the idea of nationality at the centre of Ayrookuzhiel's contribution. The full argument and the way he develops this idea require consultation of the essay itself. The text has not yet been examined for this article, so no further account of its argument is offered here.
+This contribution can be read alongside Ayrookuzhiel's [The Ideological Nature of the Emerging Dalit Consciousness](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), which also examines Dalit consciousness and the idea of an oppressed nationality.
 
 ## Publication details {#publication-details}
 
