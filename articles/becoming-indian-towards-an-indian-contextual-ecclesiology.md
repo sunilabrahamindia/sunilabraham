@@ -2,7 +2,7 @@
 layout: default
 title: "Becoming Indian: Towards an Indian Contextual Ecclesiology"
 categories: ["Books", "A. M. A. Ayrookuzhiel"]
-description: An overview of Vijaya Joji Babu Valle's 2010 doctoral dissertation Becoming Indian: Towards an Indian Contextual Ecclesiology, its communion-based approach to the Indian Church, and its engagement with India's religious, cultural and social context.
+description: "An overview of Vijaya Joji Babu Valle's 2010 doctoral dissertation Becoming Indian: Towards an Indian Contextual Ecclesiology, its communion-based approach to the Indian Church, and its engagement with India's religious, cultural and social context."
 permalink: /articles/becoming-indian-towards-an-indian-contextual-ecclesiology/
 publication_year: 2010
 created: 2026-12-27
