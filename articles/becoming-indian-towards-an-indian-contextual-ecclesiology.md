@@ -20,7 +20,7 @@ The research addresses the question of how the Church in India can be fully root
 
 The central proposition of the research is that "being Church in India is being a True Communion". The dissertation uses the Sanskrit expression *Satya Samgamam*, translated in the project description as "True Communion", to express this understanding of the Church.
 
-The project approaches communion as having both vertical and horizontal dimensions. It seeks to hold together the classical features of the Church and progressive features that emerge from the experiences and concerns of people in their particular contexts. The research therefore considers communion not only as a theological concept but also in relation to the everyday struggles of the poor and the voices of those who experience oppression.
+The project description presents communion as having vertical and horizontal dimensions and relates this understanding to the experiences and concerns of people in their particular contexts, including the poor and those who experience oppression.
 
 ## Theological framework and method {#theological-framework}
 
@@ -38,11 +38,10 @@ The project description identifies five major areas through which the proposed e
 4. **Communion of women:** The place, identity and participation of women in the Church.
 5. **Ecological communion:** The relationship between the Church, the natural environment and the wider created order.
 
-In discussing these areas, the research also seeks to clarify the identity, role and mission of the different members of the people of God, including bishops, priests, religious and laity, within the Indian context.
 
 ## References to A. M. A. Ayrookuzhiel {#ayrookuzhiel-references}
 
-The dissertation cites three works by [A. M. A. Ayrookuzhiel](/amaa/) in connection with its discussion of Dalit Christian movements, subaltern religiosity and religious resources in the struggle against caste oppression:
+The dissertation cites three works by [A. M. A. Ayrookuzhiel](/amaa/). The citation catalogue associates these references with discussions of Dalit Christian movements, subaltern religiosity and religious resources in the struggle against caste oppression:
 
 - "The Religious Resources of the Dalits in the Context of their Struggle", in *Essays in Celebration of the CISRS Silver Jubilee*, edited by S. K. Chatterji (Madras: CLS, 1983), 35–48.
 - "Christian Dalits in Revolt", *Jeevadhara* 23 (1993): 267–273.
