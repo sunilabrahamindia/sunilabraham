@@ -6,6 +6,7 @@ description: "An overview of Vijaya Joji Babu Valle's 2010 doctoral dissertation
 permalink: /articles/becoming-indian-towards-an-indian-contextual-ecclesiology/
 publication_year: 2010
 created: 2026-12-27
+homepage_featured: true
 ---
 
 ***Becoming Indian: Towards an Indian Contextual Ecclesiology*** is a doctoral dissertation by Vijaya Joji Babu Valle, completed at the Faculty of Theology of Katholieke Universiteit Leuven in 2010. The research examines what it means for the Church in India to be fully Indian and authentically Christian in a society marked by religious, cultural and caste diversity. Developed through the concept of communion ecclesiology, the study proposes that being Church in India means being a true communion. Its areas of concern include the relationships of the Church with Dalits and tribals, people of other religious faiths, non-Catholic churches, women and the natural environment.
