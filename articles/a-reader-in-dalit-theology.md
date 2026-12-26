@@ -18,7 +18,7 @@ The collection includes [A. M. Abraham Ayrookuzhiel](/amaa/)'s paper, "Dalits Mo
 
 ## Structure and contents {#structure-and-contents}
 
-The collection brings together essays on different aspects of Dalit theology. Among the contributions are V. Devasahayam's "Pollution, Poverty and Powerlessness: A Dalit Perspective"; Arvind P. Nirmal's "Towards a Christian Dalit Theology" and "Doing Theology from a Dalit Perspective"; and A. M. Abraham Ayrookuzhiel's "Dalits Move Towards the Ideology of Nationality".
+The collection brings together essays on different aspects of Dalit theology. Among the contributions are V. Devasahayam's "Pollution, Poverty and Powerlessness: A Dalit Perspective"; Arvind P. Nirmal's "[Towards a Christian Dalit Theology](/articles/towards-a-dalit-theology/)" and "Doing Theology from a Dalit Perspective"; and A. M. Abraham Ayrookuzhiel's "Dalits Move Towards the Ideology of Nationality".
 
 The range of subjects represented in these titles includes the social conditions of Dalits, the formation of a distinct theological perspective, the relationship between Christianity and Dalit experience, and the development of theology from a Dalit standpoint.
 
