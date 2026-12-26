@@ -42,13 +42,9 @@ The collection includes a paper by A. M. Abraham Ayrookuzhiel, "Dalits Move Towa
 ## References {#references}
 
 1. Arvind P. Nirmal, ed., with V. Devasahayam, associate ed. *A Reader in Dalit Theology*. Madras: Gurukul Lutheran Theological College & Research Institute, 1990.
-
 2. Google Books. "[A Reader in Dalit Theology](https://books.google.com/books?id=Y_bYAAAAMAAJ)." Bibliographic record and contents.
-
 3. Oriental Theological Seminary Library. "[A Reader in Dalit Theology](https://catalog.otsnagaland.edu.in/cgi-bin/koha/opac-detail.pl?biblionumber=3175)." Library catalogue record.
-
 4. Gurukul Lutheran Theological College & Research Institute. "[Monographs and Edited Books](https://gltc.edu/monographs-and-edited-books/)." Institutional publication catalogue.
-
 5. Paulson Pulikottil. *Beyond Dalit Theology: Searching for New Frontiers*. Minneapolis: Fortress Press, 2022. Cites A. M. Abraham Ayrookuzhiel's "Dalits Move Towards the Ideology of 'Nationality'" in *A Reader in Dalit Theology*, pages 169–180.
 
 {% include navbox-amaa.html %}
