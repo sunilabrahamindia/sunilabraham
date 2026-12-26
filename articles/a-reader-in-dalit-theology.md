@@ -10,7 +10,7 @@ created: 2026-12-26
 
 ***A Reader in Dalit Theology*** is an edited collection published in Madras in 1990 by Gurukul Lutheran Theological College & Research Institute for its Department of Dalit Theology. Arvind P. Nirmal is the editor and V. Devasahayam the associate editor. The volume is 180 pages long and brings together contributions on Dalit theology and the social and religious questions surrounding Dalit life in India.
 
-The collection includes A. M. Abraham Ayrookuzhiel's paper, "Dalits Move Towards the Ideology of Nationality", listed on page 169. The essay is cited as extending from pages 169 to 180.
+The collection includes [A. M. Abraham Ayrookuzhiel](/amaa/)'s paper, "Dalits Move Towards the Ideology of Nationality", listed on page 169 and cited as extending from pages 169 to 180. The contribution can be read alongside his [The Ideological Nature of the Emerging Dalit Consciousness](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), which also examines Dalit consciousness and the idea of an oppressed nationality.
 
 ## Background {#background}
 
@@ -24,9 +24,7 @@ The range of subjects represented in these titles includes the social conditions
 
 ## A. M. Abraham Ayrookuzhiel's contribution {#ayrookuzhiel-contribution}
 
-The collection includes a paper by [A. M. Abraham Ayrookuzhiel](/amaa/), "Dalits Move Towards the Ideology of Nationality", on pages 169–180. The essay is also cited in Paulson Pulikottil's *Beyond Dalit Theology: Searching for New Frontiers*.
-
-This contribution can be read alongside Ayrookuzhiel's [The Ideological Nature of the Emerging Dalit Consciousness](/amaa/the-ideological-nature-of-the-emerging-dalit-consciousness/), which also examines Dalit consciousness and the idea of an oppressed nationality.
+The collection includes a paper by A. M. Abraham Ayrookuzhiel, "Dalits Move Towards the Ideology of Nationality", on pages 169–180. The essay is also cited in Paulson Pulikottil's *Beyond Dalit Theology: Searching for New Frontiers*.
 
 ## Publication details {#publication-details}
 
