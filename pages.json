@@ -1,5 +1,18 @@
 [
   {
+    "title": "AI Agent Instructions",
+    "description": "Working instructions and repository conventions for AI assistants and coding agents contributing to The Sunil Abraham Project (TSAP).",
+    "created": "2026-12-28",
+    "date": null,
+    "source": null,
+    "authors": null,
+    "categories": [
+      "TSAP Documentation"
+    ],
+    "permalink": "https://sunilabraham.in/tsap/agents/",
+    "source_path": "tsap/agents.md"
+  },
+  {
     "title": "Becoming Indian: Towards an Indian Contextual Ecclesiology",
     "description": "An overview of Vijaya Joji Babu Valle's 2010 doctoral dissertation Becoming Indian: Towards an Indian Contextual Ecclesiology, its communion-based approach to the Indian Church, and its engagement with India's religious, cultural and social context.",
     "created": "2026-12-27",
