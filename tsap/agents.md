@@ -9,7 +9,7 @@ created: 2026-12-28
 
 This document records essential instructions and working principles for artificial intelligence (AI) assistants involved in The Sunil Abraham Project (TSAP). Its purpose is to help AI assistants understand the project's established practices, repository conventions, and expectations when assisting with research, writing, development, and maintenance. The instructions are intended to reduce avoidable errors, preserve consistency, and ensure that AI-assisted work respects the project's existing documentation and decisions. This document will evolve as new requirements and practical experience identify additional guidance that needs to be recorded.
 
-The idea for this document was inspired by a [short YouTube tutorial](https://youtube.com/shorts/gjHUk5sJZJc) about providing AI coding assistants with a concise set of repository-level instructions. The tutorial recommends recording practical project context, such as the repository's structure, commonly used commands and important constraints, so that an AI assistant can work with a clearer understanding of the project. This document follows that general idea, adapted to the needs and working practices of TSAP.
+The idea for this document came from a [30-second YouTube tutorial](https://youtube.com/shorts/gjHUk5sJZJc) recommending concise, repository-level instructions for AI coding assistants. It highlights practical details such as build and test commands, folder structure, and clear instructions about what an assistant must never do. This document adapts that idea to TSAP and remains tool-independent.
 
 ## Practices and Conventions {#practices}
 
