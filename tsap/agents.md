@@ -30,4 +30,8 @@ The idea for this document came from a [YouTube Short](https://youtube.com/short
 13. **Provide both repository and live website links after editing a page.** When an AI agent creates or modifies a page in the TSAP repository, its response in the chat must include two clickable Markdown links: the direct GitHub repository file link, so the user can inspect the committed changes immediately, and the corresponding live website page link, so the user can view the published page after GitHub Pages has finished deploying the changes. Do not provide only one of these links.
 14. **Use the correct project repository.** The main website repository is [sunilabrahamindia/sunilabraham](https://github.com/sunilabrahamindia/sunilabraham). The companion media repository is [sunilabrahamindia/sunilabrahammedia](https://github.com/sunilabrahamindia/sunilabrahammedia), which stores photographs and documents referenced by the main website. AI agents must identify which repository a requested change belongs to and use the appropriate repository.
 
+## See also
+
+- [Andrej Karpathy-inspired Claude Code Guidelines](https://github.com/multica-ai/andrej-karpathy-skills) – A collection of practical guidelines for reducing common mistakes made by AI coding assistants.
+
 {% include navbox-tsap.html %}
