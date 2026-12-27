@@ -12,9 +12,7 @@ This document records essential instructions and working principles for artifici
 ## Practices and Conventions {#practices}
 
 1. **Use lowercase URLs.** All URLs must be lowercase. No part of a URL should contain uppercase letters.
-
 2. **Use British or Indian English.** Use British or Indian English in project text, except in direct quotations and when reproducing a complete text.
-
 3. **Use straight quotation marks.** Use straight single quotation marks (') and double quotation marks (") rather than curly quotation marks.
-
 4. **Do not add page IDs to YAML front matter.** As of 28 December 2026, a Python script adds page IDs when it is run manually. AI agents must therefore leave the `page_id` field out of YAML front matter.
+5. **Do not leave blank lines between numbered list entries.** Consecutive entries in a numbered list must appear on adjacent lines, without empty lines between them.
