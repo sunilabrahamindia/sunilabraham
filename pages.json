@@ -1,5 +1,16 @@
 [
   {
+    "title": "Category:Books on Dalit Studies",
+    "description": "Books documenting Dalit history, identity, literature, religion, theology, politics, culture, and struggles for liberation.",
+    "created": "2026-12-29",
+    "date": null,
+    "source": null,
+    "authors": null,
+    "categories": null,
+    "permalink": "https://sunilabraham.in/categories/books-on-dalit-studies/",
+    "source_path": "categories/books-on-dalit-studies.md"
+  },
+  {
     "title": "AI Agent Instructions",
     "description": "Working instructions and repository conventions for AI assistants and coding agents contributing to The Sunil Abraham Project (TSAP).",
     "created": "2026-12-28",
@@ -35,7 +46,8 @@
     "authors": null,
     "categories": [
       "Books",
-      "A. M. A. Ayrookuzhiel"
+      "A. M. A. Ayrookuzhiel",
+      "Books on Dalit Studies"
     ],
     "permalink": "https://sunilabraham.in/articles/a-reader-in-dalit-theology/",
     "source_path": "articles/a-reader-in-dalit-theology.md"
@@ -49,7 +61,8 @@
     "authors": null,
     "categories": [
       "Books",
-      "A. M. A. Ayrookuzhiel"
+      "A. M. A. Ayrookuzhiel",
+      "Books on Dalit Studies"
     ],
     "permalink": "https://sunilabraham.in/articles/dalit-solidarity/",
     "source_path": "articles/dalit-solidarity.md"
@@ -947,7 +960,8 @@
     "authors": null,
     "categories": [
       "Books",
-      "A. M. A. Ayrookuzhiel"
+      "A. M. A. Ayrookuzhiel",
+      "Books on Dalit Studies"
     ],
     "permalink": "https://sunilabraham.in/articles/towards-a-dalit-theology/",
     "source_path": "articles/towards-a-dalit-theology.md"
@@ -963,7 +977,8 @@
       "Y. T. Vinayaraj",
       "Books by Y. T. Vinayaraj",
       "Books",
-      "A. M. A. Ayrookuzhiel"
+      "A. M. A. Ayrookuzhiel",
+      "Books on Dalit Studies"
     ],
     "permalink": "https://sunilabraham.in/articles/re-imagining-dalit-theology/",
     "source_path": "articles/re-imagining-dalit-theology.md"
@@ -1714,7 +1729,8 @@
       "Y. T. Vinayaraj",
       "Books by Y. T. Vinayaraj",
       "Books",
-      "A. M. A. Ayrookuzhiel"
+      "A. M. A. Ayrookuzhiel",
+      "Books on Dalit Studies"
     ],
     "permalink": "https://sunilabraham.in/articles/dalit-theology-after-continental-philosophy/",
     "source_path": "articles/dalit-theology-after-continental-philosophy.md"
