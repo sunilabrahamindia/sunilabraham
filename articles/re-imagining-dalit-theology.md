@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Re-imagining Dalit Theology: Postmodern Readings"
-categories: ["Y. T. Vinayaraj", "Books by Y. T. Vinayaraj", "Books", "A. M. A. Ayrookuzhiel"]
+categories: ["Y. T. Vinayaraj", "Books by Y. T. Vinayaraj", "Books", "A. M. A. Ayrookuzhiel", "Books on Dalit Studies"]
 description: Y. T. Vinayaraj's 2008 book on Dalit theology and postmodern thought, examined through academic citations and related scholarship.
 permalink: /articles/re-imagining-dalit-theology/
 publication_year: 2008
