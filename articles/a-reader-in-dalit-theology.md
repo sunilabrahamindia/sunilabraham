@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "A Reader in Dalit Theology"
-categories: ["Books", "A. M. A. Ayrookuzhiel"]
+categories: ["Books", "A. M. A. Ayrookuzhiel", "Books on Dalit Studies"]
 description: An overview of A Reader in Dalit Theology, edited by Arvind P. Nirmal with V. Devasahayam as associate editor and published by Gurukul Lutheran Theological College & Research Institute in 1990.
 permalink: /articles/a-reader-in-dalit-theology/
 publication_year: 1990
