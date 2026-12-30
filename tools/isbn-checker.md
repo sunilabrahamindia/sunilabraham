@@ -101,9 +101,20 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
 
   function addField(list, label, value) {
     if (value === undefined || value === null || value === "") return;
+    if (Array.isArray(value)) {
+      value = value.map(function (item) {
+        if (item && typeof item === "object") {
+          return item.name || item.key || item.value || item.identifier || "";
+        }
+        return item;
+      }).filter(Boolean).join("; ");
+    } else if (typeof value === "object") {
+      value = value.name || value.key || value.value || value.identifier || "";
+    }
+    if (value === "") return;
     var row = make("div", "isbn-detail");
     row.appendChild(make("dt", "", label));
-    row.appendChild(make("dd", "", Array.isArray(value) ? value.join("; ") : value));
+    row.appendChild(make("dd", "", value));
     list.appendChild(row);
   }
 
@@ -165,13 +176,44 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
     return { data: record, url: record.url || "https://openlibrary.org/" };
   }
 
+  var googleBooksCache = {};
+
+  function wait(milliseconds) {
+    return new Promise(function (resolve) { window.setTimeout(resolve, milliseconds); });
+  }
+
   async function lookupGoogleBooks(isbn) {
-    var response = await fetch("https://www.googleapis.com/books/v1/volumes?q=" + encodeURIComponent("isbn:" + isbn));
+    if (googleBooksCache[isbn]) return googleBooksCache[isbn];
+
+    var url = "https://www.googleapis.com/books/v1/volumes?q=" + encodeURIComponent("isbn:" + isbn);
+    var response = await fetch(url);
+
+    if (response.status === 429) {
+      var retryAfter = response.headers.get("Retry-After");
+      var delay = retryAfter && /^\d+$/.test(retryAfter)
+        ? Number(retryAfter) * 1000
+        : 1200;
+
+      if (delay > 0 && delay <= 5000) {
+        await wait(delay);
+        response = await fetch(url);
+      }
+    }
+
+    if (response.status === 429) {
+      throw new Error("Google Books is temporarily rate-limiting requests (HTTP 429). Open Library results are still available; please try Google Books again later.");
+    }
     if (!response.ok) throw new Error("Google Books returned HTTP " + response.status);
+
     var data = await response.json();
-    if (!data.items || !data.items.length) return null;
+    if (!data.items || !data.items.length) {
+      googleBooksCache[isbn] = null;
+      return null;
+    }
     var item = data.items[0];
-    return { data: item, url: item.volumeInfo && item.volumeInfo.infoLink || "https://books.google.com/" };
+    var result = { data: item, url: item.volumeInfo && item.volumeInfo.infoLink || "https://books.google.com/" };
+    googleBooksCache[isbn] = result;
+    return result;
   }
 
   form.addEventListener("submit", async function (event) {
@@ -227,7 +269,7 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
       } else {
         var card = make("article", "isbn-record");
         card.appendChild(make("h3", "", labels[index]));
-        card.appendChild(make("p", "isbn-error", "Lookup could not be completed: " + result.reason.message));
+        card.appendChild(make("p", "isbn-error", result.reason.message || "The lookup could not be completed. Please try again later."));
         records.appendChild(card);
       }
     });
