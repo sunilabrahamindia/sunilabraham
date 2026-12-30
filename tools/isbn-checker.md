@@ -157,11 +157,12 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
   }
 
   async function lookupOpenLibrary(isbn) {
-    var response = await fetch("https://openlibrary.org/isbn/" + encodeURIComponent(isbn) + ".json");
-    if (response.status === 404) return null;
+    var response = await fetch("https://openlibrary.org/api/books?bibkeys=" + encodeURIComponent("ISBN:" + isbn) + "&format=json&jscmd=data");
     if (!response.ok) throw new Error("Open Library returned HTTP " + response.status);
     var data = await response.json();
-    return { data: data, url: "https://openlibrary.org" + data.key };
+    var record = data["ISBN:" + isbn];
+    if (!record) return null;
+    return { data: record, url: record.url || "https://openlibrary.org/" };
   }
 
   async function lookupGoogleBooks(isbn) {
