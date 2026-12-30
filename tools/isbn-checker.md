@@ -51,6 +51,14 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
     return String(value || "").replace(/[\s-]/g, "").toUpperCase();
   }
 
+  function updateLookupURL(isbn) {
+    var params = new URLSearchParams(window.location.search);
+    params.set("isbn", isbn);
+    var query = params.toString();
+    var newURL = window.location.pathname + (query ? "?" + query : "") + window.location.hash;
+    window.history.replaceState(null, "", newURL);
+  }
+
   function isDigits(value) {
     return /^\d+$/.test(value);
   }
@@ -239,6 +247,8 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
       return;
     }
 
+    updateLookupURL(isbn);
+
     var isbn13 = type === "ISBN-10" ? toIsbn13(isbn) : isbn;
     var isbn10 = type === "ISBN-13" ? toIsbn10(isbn) : isbn;
     validation.hidden = false;
@@ -279,6 +289,13 @@ Check an ISBN-10 or ISBN-13 number, verify its check digit, convert it to the ot
     submit.disabled = false;
     submit.textContent = "Check and look up";
   });
+
+  // A shared URL containing ?isbn=... automatically runs that lookup.
+  var sharedIsbn = new URLSearchParams(window.location.search).get("isbn");
+  if (sharedIsbn) {
+    input.value = sharedIsbn;
+    form.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
+  }
 })();
 </script>
 
