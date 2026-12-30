@@ -1,5 +1,5 @@
 {
-  "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+  "last_checked_utc": "2026-12-30T09:34:07.879013Z",
   "results": [
     {
       "name": "State Bank of India",
@@ -7,13 +7,13 @@
       "category": "Banking",
       "status": "ok",
       "expiry_utc": "2026-12-31T23:59:59Z",
-      "days_remaining": 2,
+      "days_remaining": 1,
       "issuer": {
         "countryName": "CA",
         "organizationName": "Entrust Limited",
         "commonName": "Entrust DV TLS Issuing RSA CA 2"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -22,13 +22,13 @@
       "category": "Government",
       "status": "ok",
       "expiry_utc": "2027-02-10T09:02:38Z",
-      "days_remaining": 43,
+      "days_remaining": 42,
       "issuer": {
         "countryName": "US",
         "organizationName": "Let's Encrypt",
         "commonName": "YE1"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -37,13 +37,13 @@
       "category": "Government",
       "status": "ok",
       "expiry_utc": "2027-02-12T04:14:25Z",
-      "days_remaining": 45,
+      "days_remaining": 44,
       "issuer": {
         "countryName": "US",
         "organizationName": "Let's Encrypt",
         "commonName": "YE2"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -52,13 +52,13 @@
       "category": "Certificate authority",
       "status": "ok",
       "expiry_utc": "2027-03-05T23:59:59Z",
-      "days_remaining": 66,
+      "days_remaining": 65,
       "issuer": {
         "countryName": "GB",
         "organizationName": "Sectigo Limited",
         "commonName": "Sectigo Public Server Authentication CA DV R36"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -67,13 +67,13 @@
       "category": "Government",
       "status": "ok",
       "expiry_utc": "2027-03-12T05:13:49Z",
-      "days_remaining": 73,
+      "days_remaining": 72,
       "issuer": {
         "countryName": "US",
         "organizationName": "Let's Encrypt",
         "commonName": "YE1"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -82,14 +82,14 @@
       "category": "Finance",
       "status": "ok",
       "expiry_utc": "2027-04-23T23:59:59Z",
-      "days_remaining": 115,
+      "days_remaining": 114,
       "issuer": {
         "countryName": "US",
         "organizationName": "DigiCert Inc",
         "organizationalUnitName": "www.digicert.com",
         "commonName": "GeoTrust TLS RSA CA G1"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -98,13 +98,13 @@
       "category": "Digital public infrastructure",
       "status": "ok",
       "expiry_utc": "2027-05-07T23:59:59Z",
-      "days_remaining": 129,
+      "days_remaining": 128,
       "issuer": {
         "countryName": "GB",
         "organizationName": "Sectigo Limited",
         "commonName": "Sectigo Public Server Authentication CA OV R36"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -113,14 +113,14 @@
       "category": "Public services",
       "status": "ok",
       "expiry_utc": "2027-05-09T23:59:59Z",
-      "days_remaining": 131,
+      "days_remaining": 130,
       "issuer": {
         "countryName": "US",
         "organizationName": "DigiCert Inc",
         "organizationalUnitName": "www.digicert.com",
         "commonName": "GeoTrust TLS RSA CA G1"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -129,13 +129,13 @@
       "category": "Banking",
       "status": "ok",
       "expiry_utc": "2027-05-21T23:59:59Z",
-      "days_remaining": 143,
+      "days_remaining": 142,
       "issuer": {
         "countryName": "US",
         "organizationName": "DigiCert Inc",
         "commonName": "DigiCert EV RSA CA G2"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -144,13 +144,13 @@
       "category": "Government",
       "status": "ok",
       "expiry_utc": "2027-05-22T09:47:08Z",
-      "days_remaining": 144,
+      "days_remaining": 143,
       "issuer": {
         "countryName": "BE",
         "organizationName": "GlobalSign nv-sa",
         "commonName": "GlobalSign GCC R46 OV TLS CA 2025"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -159,13 +159,13 @@
       "category": "Public services",
       "status": "ok",
       "expiry_utc": "2027-06-17T09:31:23Z",
-      "days_remaining": 170,
+      "days_remaining": 169,
       "issuer": {
         "countryName": "BE",
         "organizationName": "GlobalSign nv-sa",
         "commonName": "GlobalSign GCC R46 EV TLS CA 2025"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -174,13 +174,13 @@
       "category": "Government",
       "status": "ok",
       "expiry_utc": "2027-06-18T06:46:13Z",
-      "days_remaining": 171,
+      "days_remaining": 170,
       "issuer": {
         "countryName": "BE",
         "organizationName": "GlobalSign nv-sa",
         "commonName": "GlobalSign GCC R46 OV TLS CA 2025"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -189,13 +189,13 @@
       "category": "Payments",
       "status": "ok",
       "expiry_utc": "2027-06-20T23:59:59Z",
-      "days_remaining": 173,
+      "days_remaining": 172,
       "issuer": {
         "countryName": "US",
         "organizationName": "DigiCert Inc",
         "commonName": "DigiCert Global G3 TLS ECC SHA384 2020 CA1"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -203,14 +203,14 @@
       "domain": "digilocker.gov.in",
       "category": "Digital public infrastructure",
       "status": "ok",
-      "expiry_utc": "2027-07-07T10:29:32Z",
-      "days_remaining": 190,
+      "expiry_utc": "2027-06-27T23:59:59Z",
+      "days_remaining": 179,
       "issuer": {
         "countryName": "US",
-        "organizationName": "Amazon",
-        "commonName": "Amazon ECDSA 384 S29"
+        "organizationName": "DigiCert, Inc.",
+        "commonName": "RapidSSL G5 TLS RSA4096 SHA384 2022 CA1"
       },
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": null
     },
     {
@@ -221,7 +221,7 @@
       "expiry_utc": null,
       "days_remaining": null,
       "issuer": null,
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": "TimeoutError: timed out"
     },
     {
@@ -232,7 +232,7 @@
       "expiry_utc": null,
       "days_remaining": null,
       "issuer": null,
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": "TimeoutError: timed out"
     },
     {
@@ -243,7 +243,7 @@
       "expiry_utc": null,
       "days_remaining": null,
       "issuer": null,
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": "gaierror: [Errno -5] No address associated with hostname"
     },
     {
@@ -254,7 +254,7 @@
       "expiry_utc": null,
       "days_remaining": null,
       "issuer": null,
-      "last_checked_utc": "2026-12-29T09:44:47.938043Z",
+      "last_checked_utc": "2026-12-30T09:34:07.879013Z",
       "error": "gaierror: [Errno -5] No address associated with hostname"
     }
   ]
