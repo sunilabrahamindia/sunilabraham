@@ -1,5 +1,18 @@
 [
   {
+    "title": "ISBN Checker & Book Lookup",
+    "description": "Check ISBN-10 and ISBN-13 numbers, convert between formats, and look up book details from Open Library and Google Books.",
+    "created": "2026-12-30",
+    "date": null,
+    "source": null,
+    "authors": null,
+    "categories": [
+      "Tools"
+    ],
+    "permalink": "https://sunilabraham.in/tools/isbn-checker/",
+    "source_path": "tools/isbn-checker.md"
+  },
+  {
     "title": "Category:Books on Dalit Studies",
     "description": "Books documenting Dalit history, identity, literature, religion, theology, politics, culture, and struggles for liberation.",
     "created": "2026-12-29",
