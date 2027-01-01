@@ -228,8 +228,8 @@ External catalogue records and automated formatting can be incomplete or vary in
       </div>
     </div>
 
-    <details class="cite-disclosure" id="cite-all-disclosure">
-      <summary>Show all formats at once</summary>
+    <details class="cite-disclosure" id="cite-all-disclosure" open>
+      <summary>All 8 citation formats</summary>
       <div id="cite-all-formats" class="cite-all-formats"></div>
     </details>
   </section>
@@ -934,8 +934,7 @@ External catalogue records and automated formatting can be incomplete or vary in
     else if (authors.length === 2) lead = authors[0].family + (fmt === "apa" ? " & " : " and ") + authors[1].family;
     else if (authors.length >= 3) lead = authors[0].family + " et al.";
     else {
-      var shortTitle = d.title.length > 36 ? d.title.slice(0, 36).replace(/\s+\S*$/, "").trim() + "..." : d.title;
-      lead = '"' + shortTitle + '"';
+      lead = '"' + d.title + '"';
     }
     if (fmt === "mla") return "(" + lead + (pages ? " " + pages : "") + ")";
     if (fmt === "chicago") return "(" + lead + " " + yr + (pages ? ", " + pages : "") + ")";
@@ -969,6 +968,10 @@ External catalogue records and automated formatting can be incomplete or vary in
   function renderAllFormats(d) {
     var wrap = byId("cite-all-formats");
     wrap.replaceChildren();
+    if (!d.title && !d.authorsRaw && !d.url && !d.doi && !d.isbn) {
+      wrap.appendChild(make("p", "cite-help", "All 8 formats (APA 7th, MLA 9th, Chicago 17th, Harvard, Wikipedia, BibTeX, RIS, and TSAP Markdown) will appear here once you select a TSAP page, look up an ISBN/DOI, or enter source details above."));
+      return;
+    }
     Object.keys(FORMAT_LABELS).forEach(function (fmt) {
       var res = buildCitation(d, fmt);
       var card = make("div", "cite-mini-card");
@@ -987,6 +990,13 @@ External catalogue records and automated formatting can be incomplete or vary in
         var p = make("p", "cite-mini-body");
         appendSegs(p, res.segs);
         card.appendChild(p);
+      }
+      var it = buildInText(d, fmt);
+      if (it) {
+        var itLine = make("p", "cite-mini-intext");
+        itLine.appendChild(make("span", "cite-intext-label", "In-text: "));
+        itLine.appendChild(make("code", "cite-intext-val", it));
+        card.appendChild(itLine);
       }
       wrap.appendChild(card);
     });
@@ -1519,6 +1529,10 @@ External catalogue records and automated formatting can be incomplete or vary in
     display: none;
   }
 
+  .cite-tool [hidden] {
+    display: none !important;
+  }
+
   .cite-tool {
     margin: 1.5rem 0 2rem;
     padding: 1rem;
@@ -1929,6 +1943,12 @@ External catalogue records and automated formatting can be incomplete or vary in
     margin: 0;
     font-size: 0.92rem;
     line-height: 1.55;
+    overflow-wrap: anywhere;
+  }
+
+  .cite-mini-intext {
+    margin: 0.45rem 0 0;
+    font-size: 0.85rem;
     overflow-wrap: anywhere;
   }
 
