@@ -1,5 +1,18 @@
 [
   {
+    "title": "Citation & Reference Generator",
+    "description": "Generate formatted citations and reference records from TSAP pages, ISBNs, DOIs, or manual bibliographic details.",
+    "created": "2027-01-01",
+    "date": null,
+    "source": null,
+    "authors": null,
+    "categories": [
+      "Tools"
+    ],
+    "permalink": "https://sunilabraham.in/tools/cite/",
+    "source_path": "tools/cite.md"
+  },
+  {
     "title": "DOI Checker & Research Lookup",
     "description": "Validate DOI syntax and look up scholarly works through Crossref and OpenAlex. Search by DOI or publication title and share results using a URL.",
     "created": "2026-12-31",
