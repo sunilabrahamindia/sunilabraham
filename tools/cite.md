@@ -638,6 +638,7 @@ External catalogue records and automated formatting can be incomplete or vary in
     }
 
     if (fmt === "mla") {
+      var samePub = !!(d.container && d.publisher && d.container.toLowerCase() === d.publisher.toLowerCase());
       var mAuth = formatAuthorsMla(authors);
       if (mAuth) segs.push({ t: ensurePeriod(mAuth) + " " });
       if (d.title) {
@@ -655,18 +656,19 @@ External catalogue records and automated formatting can be incomplete or vary in
       if (d.edition && d.type === "book") segs.push({ t: d.edition + " ed., " });
       if (d.volume) segs.push({ t: "vol. " + d.volume + ", " });
       if (d.issue) segs.push({ t: "no. " + d.issue + ", " });
-      if (d.publisher) segs.push({ t: d.publisher + ", " });
+      if (d.publisher && !samePub) segs.push({ t: d.publisher + ", " });
       if (dp.year) segs.push({ t: fmtDateDmy(dp, MONTHS_SHORT) + ", " });
       if (pages) segs.push({ t: "pp. " + pages + ", " });
-      if (doiUrl) segs.push({ t: doiUrl + ".", u: doiUrl });
-      else if (absUrl) segs.push({ t: absUrl + ".", u: absUrl });
+      if (doiUrl) { segs.push({ t: doiUrl, u: doiUrl }); segs.push({ t: "." }); }
+      else if (absUrl) { segs.push({ t: absUrl, u: absUrl }); segs.push({ t: "." }); }
       if (acc.year && absUrl) segs.push({ t: " Accessed " + fmtDateDmy(acc, MONTHS_SHORT) + "." });
-      var mPlain = segText(segs).trim().replace(/,\s*$/, ".");
+      var mPlain = segText(segs).trim().replace(/,\s*$/, ".").replace(/\.\.+/g, ".");
       var mMd = segMarkdown(segs).trim().replace(/,\s*$/, ".");
       return { segs: segs, plain: mPlain, md: mMd, code: false };
     }
 
     if (fmt === "chicago") {
+      var samePubC = !!(d.container && d.publisher && d.container.toLowerCase() === d.publisher.toLowerCase());
       var cAuth = formatAuthorsChicago(authors);
       var cEd = formatAuthorsChicago(editors);
       if (cAuth) segs.push({ t: ensurePeriod(cAuth) + " " });
@@ -693,22 +695,33 @@ External catalogue records and automated formatting can be incomplete or vary in
         if (dp.year) segs.push({ t: dp.year + ". " });
       } else {
         if (d.container) { segs.push({ t: d.container, i: true }); segs.push({ t: ". " }); }
-        if (d.publisher && d.publisher !== d.container) segs.push({ t: d.publisher + ", " });
+        if (d.publisher && !samePubC) segs.push({ t: d.publisher + ", " });
         if (dp.year) segs.push({ t: fmtDateDmy(dp, MONTHS_LONG) + ". " });
       }
-      if (doiUrl) segs.push({ t: doiUrl + ".", u: doiUrl });
+      if (doiUrl) { segs.push({ t: doiUrl, u: doiUrl }); segs.push({ t: "." }); }
       else if (absUrl) {
         if (acc.year && !dp.year) segs.push({ t: "Accessed " + fmtDateDmy(acc, MONTHS_LONG) + ". " });
-        segs.push({ t: absUrl + ".", u: absUrl });
+        segs.push({ t: absUrl, u: absUrl });
+        segs.push({ t: "." });
       }
       return { segs: segs, plain: segText(segs).trim(), md: segMarkdown(segs).trim(), code: false };
     }
 
     if (fmt === "harvard") {
+      var samePubH = !!(d.container && d.publisher && d.container.toLowerCase() === d.publisher.toLowerCase());
       var hAuth = formatAuthorsHarvard(authors);
+      var hTitleInLead = !hAuth && !!d.title;
       if (hAuth) segs.push({ t: hAuth + " " });
+      else if (hTitleInLead) {
+        if (d.type === "book" || d.type === "report" || d.type === "web") {
+          segs.push({ t: d.title, i: true });
+          segs.push({ t: " " });
+        } else {
+          segs.push({ t: "'" + d.title + "' " });
+        }
+      }
       segs.push({ t: "(" + (dp.year || "n.d.") + ") " });
-      if (d.title) {
+      if (d.title && !hTitleInLead) {
         if (d.type === "book" || d.type === "report" || d.type === "web") {
           segs.push({ t: d.title, i: true });
           segs.push({ t: ". " });
@@ -725,7 +738,7 @@ External catalogue records and automated formatting can be incomplete or vary in
       } else {
         if (d.container) { segs.push({ t: d.container, i: true }); segs.push({ t: ". " }); }
         if (d.location) segs.push({ t: d.location + ": " });
-        if (d.publisher) segs.push({ t: d.publisher + ". " });
+        if (d.publisher && !samePubH) segs.push({ t: d.publisher + ". " });
       }
       if (doiUrl) segs.push({ t: "doi: " + d.doi + "." });
       else if (absUrl) {
@@ -737,6 +750,7 @@ External catalogue records and automated formatting can be incomplete or vary in
     }
 
     if (fmt === "wikipedia") {
+      var samePubW = !!(d.container && d.publisher && d.container.toLowerCase() === d.publisher.toLowerCase());
       var tpl = d.type === "book" ? "cite book" : d.type === "journal" ? "cite journal" : d.type === "news" ? "cite news" : "cite web";
       var fields = [];
       authors.forEach(function (p, i) {
@@ -753,7 +767,7 @@ External catalogue records and automated formatting can be incomplete or vary in
       if (d.container) {
         fields.push((tpl === "cite journal" ? "journal=" : tpl === "cite news" ? "work=" : "website=") + d.container);
       }
-      if (d.publisher) fields.push("publisher=" + d.publisher);
+      if (d.publisher && !samePubW) fields.push("publisher=" + d.publisher);
       if (d.location) fields.push("location=" + d.location);
       if (d.edition) fields.push("edition=" + d.edition);
       if (dp.year) fields.push("date=" + fmtDateIso(dp));
@@ -767,48 +781,50 @@ External catalogue records and automated formatting can be incomplete or vary in
       if (d.archiveUrl) fields.push("archive-url=" + d.archiveUrl);
       if (d.archiveDate) fields.push("archive-date=" + d.archiveDate);
       if (absUrl && acc.year) fields.push("access-date=" + d.accessDate);
-      var out = "{{" + tpl + " | " + fields.join(" | ") + "}}";
+      // Escaped with hex escapes so Jekyll Liquid never evaluates double braces at build time
+      var out = "\x7b\x7b" + tpl + " | " + fields.join(" | ") + "\x7d\x7d";
       return { segs: [{ t: out }], plain: out, md: "`" + out + "`", code: true };
     }
 
     if (fmt === "bibtex") {
+      var samePubB = !!(d.container && d.publisher && d.container.toLowerCase() === d.publisher.toLowerCase());
       var bType = d.type === "book" ? "book" : d.type === "journal" ? "article" : d.type === "paper" ? "inproceedings" : d.type === "report" ? "techreport" : "misc";
-      var keyAuthor = authors.length ? authors[0].family.toLowerCase().replace(/[^a-z0-9]/g, "") : "source";
-      var keyYear = dp.year || "nd";
       var keyWord = (d.title || "ref").toLowerCase().replace(/[^a-z0-9\s]/g, "").split(/\s+/).find(function (w) { return w.length > 2 && !/^(the|and|for|from|with|into|that|this)$/.test(w); }) || "item";
-      var key = keyAuthor + keyYear + keyWord;
+      var keyAuthor = authors.length ? authors[0].family.toLowerCase().replace(/[^a-z0-9]/g, "") : keyWord;
+      var keyYear = dp.year || "nd";
+      var key = keyAuthor + keyYear + (authors.length ? keyWord : "ref");
       function escBib(v) { return String(v).replace(/([&%$#_{}])/g, "\\$1"); }
-      var lines = ["@" + bType + "{" + key + ","];
-      if (authors.length) lines.push("  author = {" + authors.map(function (p) { return escBib(p.literal || !p.given ? "{" + p.family + "}" : p.family + ", " + p.given); }).join(" and ") + "},");
-      if (editors.length) lines.push("  editor = {" + editors.map(function (p) { return escBib(p.literal || !p.given ? "{" + p.family + "}" : p.family + ", " + p.given); }).join(" and ") + "},");
-      if (d.title) lines.push("  title = {" + escBib(d.title) + "},");
-      if (d.container) lines.push("  " + (bType === "article" ? "journal" : bType === "inproceedings" ? "booktitle" : "howpublished") + " = {" + escBib(d.container) + "},");
-      if (d.publisher) lines.push("  publisher = {" + escBib(d.publisher) + "},");
-      if (d.location) lines.push("  address = {" + escBib(d.location) + "},");
-      if (dp.year) lines.push("  year = {" + dp.year + "},");
-      if (dp.month) lines.push("  month = {" + MONTHS_SHORT[dp.month - 1].replace(".", "").toLowerCase() + "},");
-      if (d.edition) lines.push("  edition = {" + escBib(d.edition) + "},");
-      if (d.volume) lines.push("  volume = {" + escBib(d.volume) + "},");
-      if (d.issue) lines.push("  number = {" + escBib(d.issue) + "},");
-      if (pages) lines.push("  pages = {" + bibtexRange(d.pages) + "},");
-      if (d.isbn) lines.push("  isbn = {" + escBib(d.isbn) + "},");
-      if (d.doi) lines.push("  doi = {" + escBib(d.doi) + "},");
-      if (absUrl) lines.push("  url = {" + absUrl + "},");
-      if (absUrl && acc.year) lines.push("  urldate = {" + d.accessDate + "},");
-      if (d.note || d.pageId) lines.push("  note = {" + escBib([d.pageId ? "TSAP Page ID: " + d.pageId : "", d.note].filter(Boolean).join(". ")) + "},");
-      lines.push("}");
-      var bib = lines.join("\n");
+      var bibFields = [];
+      if (authors.length) bibFields.push("  author = {" + authors.map(function (p) { return escBib(p.literal || !p.given ? "{" + p.family + "}" : p.family + ", " + p.given); }).join(" and ") + "}");
+      if (editors.length) bibFields.push("  editor = {" + editors.map(function (p) { return escBib(p.literal || !p.given ? "{" + p.family + "}" : p.family + ", " + p.given); }).join(" and ") + "}");
+      if (d.title) bibFields.push("  title = {" + escBib(d.title) + "}");
+      if (d.container) bibFields.push("  " + (bType === "article" ? "journal" : bType === "inproceedings" ? "booktitle" : "howpublished") + " = {" + escBib(d.container) + "}");
+      if (d.publisher && !samePubB) bibFields.push("  publisher = {" + escBib(d.publisher) + "}");
+      if (d.location) bibFields.push("  address = {" + escBib(d.location) + "}");
+      if (dp.year) bibFields.push("  year = {" + dp.year + "}");
+      if (dp.month) bibFields.push("  month = {" + MONTHS_SHORT[dp.month - 1].replace(".", "").toLowerCase() + "}");
+      if (d.edition) bibFields.push("  edition = {" + escBib(d.edition) + "}");
+      if (d.volume) bibFields.push("  volume = {" + escBib(d.volume) + "}");
+      if (d.issue) bibFields.push("  number = {" + escBib(d.issue) + "}");
+      if (pages) bibFields.push("  pages = {" + bibtexRange(d.pages) + "}");
+      if (d.isbn) bibFields.push("  isbn = {" + escBib(d.isbn) + "}");
+      if (d.doi) bibFields.push("  doi = {" + escBib(d.doi) + "}");
+      if (absUrl) bibFields.push("  url = {" + absUrl + "}");
+      if (absUrl && acc.year) bibFields.push("  urldate = {" + d.accessDate + "}");
+      if (d.note || d.pageId) bibFields.push("  note = {" + escBib([d.pageId ? "TSAP Page ID: " + d.pageId : "", d.note].filter(Boolean).join(". ")) + "}");
+      var bib = "@" + bType + "{" + key + (bibFields.length ? ",\n" + bibFields.join(",\n") + "\n" : "\n") + "}";
       return { segs: [{ t: bib }], plain: bib, md: "```bibtex\n" + bib + "\n```", code: true };
     }
 
     if (fmt === "ris") {
+      var samePubR = !!(d.container && d.publisher && d.container.toLowerCase() === d.publisher.toLowerCase());
       var rType = d.type === "book" ? "BOOK" : d.type === "journal" ? "JOUR" : d.type === "news" ? "NEWS" : d.type === "report" ? "RPRT" : d.type === "paper" ? "CPAPER" : "ELEC";
       var rLines = ["TY  - " + rType];
       if (d.title) rLines.push("TI  - " + d.title);
       authors.forEach(function (p) { rLines.push("AU  - " + (p.literal || !p.given ? p.family : p.family + ", " + p.given)); });
       editors.forEach(function (p) { rLines.push("ED  - " + (p.literal || !p.given ? p.family : p.family + ", " + p.given)); });
       if (d.container) rLines.push((rType === "JOUR" ? "JO  - " : "T2  - ") + d.container);
-      if (d.publisher) rLines.push("PB  - " + d.publisher);
+      if (d.publisher && !samePubR) rLines.push("PB  - " + d.publisher);
       if (d.location) rLines.push("CY  - " + d.location);
       if (dp.year) rLines.push("PY  - " + dp.year);
       if (dp.year) rLines.push("DA  - " + dp.year + "/" + (dp.month ? String(dp.month).padStart(2, "0") : "") + "/" + (dp.day ? String(dp.day).padStart(2, "0") : ""));
@@ -840,7 +856,7 @@ External catalogue records and automated formatting can be incomplete or vary in
       mdSegs.push({ t: ". " });
     }
     if (d.container) { mdSegs.push({ t: d.container, i: true }); mdSegs.push({ t: ". " }); }
-    if (d.publisher && d.publisher !== d.container) mdSegs.push({ t: d.publisher + ". " });
+    if (d.publisher && d.publisher.toLowerCase() !== d.container.toLowerCase()) mdSegs.push({ t: d.publisher + ". " });
     if (dp.year) mdSegs.push({ t: fmtDateDmy(dp, MONTHS_LONG) + ". " });
     if (pages) mdSegs.push({ t: "pp. " + pages + ". " });
     if (d.isbn) mdSegs.push({ t: "ISBN " + d.isbn + ". " });
@@ -848,7 +864,8 @@ External catalogue records and automated formatting can be incomplete or vary in
     if (d.pageId) mdSegs.push({ t: "Page ID: " + d.pageId + ". " });
     if (d.archiveUrl) mdSegs.push({ t: "[Archived copy" + (ap.year ? ", " + fmtDateDmy(ap, MONTHS_LONG) : "") + "](" + d.archiveUrl + "). " });
     if (d.note) mdSegs.push({ t: ensurePeriod(d.note) });
-    return { segs: mdSegs, plain: segText(mdSegs).trim(), md: segMarkdown(mdSegs).trim(), code: false };
+    var mdOut = segMarkdown(mdSegs).trim();
+    return { segs: [{ t: mdOut }], plain: mdOut, md: mdOut, code: true };
   }
 
   function renderHints(d) {
@@ -916,7 +933,10 @@ External catalogue records and automated formatting can be incomplete or vary in
     if (authors.length === 1) lead = authors[0].family;
     else if (authors.length === 2) lead = authors[0].family + (fmt === "apa" ? " & " : " and ") + authors[1].family;
     else if (authors.length >= 3) lead = authors[0].family + " et al.";
-    else lead = '"' + (d.title.length > 36 ? d.title.slice(0, 33).trim() + "..." : d.title) + '"';
+    else {
+      var shortTitle = d.title.length > 36 ? d.title.slice(0, 36).replace(/\s+\S*$/, "").trim() + "..." : d.title;
+      lead = '"' + shortTitle + '"';
+    }
     if (fmt === "mla") return "(" + lead + (pages ? " " + pages : "") + ")";
     if (fmt === "chicago") return "(" + lead + " " + yr + (pages ? ", " + pages : "") + ")";
     return "(" + lead + ", " + yr + (pages ? ", " + (fmt === "harvard" ? "p. " : "pp. ") + pages : "") + ")";
@@ -1493,6 +1513,10 @@ External catalogue records and automated formatting can be incomplete or vary in
     clip: rect(0, 0, 0, 0);
     white-space: nowrap;
     border: 0;
+  }
+
+  .cite-sr-only a {
+    display: none;
   }
 
   .cite-tool {
