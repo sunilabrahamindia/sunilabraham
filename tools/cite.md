@@ -265,7 +265,7 @@ External catalogue records and automated formatting can be incomplete or vary in
 <h2>About the generator</h2>
 <p>This tool runs entirely in your browser. When you use the <strong>TSAP page</strong> tab, it reads the project's existing <code>pages.json</code> index (1,400+ entries). Because <code>pages.json</code> does not include permanent Page IDs and some records omit fields such as authors or publication dates, blank fields are left empty rather than guessed; you can add or edit any detail before copying.</p>
 <p>When you use the <strong>ISBN / DOI lookup</strong> tab, books are queried directly from <a href="https://openlibrary.org/dev/docs/api/books">Open Library</a> and scholarly works from <a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/">Crossref</a>. No account or API key is required. Your reference list is stored only in your browser's local storage.</p>
-<p>For TSAP internal pages, the <strong>TSAP Markdown</strong> output uses root-relative links (in line with the project's <a href="/tsap/agents/">AI Agent Instructions</a>) and applies en dashes (–) for page ranges. For external URLs, optional archive URL and archive date fields are supported so citations can record preserved snapshots such as the Wayback Machine.</p>
+<p>For external URLs, optional archive URL and archive date fields are supported so citations can record preserved snapshots such as the Wayback Machine.</p>
 <p>Always verify author names, transliteration, publisher details, edition numbers, and dates against the physical book, PDF, or original webpage. Automated metadata can contain errors or omit co-authors and editors.</p>
 
 <script>
