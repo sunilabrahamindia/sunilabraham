@@ -1,5 +1,18 @@
 [
   {
+    "title": "WYSIWYG to Markdown Converter",
+    "description": "Write or paste formatted text from Google Docs, Word, or web pages and convert it instantly into clean Markdown—privately in your browser.",
+    "created": "2027-01-02",
+    "date": null,
+    "source": null,
+    "authors": null,
+    "categories": [
+      "Tools"
+    ],
+    "permalink": "https://sunilabraham.in/tools/wysiwyg-to-markdown/",
+    "source_path": "tools/wysiwyg-to-markdown.md"
+  },
+  {
     "title": "Citation & Reference Generator",
     "description": "Generate formatted citations and reference records from TSAP pages, ISBNs, DOIs, or manual bibliographic details.",
     "created": "2027-01-01",
