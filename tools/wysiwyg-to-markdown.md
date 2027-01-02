@@ -92,7 +92,6 @@ Because pasted documents often contain complex styling or layout markup, review 
 <h2>About this tool</h2>
 <p>This converter parses your formatted text (or pasted HTML) directly inside your browser into clean, readable Markdown. No external library or backend server is used, and your content never leaves your device.</p>
 <p><strong>Supported elements:</strong> headings (H1–H6), paragraphs, bold, italic, bold italic, strikethrough, inline code, fenced code blocks, blockquotes, nested bullet and numbered lists, links, images, horizontal rules, and GitHub-style tables.</p>
-<p>The optional formatting switches at the top help match the conventions documented in the project's <a href="/tsap/agents/">AI Agent Instructions</a>—including compact numbered lists, straight quotation marks, en dashes (–) for numeric ranges, and root-relative links for internal pages on this site.</p>
 
 <script>
 (function () {
